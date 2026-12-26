@@ -1,0 +1,19 @@
+# Versions recorded in the final analysis manifests (Python 3.13.18).
+# This is a direct-dependency specification, not a complete tested lockfile.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+matplotlib==3.10.0
+scikit-learn==1.6.1
+shap==0.54.1
+lightgbm==4.6.0
+rdkit==2025.9.6
+openpyxl==3.1.5
+
+# Used by the notebooks; exact versions were not recorded.
+packaging
+ipython
+matplotlib-inline
+
+# google.colab is supplied by the Google Colab runtime.
+# Git LFS is a separate system dependency.
