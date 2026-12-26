@@ -1,0 +1,208 @@
+{
+  "status": "CURRENT_FEATURE_LINKAGE_COMPLETE_PENDING_BLANK_REVIEW",
+  "pipeline_version": 2,
+  "gnps2_raw_source_file_hashes": {
+    "pa6_cholor_1": {
+      "polymer": "PA6",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PA6_Cholor_1.mzML",
+      "sha256": "04add9c47e0e461e02832a5a0e40da0b968fbca33b2f75c6db623f55dc23413b"
+    },
+    "pa6_cholor_2": {
+      "polymer": "PA6",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PA6_Cholor_2.mzML",
+      "sha256": "31b28c2fb59e3e9db1f7b7023cc73882cb4e9176f3c21172761be6707a2aa4d3"
+    },
+    "pa6_cholor_3": {
+      "polymer": "PA6",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PA6_Cholor_3.mzML",
+      "sha256": "8f90213e0edbd215bb803bff845e22c526a3c673d8668f40a78054c439a8af5f"
+    },
+    "pa6_hydro_1": {
+      "polymer": "PA6",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PA6_Hydro_1.mzML",
+      "sha256": "c10824400b276c423715120345c6154f07bd52f9f5bf15c94ce4eb91badf3f1b"
+    },
+    "pa6_hydro_2": {
+      "polymer": "PA6",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PA6_Hydro_2.mzML",
+      "sha256": "a2b392c1deab33655226ede3236dd060ce119088c5c1a74f7a2dd8385d4584ad"
+    },
+    "pa6_hydro_3": {
+      "polymer": "PA6",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PA6_Hydro_3.mzML",
+      "sha256": "1a5c04747c34561a747194f2efd5bb54e209006c6c2b5348c726f6b51430273c"
+    },
+    "pet_chloro_1": {
+      "polymer": "PET",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PET_Chloro_1.mzML",
+      "sha256": "915a779df31453ea133054e3acd58f89388e54f8d4f59532e03b8f03e60596fa"
+    },
+    "pet_chloro_2": {
+      "polymer": "PET",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PET_Chloro_2.mzML",
+      "sha256": "fe8742c2a6066d6207cf74deae10ea51ca968b00771b308aedf0dac85e7684f5"
+    },
+    "pet_chloro_3": {
+      "polymer": "PET",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PET_Chloro_3.mzML",
+      "sha256": "b4fe06f0a18c346b1967aed2915917765e33bc8926b5996e85e870ac1bffd3eb"
+    },
+    "pet_hydro_1": {
+      "polymer": "PET",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PET_Hydro_1.mzML",
+      "sha256": "41b866ea2a88954d4567d2c923b8170bc8bf5fbaa59537d9fcab20e2c3136d18"
+    },
+    "pet_hydro_2": {
+      "polymer": "PET",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PET_Hydro_2.mzML",
+      "sha256": "5fc724bab2d7ec137bc22415ede4ae9f71945cf455f952ff91672f04c88431eb"
+    },
+    "pet_hydro_3": {
+      "polymer": "PET",
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mzml_Files/PET_Hydro_3.mzML",
+      "sha256": "473ea4638992aaab51972bfa5b012779941fe9e31b260d2778f6f702cced0257"
+    }
+  },
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "historical_root": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY",
+  "generated_utc": "2026-12-23T17:13:13.981292+00:00",
+  "code_03_01_sample_hits_sha256": "5378053e708d7bab26f08f1b3b91fad2cf05fecfccbdae635b9ac6dba03d6ebc",
+  "code_03_01_summary_sha256": "6365cb6f8902bc3580114e60367e1158ce5617f46231307fc16c309d90e0deda",
+  "audit_00_03_sha256": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7",
+  "figure1_summary_sha256": "a37d1ec8416702b0969c79c5c816d898e83f317162f417cd071dc7c25c23f5a8",
+  "figure1_features_sha256": "863f6cc4e3113c629c6aff5e05b6286277b83365c9ec76b8289ebd97479aca0b",
+  "settings": {
+    "precursor_ppm": 5.0,
+    "rt_seconds": 6.0,
+    "minimum_positive_replicates": 2,
+    "recovery_min_cosine": 0.8,
+    "recovery_min_shared_fragments": 6,
+    "fragment_ppm": 10.0,
+    "fragment_absolute_cap_da": 0.003,
+    "relative_intensity_floor": 0.01,
+    "precursor_exclusion_da": 1.0,
+    "spectral_matching": "Unshifted, sqrt-intensity L2-normalized direct cosine; optimal one-to-one assignment."
+  },
+  "old_query_runs": {},
+  "gnps_hits": 1747,
+  "linked_hits": 1007,
+  "eligible_sample_hits": 788,
+  "distinct_eligible_current_features": 372,
+  "identity_conflict_hits": 219,
+  "linkage_status_counts": {
+    "DIRECT_RAW_SCAN_MGF_QUANT_LINK": 901,
+    "RAW_TO_ALIGNED_COORDINATES_REVIEW": 432,
+    "NO_CURRENT_COORDINATE_CANDIDATE": 226,
+    "DIRECT_GNPS2_MGF_FEATURE_LINK": 103,
+    "CURRENT_MGF_CHARGE_NOT_COMPATIBLE": 31,
+    "FAIL_SPECTRAL_RECOVERY_COSINE_OR_SHARED": 23,
+    "RAW_QUERY_AND_GNPS_COORDINATES_DISAGREE": 13,
+    "FAILED_CURRENT_TWO_OF_THREE_OCCURRENCE": 8,
+    "ALIGNED_LIBRARY_MASS_PPM_FAIL_OR_ROUNDING_REVIEW": 5,
+    "CURRENT_RAW_TO_MGF_SPECTRAL_RECOVERY": 3,
+    "AMBIGUOUS_EXPLICIT_SOURCE_SCAN": 1,
+    "GNPS2_CURRENT_MGF_CHARGE_UNKNOWN_OR_INVALID": 1
+  },
+  "per_polymer": [
+    {
+      "polymer": "PA6",
+      "gnps_hits": 41,
+      "direct": 0,
+      "direct_gnps2": 41,
+      "recovered_current": 0,
+      "recovered_legacy": 0,
+      "linked_hits": 41,
+      "identity_conflict_hits": 0,
+      "eligible_for_blank_review": 41,
+      "distinct_eligible_features": 41
+    },
+    {
+      "polymer": "PCL",
+      "gnps_hits": 343,
+      "direct": 146,
+      "direct_gnps2": 0,
+      "recovered_current": 1,
+      "recovered_legacy": 0,
+      "linked_hits": 147,
+      "identity_conflict_hits": 35,
+      "eligible_for_blank_review": 112,
+      "distinct_eligible_features": 41
+    },
+    {
+      "polymer": "PE",
+      "gnps_hits": 390,
+      "direct": 215,
+      "direct_gnps2": 0,
+      "recovered_current": 1,
+      "recovered_legacy": 0,
+      "linked_hits": 216,
+      "identity_conflict_hits": 35,
+      "eligible_for_blank_review": 181,
+      "distinct_eligible_features": 79
+    },
+    {
+      "polymer": "PET",
+      "gnps_hits": 63,
+      "direct": 0,
+      "direct_gnps2": 62,
+      "recovered_current": 0,
+      "recovered_legacy": 0,
+      "linked_hits": 62,
+      "identity_conflict_hits": 0,
+      "eligible_for_blank_review": 62,
+      "distinct_eligible_features": 62
+    },
+    {
+      "polymer": "PP",
+      "gnps_hits": 305,
+      "direct": 190,
+      "direct_gnps2": 0,
+      "recovered_current": 0,
+      "recovered_legacy": 0,
+      "linked_hits": 190,
+      "identity_conflict_hits": 57,
+      "eligible_for_blank_review": 133,
+      "distinct_eligible_features": 50
+    },
+    {
+      "polymer": "PS",
+      "gnps_hits": 289,
+      "direct": 148,
+      "direct_gnps2": 0,
+      "recovered_current": 1,
+      "recovered_legacy": 0,
+      "linked_hits": 149,
+      "identity_conflict_hits": 39,
+      "eligible_for_blank_review": 110,
+      "distinct_eligible_features": 34
+    },
+    {
+      "polymer": "PVC",
+      "gnps_hits": 316,
+      "direct": 202,
+      "direct_gnps2": 0,
+      "recovered_current": 0,
+      "recovered_legacy": 0,
+      "linked_hits": 202,
+      "identity_conflict_hits": 53,
+      "eligible_for_blank_review": 149,
+      "distinct_eligible_features": 65
+    }
+  ],
+  "output_sha256": {
+    "CODE_03_02_GNPS_FEATURE_LINKAGE_AUDIT.csv": "344e1fff784d9e1e86209111981a393077358487af24a7fc6019ed6ade5c9783",
+    "CODE_03_02_FEATURE_CANDIDATE_COMPARISONS.csv": "8024bdf0adecbb0b6bf1d22ba7ef30fc6d6665197f22bec4fc90d9de945c5f64",
+    "CODE_03_02_LINKED_SAMPLE_HITS.csv": "d6c74b42a4670cbf704b39537bb7e75a9e97745acc390922b359f25cfcf1353a"
+  },
+  "scope": [
+    "Original GNPS direct links require exact native RAW scan and explicit MGF source provenance.",
+    "GNPS2 direct links require matching job-scoped current MGF SCANS/FEATURE_ID, recorded export precursor rounding, strict 5 ppm library mass against both current MGF and quantitative m/z, positive compatible charge and retained occurrence.",
+    "GNPS2 missing RT is recovered from current MGF; merged spectra are not native scans. Current source files rehashed against Code 00.03, without recreating merged spectra. No independently archived GNPS2 uploaded MGF checksum or library peak arrays; query identity is supported by feature ID and mass, not by byte-identical upload verification.",
+    "Recovery requires unique current feature with 5 ppm/6 s, 2/3 occurrence and a supported direct MS2 comparison.",
+    "Legacy acquisition provenance rechecked via raw filename, native scan and exported query metadata; historic checksums not supplied.",
+    "Library mass is bounded by rounded GNPS metadata conditional on observed native query precursor, never invented as an exact mass.",
+    "Recovery cosine/shared-fragment thresholds are prespecified screening criteria, not calibrated identity probabilities.",
+    "Current matched spectra are merged MGF; historical GNPS queries are raw MS2 and GNPS2 queries are merged spectra. No new library search.",
+    "No assignment based solely on m/z/RT, no best-hit cherry-picking, no blank removal, no final confirmed structures."
+  ]
+}

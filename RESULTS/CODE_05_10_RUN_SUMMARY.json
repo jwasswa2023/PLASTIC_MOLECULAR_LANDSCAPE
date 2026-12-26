@@ -1,0 +1,59 @@
+{
+  "final_status": "FIGURE7_CONFIDENCE_FIRST_COMPLETE",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T23:22:19.967446+00:00",
+  "code_05_09_summary_sha256": "93729a3e34593affcbb0e7c3c8867455602f1446cdad525eb62f7d815144c9b2",
+  "input_sha256": {
+    "CODE_05_09_PAIR_VALIDATION.csv": "3c2a5ba8163005fa1e126f9c9047d3620bd32140f2da8ab32e759deedce27135",
+    "CODE_05_09_PRODUCT_ISOTOPE_REPLICATE_AUDIT.csv": "ab608fb628ffa278a006ac658e81843353422dda4b73cc00c4022b88a8d18efd",
+    "CODE_05_09_MS1_ISOTOPE_TRACES.csv": "faa8977638d448048855c80ea220b24de47988607b9d1de5b29b44d474c03cc5",
+    "CODE_05_09_PRECURSOR_MS1_REPLICATE_AUDIT.csv": "2d13b05a5d4b595b918e2202b9126f534a5e0f7960468a865d317ba471f0d34c",
+    "CODE_05_09_RAW_MS2_SCAN_AUDIT.csv": "26cfa141da3e6e8ce52af4ecfa11957c3b14b55d836f611ea4306f0934c9e69f",
+    "CODE_05_09_RAW_MS2_COMPARISONS.csv": "c635412dddc283b66674aadd9b01ebe41918c767c8411f53a28673dc76026d59",
+    "CODE_05_09_RAW_FRAGMENT_MATCHES.csv": "8916f3d1a12e459f7106eab409f633f340fb7a50fbec7a392f5fe4036e94daef",
+    "CODE_05_09_RAW_PA6_COMPATIBLE_FRAGMENTS.csv": "966041d911142e2fb6b4ce95c6b551cd0b21caf85ee38e073212f2b479cffb00",
+    "CODE_05_09_CONTROL_MS2_COMPARISONS.csv": "26779daa6a3e3eea1a5f00f9c1174604f8b6408c059a9f6e8d81279bae2f9670",
+    "CODE_05_09_PRODUCT_VALIDATION_SUMMARY.csv": "09c8b60c7214550c8357a11457a81755f81cd764b52c7792142d394a0bcd321f",
+    "CODE_05_09_SELECTED_RAW_SPECTRA.json.gz": "3ecdc0871b0971cbe78768daa89d846b937d2f0fe1cdbfe405c5134aa258f3c1"
+  },
+  "upstream_status_counts": {
+    "PARTIAL_RAW_EVIDENCE_REVIEW": 75,
+    "RAW_EVIDENCE_SUPPORTED_UNDER_DEFINED_SCREEN": 15,
+    "RAW_EVIDENCE_WITH_REVIEW": 10,
+    "NO_RAW_SUPPORT_UNDER_DEFINED_SCREEN": 7,
+    "RAW_MS2_UNAVAILABLE_OR_COORDINATES_FAILED": 5
+  },
+  "strict_pairs": 15,
+  "strict_products": 10,
+  "selected_pairs": 4,
+  "display_status_counts": {
+    "NOT_STRICT_05_09": 97,
+    "STRICT_BUT_FIXED_REPRESENTATIVE_NOT_STRONG": 9,
+    "SELECTED_FOR_FIGURE7": 4,
+    "STRICT_BUT_STRONG_MS2_IN_FEWER_THAN_TWO_PRODUCT_RUNS": 2
+  },
+  "output_sha256": {
+    "CODE_05_10_ALL_PA6_PAIR_RANKING.csv": "58037c09e65beea8bad909495a5d45f43bb7fa0e2991bd61614d3e1d7bc303ba",
+    "CODE_05_10_REVIEW_RELATIONSHIPS.csv": "38b2769e7a37840a8819a71f578b4d7fcf86c969025c694ed2405665599310b3",
+    "CODE_05_10_FIGURE7_SELECTED_PAIRS.csv": "55ce64d515b679d27423b4bf260ecd938fd3970af43708d4a5f944bb0554be55",
+    "CODE_05_10_FIGURE7_CAPTION.txt": "6805fc7cd77ebdc7617b166607b770e21593d9e985140f2d0c88e2e8465e46be",
+    "CODE_05_10_FIGURE7_PLOTTED_FRAGMENT_AUDIT.csv": "31a08650395233cc96207379be6266ec4102fae7eb94db60e542e1a5222bdbe1",
+    "CODE_05_10_FIGURE7_PLOTTED_ISOTOPE_AUDIT.csv": "bcbde4ada72071859199b3bdb98a71ccd484602c5e9a92aa0d827a2517fc75d7",
+    "CODE_05_10_FIGURE7_PLOTTED_PA6_ION_AUDIT.csv": "2398cf2b67c535c786a47afc8fffd0a0b53255f0ee688eab266115a455116c9d",
+    "CODE_05_10_FIGURE7_PA6.png": "37a0da4ecb9eb6c97941ef26a234e58d6f61a3ef5f38a138d0f7e2854f429529",
+    "CODE_05_10_FIGURE7_PA6.pdf": "4bd975b6dbef6d2ae8b3f4ee256cf62d5262056da8e1d05d062c6f25cfb8e2c1",
+    "CODE_05_10_FIGURE7_PA6.svg": "77d6291c8de4f25af4bd08c051c6d08b1bcaec6740536b1c1c5d8f3325a7e0a7"
+  },
+  "display_rules": {
+    "strong_fixed_representative": true,
+    "min_independent_strong_clean_product_raw_hashes": 2,
+    "min_cosine": 0.6,
+    "min_matched_fragments": 4,
+    "min_cl_shifted_fragments": 1,
+    "complete_measured_fixed_apex_envelope": true,
+    "one_pair_per_product": true,
+    "no_fixed_panel_count": true,
+    "ranking": "Strong product-run hashes descending; strong precursor-run hashes descending; observed PA6 reference formula; shared N-containing compatible ion count; isotope-specific replicate count; fewer precursor control/coverage and unconditional isotope overlap flags; fixed representative cosine and Cl-H match count; stable pair ID."
+  },
+  "evidence_interpretation": "Selection for display only. No 05.09 scientific classification changed; no confirmed identity, reaction mechanism, polymer backbone origin, certified blank absence, or independent isotope specificity."
+}

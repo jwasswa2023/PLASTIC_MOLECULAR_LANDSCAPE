@@ -1,0 +1,117 @@
+{
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "quantitative_input_folder": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables",
+  "completed_utc": "2026-12-21T18:14:57.666710+00:00",
+  "quantitative_files": 11,
+  "candidate_tables": 11,
+  "authoritative_mgf_files": 10,
+  "authoritative_mgf_spectra": 18090,
+  "prior_spectral_audit_status": "PASS_SPECTRAL_INPUT_IDENTITY_AND_SCAN_PROVENANCE",
+  "verified_raw_mzml_files": 69,
+  "raw_mzml_rehashed": false,
+  "matching_ppm": 5.0,
+  "matching_rt_seconds": 6.0,
+  "polymer_candidate_decisions": [
+    {
+      "polymer": "TPU_Ester",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "ESTER_2_quant (1).csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 2814
+    },
+    {
+      "polymer": "TPU_Ether",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "Ether_2_quant_v2 (1).csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1793
+    },
+    {
+      "polymer": "TPU_Hard",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "Hard_quant_v2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1756
+    },
+    {
+      "polymer": "PET",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "PET_2_quant_V2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1372
+    },
+    {
+      "polymer": "PCL",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "PCL_2_quant_v2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1702
+    },
+    {
+      "polymer": "PA6",
+      "candidates": 2,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "PA6_2_quantv2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1717
+    },
+    {
+      "polymer": "PS",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "PS_2_quant_V2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1373
+    },
+    {
+      "polymer": "PE",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "PE_2_quant_V2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1791
+    },
+    {
+      "polymer": "PP",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "PP_2_quant_V2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 1601
+    },
+    {
+      "polymer": "PVC",
+      "candidates": 1,
+      "perfect_mgf_matches": 1,
+      "perfect_matches_with_six_raw_columns": 1,
+      "recommended_spectral_match_candidate": "PVC_2_quant_v2.csv",
+      "decision": "UNIQUE_PERFECT_MGF_MATCH_PENDING_REPLICATE_QC",
+      "mgf_spectra": 2171
+    }
+  ],
+  "errors": 0,
+  "warnings": 3,
+  "informational_flags": 0,
+  "quality_review_required": true,
+  "issue_counts": {
+    "MGF_SOURCE_SCAN_WITH_ZERO_OR_MISSING_QUANT_INTENSITY": 1,
+    "IDENTICAL_QUANT_REPLICATE_COLUMNS": 1,
+    "HIGH_EXACT_POSITIVE_REPLICATE_EQUALITY": 1
+  },
+  "final_status": "SPECTRAL_LINKAGE_CANDIDATES_IDENTIFIED_QC_PENDING",
+  "scope": "Quantitative feature IDs and m/z/RT versus verified MGF; sample-column mapping to verified mzML filenames or inferred treatment/replicate labels; equality and arithmetic mean diagnostics. No quantitative peak-area reconstruction or verification of independent replicates, no imputation, no filtering, no automatic version selection."
+}

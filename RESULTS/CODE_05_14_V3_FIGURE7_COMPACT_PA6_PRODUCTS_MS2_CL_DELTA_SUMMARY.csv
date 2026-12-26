@@ -1,0 +1,11 @@
+feature_id,general_rank,rank_status,cached_joint_raw_scans,distinct_cached_joint_raw_files,representative_cl_h_pairs,representative_hcl_losses,distinct_delta_motifs,repeated_delta_motifs,evidence_interpretation
+1910,1,GENERAL_HIGHEST_PRIORITY_UNDER_DEFINED_SCREEN,2,2,3,1,5,3,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+1640,2,GENERAL_HIGHEST_PRIORITY_UNDER_DEFINED_SCREEN,2,2,2,0,2,2,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+2201,3,GENERAL_HIGHEST_PRIORITY_UNDER_DEFINED_SCREEN,2,2,0,1,1,1,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+2871,4,GENERAL_HIGHEST_PRIORITY_UNDER_DEFINED_SCREEN,2,2,1,0,1,1,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+2331,5,GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW,3,3,1,0,3,3,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+2332,6,GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW,3,3,4,0,4,3,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+1944,7,GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW,2,2,2,0,2,2,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+1666,11,GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW,2,2,0,1,1,1,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+3104,9,GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW,2,2,5,0,5,5,Exploratory exact mass relationships; not direct MS2 chlorine confirmation
+2524,10,GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW,2,2,0,1,1,1,Exploratory exact mass relationships; not direct MS2 chlorine confirmation

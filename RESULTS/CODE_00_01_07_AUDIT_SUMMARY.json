@@ -1,0 +1,28 @@
+{
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "audit_completed_utc": "2026-12-21T16:36:12.151403+00:00",
+  "mgf_files": 10,
+  "mzml_files": 69,
+  "mgf_blocks": 10818,
+  "mzml_ms1": 66697,
+  "mzml_ms2": 331758,
+  "explicit_scan_references": 41374,
+  "references_matching_raw_ms2": 41374,
+  "blocks_without_explicit_scan_references": 0,
+  "block_linkage_status_counts": {
+    "ALL_REFERENCES_MATCH_MS2": 10818
+  },
+  "errors": 0,
+  "warnings": 12423,
+  "informational_flags": 9,
+  "issue_counts": {
+    "RAW_RT_DIFFERENCE_REVIEW": 10203,
+    "RAW_PRECURSOR_DIFFERENCE_REVIEW": 2220,
+    "RAW_FILE_NOT_REFERENCED_BY_MGF": 9
+  },
+  "ppm_review_tolerance": 10.0,
+  "rt_review_tolerance_seconds": 6.0,
+  "mzml_hashes_computed": true,
+  "status": "REVIEW_REQUIRED",
+  "scope": "XML metadata and MGF peak-line checks; no raw peak-array decoding, merged-spectrum recreation, quantification, or replicate-independence certification"
+}

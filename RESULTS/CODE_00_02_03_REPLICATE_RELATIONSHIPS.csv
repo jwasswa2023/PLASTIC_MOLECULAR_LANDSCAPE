@@ -1,0 +1,133 @@
+candidate_id,table_name,polymer,treatment,test,replicate_1,replicate_2,total_feature_rows,comparable_finite_rows,both_positive_rows,exact_equal_finite_rows,exact_equal_positive_rows,joint_zero_rows,equality_pct_both_positive,entire_column_equal_including_missing,target_replicate,informative_rows_others_differ,mean_matching_rows,mean_matching_pct,mean_relative_tolerance,mean_absolute_tolerance
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,2814,2814,2707,71,0,71,0.0,False,,,,,,
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,2814,2814,2709,71,0,71,0.0,False,,,,,,
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,2814,2814,2705,75,0,75,0.0,False,,,,,,
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,2739,0,0.0,1e-05,1e-06
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,2743,0,0.0,1e-05,1e-06
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,2743,0,0.0,1e-05,1e-06
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,2814,2814,2287,461,0,461,0.0,False,,,,,,
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,2814,2814,2302,446,0,446,0.0,False,,,,,,
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,2814,2814,2296,462,0,462,0.0,False,,,,,,
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,2352,1,0.04251700680272109,1e-05,1e-06
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,2368,0,0.0,1e-05,1e-06
+ESTER_2_quant (1).csv,ESTER_2_quant (1).csv,TPU_Ester,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,2353,2,0.08499787505312367,1e-05,1e-06
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1793,1793,1605,29,0,29,0.0,False,,,,,,
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1793,1793,1603,34,0,34,0.0,False,,,,,,
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1793,1793,1711,59,0,59,0.0,False,,,,,,
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1734,0,0.0,1e-05,1e-06
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1759,0,0.0,1e-05,1e-06
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1764,0,0.0,1e-05,1e-06
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1793,1793,1198,445,0,445,0.0,False,,,,,,
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1793,1793,1196,278,0,278,0.0,False,,,,,,
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1793,1793,1284,280,0,280,0.0,False,,,,,,
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1513,0,0.0,1e-05,1e-06
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1515,0,0.0,1e-05,1e-06
+Ether_2_quant_v2 (1).csv,Ether_2_quant_v2 (1).csv,TPU_Ether,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1348,0,0.0,1e-05,1e-06
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1756,1756,834,129,0,129,0.0,False,,,,,,
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1756,1756,1565,14,0,14,0.0,False,,,,,,
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1756,1756,831,19,0,19,0.0,False,,,,,,
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1737,0,0.0,1e-05,1e-06
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1742,0,0.0,1e-05,1e-06
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1627,0,0.0,1e-05,1e-06
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1756,1756,1625,95,0,95,0.0,False,,,,,,
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1756,1756,1627,96,0,96,0.0,False,,,,,,
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1756,1756,1621,94,2,92,0.12338062924120913,False,,,,,,
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1662,1,0.06016847172081829,1e-05,1e-06
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1660,1,0.060240963855421686,1e-05,1e-06
+Hard_quant_v2.csv,Hard_quant_v2.csv,TPU_Hard,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1661,1,0.060204695966285374,1e-05,1e-06
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1717,1717,1689,1717,1689,28,100.0,True,,,,,,
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1717,1717,1683,18,0,18,0.0,False,,,,,,
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1717,1717,1683,18,0,18,0.0,False,,,,,,
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1699,1,0.05885815185403178,1e-05,1e-06
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1699,1,0.05885815185403178,1e-05,1e-06
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,0,0,,1e-05,1e-06
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1717,1717,1101,593,1,592,0.09082652134423251,False,,,,,,
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1717,1717,1091,600,1,599,0.09165902841429881,False,,,,,,
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1717,1717,1094,593,1,592,0.09140767824497258,False,,,,,,
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1124,0,0.0,1e-05,1e-06
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1117,0,0.0,1e-05,1e-06
+PA6_2_quantv2.csv,PA6_2_quantv2.csv,PA6,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1124,0,0.0,1e-05,1e-06
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1123,1123,1000,293,283,10,28.3,False,,,,,,
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1123,1123,1000,290,281,9,28.1,False,,,,,,
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1123,1123,1107,9,0,9,0.0,False,,,,,,
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1114,0,0.0,1e-05,1e-06
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,833,0,0.0,1e-05,1e-06
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,830,0,0.0,1e-05,1e-06
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1123,1123,697,410,1,409,0.14347202295552366,False,,,,,,
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1123,1123,692,415,1,414,0.14450867052023122,False,,,,,,
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1123,1123,695,409,1,408,0.14388489208633093,False,,,,,,
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,714,0,0.0,1e-05,1e-06
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,708,0,0.0,1e-05,1e-06
+PA6_quantv1.csv,PA6_quantv1.csv,PA6,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,713,0,0.0,1e-05,1e-06
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1702,1702,1537,134,2,132,0.13012361743656473,False,,,,,,
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1702,1702,1539,134,2,132,0.1299545159194282,False,,,,,,
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1702,1702,1540,143,5,138,0.3246753246753247,False,,,,,,
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1559,1,0.06414368184733804,1e-05,1e-06
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1568,1,0.06377551020408163,1e-05,1e-06
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1568,1,0.06377551020408163,1e-05,1e-06
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1702,1702,768,264,0,264,0.0,False,,,,,,
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1702,1702,766,265,0,265,0.0,False,,,,,,
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1702,1702,1395,269,1,268,0.07168458781362007,False,,,,,,
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1433,0,0.0,1e-05,1e-06
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1437,0,0.0,1e-05,1e-06
+PCL_2_quant_v2.csv,PCL_2_quant_v2.csv,PCL,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1438,0,0.0,1e-05,1e-06
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1372,1372,1224,1059,969,90,79.16666666666667,False,,,,,,
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1372,1372,1223,93,2,91,0.1635322976287817,False,,,,,,
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1372,1372,1254,94,2,92,0.1594896331738437,False,,,,,,
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1278,0,0.0,1e-05,1e-06
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1279,0,0.0,1e-05,1e-06
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,313,0,0.0,1e-05,1e-06
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1372,1372,998,188,0,188,0.0,False,,,,,,
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1372,1372,1140,208,0,208,0.0,False,,,,,,
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1372,1372,1001,196,1,195,0.0999000999000999,False,,,,,,
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1176,0,0.0,1e-05,1e-06
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1164,0,0.0,1e-05,1e-06
+PET_2_quant_V2.csv,PET_2_quant_V2.csv,PET,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1184,0,0.0,1e-05,1e-06
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1791,1791,790,751,0,751,0.0,False,,,,,,
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1791,1791,784,41,0,41,0.0,False,,,,,,
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1791,1791,1002,27,0,27,0.0,False,,,,,,
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1764,0,0.0,1e-05,1e-06
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1750,0,0.0,1e-05,1e-06
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1040,2,0.19230769230769232,1e-05,1e-06
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1791,1791,1405,331,3,328,0.21352313167259787,False,,,,,,
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1791,1791,1404,324,0,324,0.0,False,,,,,,
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1791,1791,1400,327,1,326,0.07142857142857142,False,,,,,,
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1464,1,0.06830601092896176,1e-05,1e-06
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1467,1,0.0681663258350375,1e-05,1e-06
+PE_2_quant_V2.csv,PE_2_quant_V2.csv,PE,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1460,0,0.0,1e-05,1e-06
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1601,1601,1243,148,0,148,0.0,False,,,,,,
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1601,1601,1238,150,0,150,0.0,False,,,,,,
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1601,1601,1390,179,1,178,0.07194244604316546,False,,,,,,
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1422,0,0.0,1e-05,1e-06
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1451,0,0.0,1e-05,1e-06
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1453,0,0.0,1e-05,1e-06
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1601,1601,939,447,0,447,0.0,False,,,,,,
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1601,1601,936,444,0,444,0.0,False,,,,,,
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1601,1601,1113,444,0,444,0.0,False,,,,,,
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1157,0,0.0,1e-05,1e-06
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1157,0,0.0,1e-05,1e-06
+PP_2_quant_V2.csv,PP_2_quant_V2.csv,PP,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1154,0,0.0,1e-05,1e-06
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,1373,1373,1017,138,1,137,0.09832841691248771,False,,,,,,
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,1373,1373,999,111,0,111,0.0,False,,,,,,
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,1373,1373,1128,134,1,133,0.08865248226950355,False,,,,,,
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1239,1,0.08071025020177562,1e-05,1e-06
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1262,0,0.0,1e-05,1e-06
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1235,0,0.0,1e-05,1e-06
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,1373,1373,593,550,0,550,0.0,False,,,,,,
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,1373,1373,806,538,0,538,0.0,False,,,,,,
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,1373,1373,595,543,0,543,0.0,False,,,,,,
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,830,0,0.0,1e-05,1e-06
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,835,0,0.0,1e-05,1e-06
+PS_2_quant_V2.csv,PS_2_quant_V2.csv,PS,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,823,0,0.0,1e-05,1e-06
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,chlorination,PAIRWISE_EXACT_EQUALITY,1,2,2171,2171,1395,63,0,63,0.0,False,,,,,,
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,chlorination,PAIRWISE_EXACT_EQUALITY,1,3,2171,2171,1393,61,0,61,0.0,False,,,,,,
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,chlorination,PAIRWISE_EXACT_EQUALITY,2,3,2171,2171,2030,97,0,97,0.0,False,,,,,,
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,2074,0,0.0,1e-05,1e-06
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,2110,0,0.0,1e-05,1e-06
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,chlorination,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,2108,0,0.0,1e-05,1e-06
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,2,2171,2171,968,1036,0,1036,0.0,False,,,,,,
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,hydrolysis,PAIRWISE_EXACT_EQUALITY,1,3,2171,2171,959,948,0,948,0.0,False,,,,,,
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,hydrolysis,PAIRWISE_EXACT_EQUALITY,2,3,2171,2171,1039,933,0,933,0.0,False,,,,,,
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,2,3,,,,,,,,,1,1238,0,0.0,1e-05,1e-06
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,3,,,,,,,,,2,1223,0,0.0,1e-05,1e-06
+PVC_2_quant_v2.csv,PVC_2_quant_v2.csv,PVC,hydrolysis,ARITHMETIC_MEAN_RECONSTRUCTION,1,2,,,,,,,,,3,1135,0,0.0,1e-05,1e-06

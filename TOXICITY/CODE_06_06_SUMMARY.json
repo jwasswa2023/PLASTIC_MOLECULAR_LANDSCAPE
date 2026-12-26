@@ -1,0 +1,187 @@
+{
+  "status": "F6_FEATURES_AND_FIXED_PARTITIONS_READY",
+  "completed_utc": "2026-12-22T01:40:04.326307+00:00",
+  "source_manifest_sha256": "21ccaa3db16f99882b5d7dd36cdaade35b4a80d64b4e3dec8ae313a33c264b1a",
+  "code_06_04_summary_sha256": "f9a739a5cce69fa081822aa70b943f68a66076592fa824aff6f7ba2c6be17ac4",
+  "code_06_05_summary_sha256": "6e16cdf4a3dad2f9a39fd88f4d75a3c7e10f00cf6fe799bf10cf8892b05613be",
+  "inputs": {
+    "CODE_06_05_SPECTRUM_REGISTRY.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_05_SPECTRUM_REGISTRY.csv",
+      "sha256": "fe8546744711b8f326d7cb399045790070b4a0ba0ff76707e61847c154f87750",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "CODE_06_05_MODELING_TARGETS.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_05_MODELING_TARGETS.csv",
+      "sha256": "cbe1ab0f96c9ece962b6eb7c944b764f360640a4e891bf3094517cb942404046",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "CODE_06_05_FIXED_PARTITIONS.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_05_FIXED_PARTITIONS.csv",
+      "sha256": "ec6a690e5aec4ca17a20da5dcd89f0bcc73838d979cd962e49d0314f68e2d3bb",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "CODE_06_05_DATASET_MANIFEST.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_05_DATASET_MANIFEST.csv",
+      "sha256": "c10ddb766906d81ad9fb3c17eb188cb35238de6ab60f5fffcde59de12c9a6873",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "OLD_SHARED_SPECTRAL_PEAK_ARRAYS": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/02_MASSBANK_SPECTRA/SHARED_BULK_LIBRARY/COMPLETE_PROCESSED_LIBRARY/20261203_000458/SHARED_EXPERIMENTAL_MS2_PEAKS.npz",
+      "sha256": "b6f86dc01cc4cec5e8a6c76c6ed2b02fb6537d9fa0c9c9d4fb2684f04acef933",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "old_F6_config": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/00_DATA_INVENTORY/LATEST_CODE_06_CONFIGURATION.json",
+      "sha256": "33dbc29c6d1e2bb3a53ea961826eab1f17a78f1d654cd477a699ad936dbca96f",
+      "verification": "SHA256_RECORDED_NOW"
+    },
+    "old_F6_manifest": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/03_SPECTRAL_FEATURES/20261203_013051/MANIFESTS/MANIFEST_SPECTRAL_FEATURES.csv",
+      "sha256": "351186b303f64dda4ce537b62d51079e1c3559b1ebf170344bdd2c26737c1275",
+      "verification": "SHA256_RECORDED_NOW"
+    },
+    "old_F6_names": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/03_SPECTRAL_FEATURES/20261203_013051/METADATA/F6_COMBINED_FEATURE_NAMES.csv",
+      "sha256": "b02f00f1ac968c75157c09728e2020cb1aeef1c4fb8dd63e42689a1d6074adeb",
+      "verification": "SHA256_RECORDED_NOW"
+    },
+    "old_F6_registry": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/03_SPECTRAL_FEATURES/20261203_013051/METADATA/FEATURE_ROW_REGISTRY.csv",
+      "sha256": "d834ae04609d790f9e2d73a9bdc3205ef11d22f74ec8d45226f26453aa078a6b",
+      "verification": "SHA256_RECORDED_NOW"
+    },
+    "old_F6_matrix": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/03_SPECTRAL_FEATURES/20261203_013051/FEATURE_MATRICES/F6_COMBINED.npz",
+      "sha256": "da9d8f59da65598754f2434efe5be2593ef374e3cfd4cad1a8ee29cd2eac40b7",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    }
+  },
+  "representation_id": "F6_COMBINED",
+  "preprocessing": {
+    "representation_id": "F6_COMBINED",
+    "fragment_minimum_mz": 0.0,
+    "fragment_maximum_mz_exclusive": 1500.0,
+    "fragment_bin_width": 1.0,
+    "neutral_loss_minimum": 0.0,
+    "neutral_loss_maximum_exclusive": 1500.0,
+    "neutral_loss_bin_width": 1.0,
+    "minimum_positive_precursor_fragment_difference": 0.01,
+    "minimum_valid_peaks": 5,
+    "minimum_relative_intensity": 0.0,
+    "intensity_normalization": "base_peak",
+    "square_root_intensity_transformation": true,
+    "within_bin_intensity_aggregation": "maximum",
+    "exact_duplicate_peak_aggregation": "sum",
+    "allowed_ion_modes": [
+      "positive",
+      "negative"
+    ],
+    "neutral_loss_definition": "precursor_mz_minus_fragment_mz",
+    "neutral_loss_charge_correction_performed": false,
+    "fragment_bin_count": 1500,
+    "neutral_loss_bin_count": 1500,
+    "descriptor_names": [
+      "log1p_peak_count",
+      "normalized_total_intensity",
+      "mean_relative_intensity",
+      "median_relative_intensity",
+      "SD_relative_intensity",
+      "spectral_entropy",
+      "normalized_spectral_entropy",
+      "effective_peak_count",
+      "top1_intensity_fraction",
+      "top3_intensity_fraction",
+      "top5_intensity_fraction",
+      "top10_intensity_fraction",
+      "fraction_peaks_above_10pct",
+      "fraction_peaks_above_50pct",
+      "minimum_fragment_mz",
+      "maximum_fragment_mz",
+      "mean_fragment_mz",
+      "median_fragment_mz",
+      "SD_fragment_mz",
+      "fragment_mz_range",
+      "fragment_mz_Q25",
+      "fragment_mz_Q75",
+      "intensity_weighted_fragment_mz",
+      "intensity_weighted_fragment_mz_SD",
+      "base_peak_mz",
+      "median_adjacent_peak_spacing",
+      "base_peak_to_precursor_ratio",
+      "weighted_fragment_to_precursor_ratio",
+      "fraction_peaks_above_precursor",
+      "intensity_fraction_above_precursor",
+      "intensity_fraction_below_half_precursor",
+      "intensity_fraction_near_precursor",
+      "log1p_neutral_loss_count",
+      "minimum_neutral_loss",
+      "maximum_neutral_loss",
+      "mean_neutral_loss",
+      "median_neutral_loss",
+      "SD_neutral_loss",
+      "neutral_loss_Q25",
+      "neutral_loss_Q75",
+      "intensity_weighted_neutral_loss",
+      "neutral_loss_entropy",
+      "fraction_peaks_with_positive_loss",
+      "neutral_loss_available"
+    ],
+    "precursor_feature_names": [
+      "precursor_mz",
+      "ion_mode_positive",
+      "ion_mode_negative"
+    ],
+    "molecular_structure_predictive_input": false,
+    "target_predictive_input": false,
+    "global_scaling_performed": false,
+    "global_feature_selection_performed": false
+  },
+  "feature_shape": [
+    31650,
+    3047
+  ],
+  "feature_dtype": "float32",
+  "nonzero_values": 2969554,
+  "feature_density": 0.030792507690209883,
+  "feature_name_sha256": "5016b88f31bbe5de63bfd8205423ef1147a448ddecc70e54a6a5e5c99e879b22",
+  "frozen_spectra": 31650,
+  "encoded_spectra": 31650,
+  "failed_spectra": 0,
+  "frozen_endpoints": 415,
+  "feature_ready_endpoints": 415,
+  "feature_ready_regression": 2,
+  "feature_ready_classification": 413,
+  "identical_F6_hashes_across_leakage_components": 0,
+  "cross_partition_endpoint_F6_hashes": 0,
+  "historical_F6_replay": {
+    "status": "PASS",
+    "common_spectra": 31650,
+    "new_only_spectra": 0,
+    "historical_only_spectra": 542,
+    "exact_rows": 31650,
+    "rows_within_tolerance": 31650,
+    "rows_outside_tolerance": 0,
+    "max_absolute_difference": 0.0,
+    "rtol": 1e-06,
+    "atol": 1e-06
+  },
+  "input_partitions_unchanged": true,
+  "global_scaling": false,
+  "global_feature_selection": false,
+  "model_training_performed": false,
+  "notes": [],
+  "blockers": [],
+  "outputs_sha256": {
+    "CODE_06_06_F6_COMBINED.npz": "38c5b0b4e729a1f6beb08e924424dc9d69254b27a141b524a7ea8af28fb21f19",
+    "CODE_06_06_F6_FEATURE_NAMES.csv": "43f6ec5fe674975a8a90ff34f500526742530d8c41e2cc3e871fbb08dad1463a",
+    "CODE_06_06_FEATURE_REGISTRY.csv": "2081a70a98230a9d7c38fc782c059ad6a902491dc252a2bc635e47f1c23d2187",
+    "CODE_06_06_FEATURE_COLLISION_AUDIT.csv": "5fc0cf21621dc86bff97b819c1c0e3d333a12ae54723a895aceacc3460d34d5f",
+    "CODE_06_06_ENDPOINT_FEATURE_READINESS.csv": "f4d2d503ced5974bbc2a5e08de8be2b6a365d67194f2a67199d205691b5b3efa"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  }
+}

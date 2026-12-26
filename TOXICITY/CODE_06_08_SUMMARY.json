@@ -1,0 +1,370 @@
+{
+  "status": "FROZEN_TOXICITY_MODELS_APPLIED",
+  "version": "06.08.1",
+  "completed_utc": "2026-12-23T01:58:34.602681+00:00",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "source_scale_only": true,
+  "LC50_units_independently_verified": false,
+  "representation_id": "F6_COMBINED",
+  "feature_name_sha256": "5016b88f31bbe5de63bfd8205423ef1147a448ddecc70e54a6a5e5c99e879b22",
+  "preprocessing": {
+    "representation_id": "F6_COMBINED",
+    "fragment_minimum_mz": 0.0,
+    "fragment_maximum_mz_exclusive": 1500.0,
+    "fragment_bin_width": 1.0,
+    "neutral_loss_minimum": 0.0,
+    "neutral_loss_maximum_exclusive": 1500.0,
+    "neutral_loss_bin_width": 1.0,
+    "minimum_positive_precursor_fragment_difference": 0.01,
+    "minimum_valid_peaks": 5,
+    "minimum_relative_intensity": 0.0,
+    "intensity_normalization": "base_peak",
+    "square_root_intensity_transformation": true,
+    "within_bin_intensity_aggregation": "maximum",
+    "exact_duplicate_peak_aggregation": "sum",
+    "allowed_ion_modes": [
+      "positive",
+      "negative"
+    ],
+    "neutral_loss_definition": "precursor_mz_minus_fragment_mz",
+    "neutral_loss_charge_correction_performed": false,
+    "fragment_bin_count": 1500,
+    "neutral_loss_bin_count": 1500,
+    "descriptor_names": [
+      "log1p_peak_count",
+      "normalized_total_intensity",
+      "mean_relative_intensity",
+      "median_relative_intensity",
+      "SD_relative_intensity",
+      "spectral_entropy",
+      "normalized_spectral_entropy",
+      "effective_peak_count",
+      "top1_intensity_fraction",
+      "top3_intensity_fraction",
+      "top5_intensity_fraction",
+      "top10_intensity_fraction",
+      "fraction_peaks_above_10pct",
+      "fraction_peaks_above_50pct",
+      "minimum_fragment_mz",
+      "maximum_fragment_mz",
+      "mean_fragment_mz",
+      "median_fragment_mz",
+      "SD_fragment_mz",
+      "fragment_mz_range",
+      "fragment_mz_Q25",
+      "fragment_mz_Q75",
+      "intensity_weighted_fragment_mz",
+      "intensity_weighted_fragment_mz_SD",
+      "base_peak_mz",
+      "median_adjacent_peak_spacing",
+      "base_peak_to_precursor_ratio",
+      "weighted_fragment_to_precursor_ratio",
+      "fraction_peaks_above_precursor",
+      "intensity_fraction_above_precursor",
+      "intensity_fraction_below_half_precursor",
+      "intensity_fraction_near_precursor",
+      "log1p_neutral_loss_count",
+      "minimum_neutral_loss",
+      "maximum_neutral_loss",
+      "mean_neutral_loss",
+      "median_neutral_loss",
+      "SD_neutral_loss",
+      "neutral_loss_Q25",
+      "neutral_loss_Q75",
+      "intensity_weighted_neutral_loss",
+      "neutral_loss_entropy",
+      "fraction_peaks_with_positive_loss",
+      "neutral_loss_available"
+    ],
+    "precursor_feature_names": [
+      "precursor_mz",
+      "ion_mode_positive",
+      "ion_mode_negative"
+    ],
+    "molecular_structure_predictive_input": false,
+    "target_predictive_input": false,
+    "global_scaling_performed": false,
+    "global_feature_selection_performed": false
+  },
+  "selection_lock_sha256": "02f541ff7b9cf78ee722c6e3ce30a83c46e0650f895d752c64c4ed95ffca4022",
+  "retention_source": "validation_only",
+  "test_used_for_selection": false,
+  "test_used_for_threshold": false,
+  "retraining": false,
+  "all_data_refit": false,
+  "models_applied": {
+    "regression": 2,
+    "classification": 265
+  },
+  "feature_shape": [
+    17495,
+    3047
+  ],
+  "retained_polymer_features": 17496,
+  "predicted_polymer_features": 17495,
+  "excluded_polymer_features": 1,
+  "exclusion_reasons": {
+    "INSUFFICIENT_VALID_PEAKS": 1
+  },
+  "per_polymer": [
+    {
+      "polymer": "TPU_Ester",
+      "retained_features": 2814,
+      "predicted_features": 2814,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "TPU_Ether",
+      "retained_features": 1761,
+      "predicted_features": 1761,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "TPU_Hard",
+      "retained_features": 1722,
+      "predicted_features": 1722,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "PET",
+      "retained_features": 1348,
+      "predicted_features": 1348,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "PCL",
+      "retained_features": 1684,
+      "predicted_features": 1683,
+      "excluded_features": 1
+    },
+    {
+      "polymer": "PA6",
+      "retained_features": 1720,
+      "predicted_features": 1720,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "PS",
+      "retained_features": 1276,
+      "predicted_features": 1276,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "PE",
+      "retained_features": 1483,
+      "predicted_features": 1483,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "PP",
+      "retained_features": 1571,
+      "predicted_features": 1571,
+      "excluded_features": 0
+    },
+    {
+      "polymer": "PVC",
+      "retained_features": 2117,
+      "predicted_features": 2117,
+      "excluded_features": 0
+    }
+  ],
+  "group_coverage": [
+    {
+      "grouping": "response_class",
+      "group": "Depleted",
+      "retained": 4136,
+      "predicted": 4136,
+      "excluded": 0
+    },
+    {
+      "grouping": "response_class",
+      "group": "Induced",
+      "retained": 6870,
+      "predicted": 6869,
+      "excluded": 1
+    },
+    {
+      "grouping": "response_class",
+      "group": "Persistent",
+      "retained": 6490,
+      "predicted": 6490,
+      "excluded": 0
+    },
+    {
+      "grouping": "hydro_reproducible",
+      "group": "False",
+      "retained": 4016,
+      "predicted": 4016,
+      "excluded": 0
+    },
+    {
+      "grouping": "hydro_reproducible",
+      "group": "True",
+      "retained": 13480,
+      "predicted": 13479,
+      "excluded": 1
+    },
+    {
+      "grouping": "chloro_reproducible",
+      "group": "False",
+      "retained": 1232,
+      "predicted": 1232,
+      "excluded": 0
+    },
+    {
+      "grouping": "chloro_reproducible",
+      "group": "True",
+      "retained": 16264,
+      "predicted": 16263,
+      "excluded": 1
+    }
+  ],
+  "treatment_occurrence_rule": "Positive intensity in at least two of three treatment replicates, verified directly against quant tables.",
+  "response_classes_rechecked_by_exact_enumeration": true,
+  "predictions_are_feature_level_not_measured_toxicity": true,
+  "applicability_domain_assessed": false,
+  "prediction_unit": "Original regression source scale; no independent unit confirmation or conversion.",
+  "activity_label": "EPA experimental mc_hitc summary activity, not experimental activity of polymer features.",
+  "limitations": [
+    "Merged MS/MS feature spectra may combine treatment observations; same feature prediction reused for both treatments when detected in both.",
+    "Validation and held-out test metrics are chemical-level; individual-spectrum deployment is not separately calibrated.",
+    "No independent applicability-domain certification or mixture/concentration-based hazard calculation.",
+    "A negative test R2 is flagged in the manifest; never used to change the locked set."
+  ],
+  "inputs": {
+    "06.07_summary": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_07_SUMMARY.json",
+      "sha256": "708b6a7d1960c1df088b7a1da27698b6a64b387d1068cc8c452b321d002b7e8d"
+    },
+    "06.06_summary": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_06_SUMMARY.json",
+      "sha256": "a78bd1dfe515fbde381d114e4149e89bcce714f9fba2ae36a31d26df3c47fbf9"
+    },
+    "F6_names": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_06_F6_FEATURE_NAMES.csv",
+      "sha256": "43f6ec5fe674975a8a90ff34f500526742530d8c41e2cc3e871fbb08dad1463a"
+    },
+    "frozen_models": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_07_MODEL_CHECKPOINT.sqlite",
+      "sha256": "02a62f36da322cd959ae805b1fba9082a5f3e10a65ae04673f9a8e63251fe6dc"
+    },
+    "model_manifest": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_07_MODEL_MANIFEST.csv",
+      "sha256": "f519c3806e8353107440ee5526d7e9786e280d4085bbb7f2a2d3b2e2dbd0a43c"
+    },
+    "audit": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/RESULTS/CODE_00_03_09_FINAL_SUMMARY.json",
+      "sha256": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7"
+    },
+    "figure2_summary": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/RESULTS/FIGURE_2_RUN_SUMMARY.json",
+      "sha256": "2860c3520baeabdcaab4fa15e5bf63e1a468d2fdbbdf3116fe02d0bb74597949"
+    },
+    "figure2_responses": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/RESULTS/FIGURE_2_FEATURE_LEVEL_RESPONSE.csv",
+      "sha256": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482"
+    },
+    "replicate_mapping": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/RESULTS/CODE_00_03_04_REPLICATE_AUDIT.csv",
+      "sha256": "f49579a0adb75843ec9ced6ca277b3d27f689cc0ce90a97c4deba991805c87ce"
+    },
+    "figure3_representation_manifest": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/RESULTS/FIGURE_3_REPRESENTATION_MANIFEST.json",
+      "sha256": "eefc80ec3f72f13116ee8786b63a56fc40c2e6d3ca2a4cf1b9534836e49d058b"
+    },
+    "TPU_Ester_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/Ester_quant.csv",
+      "sha256": "c789ce566f28b2c9763dd5a76791a7b49da9ba1fdbb8fc17b7d112ff1334d451"
+    },
+    "TPU_Ester_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/Ester.mgf",
+      "sha256": "b6cd06464960e3298cb055ba1dc8ae78a7e17801e1e09109adb097fb5a75d68c"
+    },
+    "TPU_Ether_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/Ether_quant.csv",
+      "sha256": "c95edea2515537aa50414a48857e9c5147592398591e701c3d32a2aeb45bca97"
+    },
+    "TPU_Ether_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/Ether.mgf",
+      "sha256": "53036f778b114947dc4d6ff4ed10ab2e26b0c8d7045e1f8d72826272a9140d3f"
+    },
+    "TPU_Hard_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/Hard_quant.csv",
+      "sha256": "55545a74559a4f114a4542186d88e01d13b1a788f72646bc0c76b30b0fbd75ab"
+    },
+    "TPU_Hard_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/Hard.mgf",
+      "sha256": "856c61e089e366c102f808a166753932c6771a06197bbec1d9203d75a0a2c92c"
+    },
+    "PET_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PET_quant.csv",
+      "sha256": "66b4def43aac5b841d936d72bcc444db37a61169015d1effbeec0617514109d7"
+    },
+    "PET_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PET.mgf",
+      "sha256": "58f8244783bce75f1b7bd03cc2d15132af044297d7b70bd73892f715429fff53"
+    },
+    "PCL_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PCL_quant.csv",
+      "sha256": "398ae8966d477384f3d9ae862d0c84b047bbd803cf7529804e6ed6d30f661ec0"
+    },
+    "PCL_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PCL.mgf",
+      "sha256": "5e62b67784422250f078d0db1c0717d21ba5436252ee6445df4a52ecafddecc6"
+    },
+    "PA6_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PA6_quant.csv",
+      "sha256": "a3f60be54b84d5c9d4fe4f8fcab9dbd6f45f2a0bb0a5c9cc1b472c5e91b0cfab"
+    },
+    "PA6_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PA6.mgf",
+      "sha256": "d0096f85f057432db19d74ea8b794b8f1f24d089e0b467ee47d61b88fbdd1fe8"
+    },
+    "PS_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PS_quant.csv",
+      "sha256": "928a7f3ecbb14c1abebb3f2015352242eb82855b589c68bc2e9377fb7b34731b"
+    },
+    "PS_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PS.mgf",
+      "sha256": "4f19456eace384a2b5636eedf14ff40bbe4b906506d324ba65e05aedde57c0be"
+    },
+    "PE_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PE_quant.csv",
+      "sha256": "b9237de18f166356cb76f6f2911f3ff6fc7cb0b3f6319f4d9fee12066e5b2433"
+    },
+    "PE_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PE.mgf",
+      "sha256": "18aa8ea4ad5575cb06943cf36d13552b6ea04170b6fa1cdebc5a781cb7bf092d"
+    },
+    "PP_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PP_quant.csv",
+      "sha256": "3254981301f65136781883ce90301a68d84ee0a06917f122512278d8abda25e1"
+    },
+    "PP_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PP.mgf",
+      "sha256": "d26e47a471b23c35b92156e0231e916a25d1dc9aa36e393c43937e87c6bb47d6"
+    },
+    "PVC_quant": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PVC_quant.csv",
+      "sha256": "f30137324ba6915e0c1db6a0721b6743c2879f8f19d67b34d942a582ae7b7c11"
+    },
+    "PVC_mgf": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PVC.mgf",
+      "sha256": "d03df936ea96cc8f0f796851b543b1f67979223503b6b53e33022062b4f73978"
+    }
+  },
+  "outputs_sha256": {
+    "CODE_06_08_POLYMER_FEATURE_REGISTRY.csv": "777f0c56a78bd769656e8b1a1a449ad50e2f2267a53b6f8b25e44127f363b3cf",
+    "CODE_06_08_POLYMER_REGRESSION_PREDICTIONS.csv": "27b9487bcaca0dc092be5034b6aefb89411e752d69ed41245b741b7e7684cbf5",
+    "CODE_06_08_POLYMER_CLASSIFICATION_PROBABILITIES.csv": "d03af1eea233d13bca85e39b79ba681d4e4aa5f1928c33ca9c05662c428b11b5",
+    "CODE_06_08_POLYMER_CLASSIFICATION_CALLS.csv": "9d1d349677519f6cf2352cf4b2868140cdbc03f188cf08cb8adec7c4e09b1f2a",
+    "CODE_06_08_APPLIED_MODEL_MANIFEST.csv": "80637544fb03cc68520dbd6e5daedb9639b501f14d6dfde70e845b0fe8a3e66d"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "lightgbm": "4.6.0"
+  }
+}

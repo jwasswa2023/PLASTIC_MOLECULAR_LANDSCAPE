@@ -1,0 +1,141 @@
+{
+  "status": "FIGURE5_HISTORICAL_SCAN_SUPPORTED_CANDIDATE_VIEW_GENERATED",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "created_utc": "2026-12-23T17:56:44.125535+00:00",
+  "historical_source_file": "ALL_SCAN_IDS.csv",
+  "historical_scan_sha256": "4ba8f091746616cc92b55b47daa9432b888ee1ee2356685ee175ff7b21414d24",
+  "historical_group_sha256": "4f5118b8aa9760edb52ae00c0670740f70dee44ddc979c150bbb1df8d6159c47",
+  "sources": [
+    {
+      "polymer": "PA6",
+      "file": "PA6.csv",
+      "sha256": "2781b82409fd3c9cbf414f536471086198b7e4dffad2d677ae29aa74a03768ef",
+      "rows": 103
+    },
+    {
+      "polymer": "PCL",
+      "file": "PCL.csv",
+      "sha256": "8b2cc189d98944b3b2ca45b6b6a5fcdad8a2917bbafcff4899cde3a1ba016b9f",
+      "rows": 807
+    },
+    {
+      "polymer": "PE",
+      "file": "PE.csv",
+      "sha256": "c9dbd002b874a53fa8517e4fba4f386195efa820e421cc5721d1c8a0b7fa3e61",
+      "rows": 1036
+    },
+    {
+      "polymer": "PET",
+      "file": "PET.csv",
+      "sha256": "420fa04fa4226876ddc0a4b3f080513029ecb7f7677cbb1d42369143d3a4b436",
+      "rows": 144
+    },
+    {
+      "polymer": "PP",
+      "file": "PP.csv",
+      "sha256": "bd64807df6862fc1c63b077f4d1639d29f8c4afea8590acd7c878ae547f7ccf5",
+      "rows": 795
+    },
+    {
+      "polymer": "PS",
+      "file": "PS.csv",
+      "sha256": "8522fca1e4fade3ab7af05952509a0eafe1e92dfee6b9f1ecff36cd6eda235a6",
+      "rows": 690
+    },
+    {
+      "polymer": "PVC",
+      "file": "PVC.csv",
+      "sha256": "a0c4b085baebbc075484479470fd78c933c58b13b5c38dc072847515b81eebe8",
+      "rows": 969
+    }
+  ],
+  "historical_expected_unchanged_occurrences": 87,
+  "historical_exact_scan_metadata_matches": 87,
+  "historical_scan_status_counts": {
+    "EXACT_HISTORICAL_SCAN_AND_METADATA_MATCH": 87
+  },
+  "historical_anchor_hit_ids": 164,
+  "archived_control_status": "ARCHIVED_CONTROL_REPORT_HASH_VERIFIED",
+  "current_linkage_provenance": "UPSTREAM_LINKAGE_HASH_VERIFIED",
+  "background_library_tokens": 134,
+  "target_names": 33,
+  "input_gnps_rows": 4544,
+  "combined_rows": 122,
+  "candidate_names": 33,
+  "candidate_rows": 115,
+  "candidate_polymer_name_occurrences": 107,
+  "strict_library_qc_pass_names": 29,
+  "strict_library_qc_pass_rows": 82,
+  "current_linked_candidate_rows": 91,
+  "per_polymer": [
+    {
+      "polymer": "PA6",
+      "historical_candidate_names": 10,
+      "current_candidate_names": 9,
+      "current_strict_library_pass_names": 7,
+      "stricter_review_names": 2
+    },
+    {
+      "polymer": "PCL",
+      "historical_candidate_names": 14,
+      "current_candidate_names": 14,
+      "current_strict_library_pass_names": 10,
+      "stricter_review_names": 4
+    },
+    {
+      "polymer": "PE",
+      "historical_candidate_names": 20,
+      "current_candidate_names": 20,
+      "current_strict_library_pass_names": 13,
+      "stricter_review_names": 7
+    },
+    {
+      "polymer": "PET",
+      "historical_candidate_names": 7,
+      "current_candidate_names": 11,
+      "current_strict_library_pass_names": 9,
+      "stricter_review_names": 2
+    },
+    {
+      "polymer": "PP",
+      "historical_candidate_names": 19,
+      "current_candidate_names": 19,
+      "current_strict_library_pass_names": 12,
+      "stricter_review_names": 7
+    },
+    {
+      "polymer": "PS",
+      "historical_candidate_names": 12,
+      "current_candidate_names": 12,
+      "current_strict_library_pass_names": 8,
+      "stricter_review_names": 4
+    },
+    {
+      "polymer": "PVC",
+      "historical_candidate_names": 22,
+      "current_candidate_names": 22,
+      "current_strict_library_pass_names": 17,
+      "stricter_review_names": 5
+    }
+  ],
+  "settings": {
+    "MQScore_strictly_greater_than": 0.7,
+    "strict_review_mass_ppm": 5.0,
+    "historical_anchor_score_tolerance": 5e-06,
+    "historical_anchor_rt_seconds": 6,
+    "explicit_aliases": {
+      "n-lauryldiethanolamine": "lauryldiethanolamine",
+      "n-lauryl diethanolamine": "lauryldiethanolamine",
+      "lauryl diethanolamine": "lauryldiethanolamine",
+      "triphenyl phosphate": "triphenylphosphate"
+    }
+  },
+  "scope": "Figure reproduces original-rule library candidate occurrence (MQScore >0.70 and historical 22 DI-water name exclusions). Five unchanged polymers restricted to exact original raw filename/scan/score/RT/precursor evidence. PA6/PET mapped from replacement GNPS2 library names or reported structure/accession, not transferred old scans. Broader library background, strict mass/metadata and ambiguous name evidence remain flagged for review; dots identify candidate occurrences without a strict library pass. Neither historical-rule inclusion nor strict library QC establishes current chromatographic blank absence, current quantitative feature assignment or confirmed structure. Use current-linkage fields and independently validated precursor evidence before Figure 6.",
+  "output_sha256": {
+    "CODE_03_04_V2_FIGURE5_COMBINED_ROWS.csv": "492f5ea9826cb4d66a1f1460449513500169958babcc38a8761d28cf5734d370",
+    "CODE_03_04_V2_HISTORICAL_SCAN_AUDIT.csv": "c314baf90fe438744e04dd72e42483d9049c71473cc10d1f7128169af2911e88",
+    "CODE_03_04_V2_FIGURE5_PRESENCE_TABLE.csv": "a3ec277d1a960d6d2e448ef35985f49daf57a0e2cdd953adace8e452bd3b60ea",
+    "FIGURE_5_HISTORICAL_SCAN_SUPPORTED.png": "863df2bccb303f28468f19adb94442e134d220bc470565997782a2c1cf1716e5",
+    "FIGURE_5_HISTORICAL_SCAN_SUPPORTED.pdf": "04b43f2bb4177856da556d0c499387b3c9b808d647154ee33b1fdc4f218ab9f0"
+  }
+}

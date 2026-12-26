@@ -1,0 +1,31 @@
+{
+  "final_status": "COMPACT_FIGURE7_PANEL_H_REPLACED",
+  "source_summary_sha256": "aa30ee220da2a58738eb4f5233f4f23ba6191226e5bb3e9db038bec96b337368",
+  "excluded_feature_id": "3086",
+  "replacement_feature_id": "1666",
+  "replacement_original_rank": 11,
+  "selected_feature_ids": [
+    "1910",
+    "1640",
+    "2201",
+    "2871",
+    "2331",
+    "2332",
+    "1944",
+    "1666",
+    "3104",
+    "2524"
+  ],
+  "display_qc_relative_tolerance": 0.25,
+  "display_qc": "Fixed representative apex M+2k/M ratios within \u00b125% relative of chlorine-only binomial expectation; no change to original ranking or validation categories.",
+  "output_sha256": {
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS.pdf": "f14948b1d96e9cf93e4c73d2fa073deb94ecea76ecffe941658c8696aa464a74",
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS.png": "be5f3effbc1b3b60745eca009d8b390591bf929549fcfaf9ea75937d26f6a0df",
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS.svg": "f6dac10dfda5babafca35763b10b47062d0bb145b3af77c424f89a84f1856378",
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS_MS2_CL_DELTA_AUDIT.csv": "cef8ea5c1cc43a1082b1c46ed207a00fb4bd27f8d79f80dd8a7c887354b8897a",
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS_MS2_CL_DELTA_SUMMARY.csv": "da8f9844808f88f9d476660d4f9bf6d2db435cb9a1418be3b3c23ad2385a14fd",
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS_PANEL_AUDIT.csv": "afb8eb1c6adacfc20e9939dd66f975aa7b8a5f134733413ff2ed97699d3d8cce",
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS_REPLACEMENT_AUDIT.csv": "2dd0bead0874dce9dd94d5ad97344e7ae304391090ea0e0542072562cdc4aee1",
+    "CODE_05_14_V3_FIGURE7_COMPACT_PA6_PRODUCTS_SELECTED_CANDIDATES.csv": "9ed76780d9e091168e0654fc4714b7ad63dedeade07abb9b93456a9358b96601"
+  }
+}

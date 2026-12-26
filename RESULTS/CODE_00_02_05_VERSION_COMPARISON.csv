@@ -1,0 +1,7 @@
+polymer,candidate_a,candidate_b,candidate_a_rows,candidate_b_rows,common_verified_mgf_features,treatment,replicate,comparable_finite_rows,exact_equal_values,different_finite_values,both_positive_rows,exact_equal_positive_values
+PA6,PA6_2_quantv2.csv,PA6_quantv1.csv,1717,1123,138,chlorination,1,138,67,71,125,65
+PA6,PA6_2_quantv2.csv,PA6_quantv1.csv,1717,1123,138,chlorination,2,138,138,0,135,135
+PA6,PA6_2_quantv2.csv,PA6_quantv1.csv,1717,1123,138,chlorination,3,138,138,0,136,136
+PA6,PA6_2_quantv2.csv,PA6_quantv1.csv,1717,1123,138,hydrolysis,1,138,138,0,99,99
+PA6,PA6_2_quantv2.csv,PA6_quantv1.csv,1717,1123,138,hydrolysis,2,138,138,0,105,105
+PA6,PA6_2_quantv2.csv,PA6_quantv1.csv,1717,1123,138,hydrolysis,3,138,138,0,101,101

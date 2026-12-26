@@ -1,0 +1,48 @@
+{
+  "old_root": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY",
+  "new_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-21T17:05:55.912654+00:00",
+  "collections": {
+    "NEW": {
+      "mzml_paths": 69,
+      "unique_mzml_sha256": 69,
+      "mgf_paths": 10,
+      "unique_mgf_sha256": 10,
+      "mgf_spectra_by_path_NOT_unique_study_features": 10818,
+      "explicit_scan_refs_by_path": 41374,
+      "verified_ms2_refs_by_path": 41374
+    },
+    "OLD": {
+      "mzml_paths": 69,
+      "unique_mzml_sha256": 69,
+      "mgf_paths": 29,
+      "unique_mgf_sha256": 19,
+      "mgf_spectra_by_path_NOT_unique_study_features": 110548,
+      "explicit_scan_refs_by_path": 144911,
+      "verified_ms2_refs_by_path": 144911
+    }
+  },
+  "new_raw_files_with_identical_old_bytes": 69,
+  "new_raw_files_total": 69,
+  "new_mgf_files_with_identical_old_bytes": 0,
+  "new_mgf_files_total": 10,
+  "raw_pair_status_counts": {
+    "IDENTICAL_BYTES_SAME_RUN_NAME": 69
+  },
+  "mgf_pair_status_counts": {
+    "DIFFERENT_BYTES": 22,
+    "OLD_ONLY": 7
+  },
+  "audit_issue_counts": {
+    "NO_EXPLICIT_RAW_SCAN_REFERENCE": 74343,
+    "MGF_MISSING_OR_INVALID_RT": 72513
+  },
+  "audit_severity_counts": {
+    "WARNING": 146856
+  },
+  "coordinate_matching_ppm": 5.0,
+  "coordinate_matching_rt_seconds": 6.0,
+  "raw_metadata_review_ppm": 10.0,
+  "raw_metadata_review_rt_seconds": 6.0,
+  "scope": "SHA-256 byte identity, MGF structural checks, mzML metadata/scan provenance, and coordinate candidate overlap. Not raw peak-array reconstruction, experimental replicate independence, or definitive one-to-one feature identity."
+}

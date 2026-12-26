@@ -1,0 +1,135 @@
+{
+  "status": "FIGURE5_LIBRARY_CANDIDATE_INVENTORY_GENERATED",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "created_utc": "2026-12-23T17:42:17.997137+00:00",
+  "historical_original_scan_sha256": "4ba8f091746616cc92b55b47daa9432b888ee1ee2356685ee175ff7b21414d24",
+  "historical_group_sha256": "4f5118b8aa9760edb52ae00c0670740f70dee44ddc979c150bbb1df8d6159c47",
+  "sources": [
+    {
+      "polymer": "PA6",
+      "file": "PA6.csv",
+      "sha256": "2781b82409fd3c9cbf414f536471086198b7e4dffad2d677ae29aa74a03768ef",
+      "rows": 103
+    },
+    {
+      "polymer": "PCL",
+      "file": "PCL.csv",
+      "sha256": "8b2cc189d98944b3b2ca45b6b6a5fcdad8a2917bbafcff4899cde3a1ba016b9f",
+      "rows": 807
+    },
+    {
+      "polymer": "PE",
+      "file": "PE.csv",
+      "sha256": "c9dbd002b874a53fa8517e4fba4f386195efa820e421cc5721d1c8a0b7fa3e61",
+      "rows": 1036
+    },
+    {
+      "polymer": "PET",
+      "file": "PET.csv",
+      "sha256": "420fa04fa4226876ddc0a4b3f080513029ecb7f7677cbb1d42369143d3a4b436",
+      "rows": 144
+    },
+    {
+      "polymer": "PP",
+      "file": "PP.csv",
+      "sha256": "bd64807df6862fc1c63b077f4d1639d29f8c4afea8590acd7c878ae547f7ccf5",
+      "rows": 795
+    },
+    {
+      "polymer": "PS",
+      "file": "PS.csv",
+      "sha256": "8522fca1e4fade3ab7af05952509a0eafe1e92dfee6b9f1ecff36cd6eda235a6",
+      "rows": 690
+    },
+    {
+      "polymer": "PVC",
+      "file": "PVC.csv",
+      "sha256": "a0c4b085baebbc075484479470fd78c933c58b13b5c38dc072847515b81eebe8",
+      "rows": 969
+    }
+  ],
+  "historical_anchor_hit_ids": 164,
+  "archived_control_status": "ARCHIVED_CONTROL_REPORT_HASH_VERIFIED",
+  "current_linkage_provenance": "UPSTREAM_LINKAGE_HASH_VERIFIED",
+  "background_library_tokens": 134,
+  "target_names": 33,
+  "input_gnps_rows": 4544,
+  "combined_candidate_review_rows": 756,
+  "raw_sample_candidate_names": 33,
+  "raw_sample_candidate_rows": 580,
+  "qc_pass_names": 29,
+  "qc_pass_rows": 356,
+  "qc_pass_name_polymer_occurrences": 80,
+  "linked_qc_pass_rows": 210,
+  "review_only_rows": 400,
+  "matching_method_counts": {
+    "EXACT_LIBRARY_ACCESSION_OR_STRUCTURE": 365,
+    "SIMILAR_NAME_REVIEW_ONLY": 176,
+    "EXACT_OR_EXPLICIT_ALIAS_NAME": 128,
+    "HISTORICAL_SCAN_CROSSWALK": 87
+  },
+  "per_polymer": [
+    {
+      "polymer": "PA6",
+      "raw_candidate_names": 9,
+      "qc_pass_names": 7,
+      "review_only_names": 3
+    },
+    {
+      "polymer": "PCL",
+      "raw_candidate_names": 15,
+      "qc_pass_names": 10,
+      "review_only_names": 5
+    },
+    {
+      "polymer": "PE",
+      "raw_candidate_names": 21,
+      "qc_pass_names": 16,
+      "review_only_names": 6
+    },
+    {
+      "polymer": "PET",
+      "raw_candidate_names": 11,
+      "qc_pass_names": 9,
+      "review_only_names": 3
+    },
+    {
+      "polymer": "PP",
+      "raw_candidate_names": 20,
+      "qc_pass_names": 12,
+      "review_only_names": 10
+    },
+    {
+      "polymer": "PS",
+      "raw_candidate_names": 14,
+      "qc_pass_names": 9,
+      "review_only_names": 6
+    },
+    {
+      "polymer": "PVC",
+      "raw_candidate_names": 22,
+      "qc_pass_names": 17,
+      "review_only_names": 6
+    }
+  ],
+  "settings": {
+    "MQScore_strictly_greater_than": 0.7,
+    "max_reported_mass_ppm": 5.0,
+    "similar_name_review_threshold": 0.8,
+    "historical_anchor_score_tolerance": 5e-06,
+    "historical_anchor_rt_seconds": 6,
+    "explicit_aliases": {
+      "n-lauryldiethanolamine": "lauryldiethanolamine",
+      "n-lauryl diethanolamine": "lauryldiethanolamine",
+      "lauryl diethanolamine": "lauryldiethanolamine",
+      "triphenyl phosphate": "triphenylphosphate"
+    }
+  },
+  "scope": "Direct GNPS export name/identity candidates. Historical curated scan anchor or exact reported structure/accession is not independent structure confirmation. 5 ppm exported metadata QC and available library background evidence retained; no raw MS1 or current-feature presence/blank absence claim. Review-only fuzzy names never counted as QC-passing detections. Historical 33 is a target list, not a required number of matches.",
+  "output_sha256": {
+    "CODE_03_04_FIGURE5_COMBINED_GNPS_ROWS.csv": "a4678f0834ab80699bf89c6146a9caf3176813605ac567bbffd5b9830ced93e2",
+    "CODE_03_04_FIGURE5_PRESENCE_TABLE.csv": "b2c97dd1da223f9347b0def05a845aa304e00e44e23e360ff5707ab5c7e75798",
+    "FIGURE_5_GNPS_LIBRARY_CANDIDATES.png": "60a925a582612926acc286bbab41e9a97fbd0d6c64f41133b4ed68a857781170",
+    "FIGURE_5_GNPS_LIBRARY_CANDIDATES.pdf": "a7adea001d875dc07e3d93a4dce7a1e0bd8489c32179a237e9cda5f82c0d135d"
+  }
+}

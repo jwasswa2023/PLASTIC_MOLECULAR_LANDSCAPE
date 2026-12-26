@@ -1,0 +1,35 @@
+{
+  "status": "CONTROL_REVIEW_AUDIT_COMPLETE_NO_RECLASSIFICATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T20:42:37.030100+00:00",
+  "code_05_03_summary_sha256": "27abee8b0d6e1789aca5a04f7a32d814441f9a088253f1d492b54c6985fd6c70",
+  "review_pairs": 6,
+  "flagged_control_windows": 5,
+  "shared_control_observation_groups": 2,
+  "control_ms2_comparisons": 0,
+  "conclusion_counts": {
+    "CONTROL_ISOTOPE_PRESENT_MS2_NOT_AVAILABLE_NO_ABSENCE_INFERENCE": 5,
+    "NO_ISOTOPE_QUALIFIED_CONTROL_WINDOW_ANNOTATION_REVIEW_REMAINS": 1
+  },
+  "control_raw_sha256": {
+    "control_chloro_3": "f47a946c16288b33b7f1c6a23cc453fee4f792897c8283d46ccce7a310fe8bef"
+  },
+  "settings": {
+    "precursor_ppm": 5.0,
+    "control_MS2_rt_seconds_from_control_MS1_apex": 6.0,
+    "fragment_ppm": 10.0,
+    "fragment_cap_Da": 0.003,
+    "diagnostic_same_ion_cosine": 0.8,
+    "diagnostic_same_ion_min_shared": 6
+  },
+  "scope": "Read-only audit of all raw-supported annotation/control-review pairs. All nine original control MS1 windows retained. Search raw MS2 at each isotope-qualified control apex with unchanged 5 ppm and 6 s windows. One-to-one unshifted comparison to every previously supported sample-product spectrum. Diagnostic cosine/shared criteria from earlier same-feature recovery, not structural confirmation. Ratios use local raw apex intensities, not integrated area, concentrations or LOD. Shared apex observation is not proof of identical compound. No MS2 acquisition or low cosine does not establish absence. Original validation statuses and Figure 6 remain unchanged.",
+  "output_sha256": {
+    "CODE_05_05_CONTROL_REVIEW_SUMMARY.csv": "886d539206a6c5c8375f63818811c2f4f78eb852995c6f5ac9d06c8d51c941a9",
+    "CODE_05_05_CONTROL_WINDOW_DETAILS.csv": "59e96ca9ef50d48cb82a7991310a6a03aba0485428cefa2ea0c392427d6d6bda",
+    "CODE_05_05_PRECURSOR_QC_DETAILS.csv": "b80399cb46eff6de0953fa7c665f39aafb60cc7f5c3d12db212273cebaa4a314",
+    "CODE_05_05_CONTROL_MS2_SCAN_AUDIT.csv": "cd0630727f507b217832abe159f91e04159382f871a45854e9fc3258df7ac588",
+    "CODE_05_05_CONTROL_PRODUCT_MS2_COMPARISONS.csv": "eb10402c99a56b8a5291e11b2f3e5ab1d065f63447115e94eb82b3c048209afc",
+    "CODE_05_05_RAW_CONTROL_MS2_SPECTRA.json.gz": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+    "CODE_05_05_CONTROL_ISOTOPE_CHROMATOGRAMS.pdf": "ffc0c4bb75a21e36dcb48285ada7b5760fc9e62c7f05e7860d915491ee7d86a5"
+  }
+}

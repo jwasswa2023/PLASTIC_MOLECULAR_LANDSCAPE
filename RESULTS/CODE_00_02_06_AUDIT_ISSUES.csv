@@ -1,0 +1,4 @@
+severity,issue,file,row_or_block,detail
+WARNING,MGF_SOURCE_SCAN_WITH_ZERO_OR_MISSING_QUANT_INTENSITY,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PA6_2_quantv2.csv,,PA6_2_quantv2.csv: PA6_Cholor_1.mzML Peak area; zero=2; missing/invalid=0; linked=413
+WARNING,IDENTICAL_QUANT_REPLICATE_COLUMNS,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PA6_2_quantv2.csv,,"PA6_2_quantv2.csv: chlorination 1=2, 1689 positive pairs"
+WARNING,HIGH_EXACT_POSITIVE_REPLICATE_EQUALITY,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Quantitative_feature_tables/PET_2_quant_V2.csv,,PET_2_quant_V2.csv: chlorination 1 vs 2; 969/1224 both-positive rows exactly equal

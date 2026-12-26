@@ -1,0 +1,205 @@
+{
+  "status": "GNPS_LIBRARY_MATCH_QC_COMPLETE_PENDING_CURRENT_FEATURE_LINKAGE_AND_BLANK_REVIEW",
+  "pipeline_version": 2,
+  "generated_utc": "2026-12-23T17:11:23.926807+00:00",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "settings": {
+    "MQScore_strictly_greater_than": 0.7,
+    "max_absolute_ppm": 5.0,
+    "mz_query_field": "SpecMZ",
+    "mz_library_field": "LibMZ",
+    "reported_ppm_field": "MZErrorPPM",
+    "reported_mass_difference_field": "MassDiff",
+    "mass_boundary_rule": "Rounded interval must be entirely <= threshold; inconsistent metadata review."
+  },
+  "inputs": [
+    {
+      "polymer": "PA6",
+      "file": "PA6.csv",
+      "sha256": "2781b82409fd3c9cbf414f536471086198b7e4dffad2d677ae29aa74a03768ef",
+      "rows": 103,
+      "export_format": "GNPS2_FEATURE_LEVEL"
+    },
+    {
+      "polymer": "PCL",
+      "file": "PCL.csv",
+      "sha256": "8b2cc189d98944b3b2ca45b6b6a5fcdad8a2917bbafcff4899cde3a1ba016b9f",
+      "rows": 807,
+      "export_format": "GNPS_RAW_SCAN"
+    },
+    {
+      "polymer": "PE",
+      "file": "PE.csv",
+      "sha256": "c9dbd002b874a53fa8517e4fba4f386195efa820e421cc5721d1c8a0b7fa3e61",
+      "rows": 1036,
+      "export_format": "GNPS_RAW_SCAN"
+    },
+    {
+      "polymer": "PET",
+      "file": "PET.csv",
+      "sha256": "420fa04fa4226876ddc0a4b3f080513029ecb7f7677cbb1d42369143d3a4b436",
+      "rows": 144,
+      "export_format": "GNPS2_FEATURE_LEVEL"
+    },
+    {
+      "polymer": "PP",
+      "file": "PP.csv",
+      "sha256": "bd64807df6862fc1c63b077f4d1639d29f8c4afea8590acd7c878ae547f7ccf5",
+      "rows": 795,
+      "export_format": "GNPS_RAW_SCAN"
+    },
+    {
+      "polymer": "PS",
+      "file": "PS.csv",
+      "sha256": "8522fca1e4fade3ab7af05952509a0eafe1e92dfee6b9f1ecff36cd6eda235a6",
+      "rows": 690,
+      "export_format": "GNPS_RAW_SCAN"
+    },
+    {
+      "polymer": "PVC",
+      "file": "PVC.csv",
+      "sha256": "a0c4b085baebbc075484479470fd78c933c58b13b5c38dc072847515b81eebe8",
+      "rows": 969,
+      "export_format": "GNPS_RAW_SCAN"
+    }
+  ],
+  "original_gnps_rows": 4544,
+  "score_pass_rows": 4544,
+  "mass_pass_rows": 1767,
+  "score_pass_but_mass_fail_rows": 2773,
+  "library_qc_pass_rows": 1747,
+  "eligible_sample_rows": 1747,
+  "eligible_unique_sample_scans": 1747,
+  "eligible_distinct_library_accessions": 261,
+  "eligible_provisional_identity_keys": 207,
+  "legacy_eligible_sample_rows": 0,
+  "control_qc_rows": 818,
+  "current_control_qc_rows": 0,
+  "historical_control_qc_rows": 818,
+  "historical_control_recovery_status": "PRIOR_CONTROL_REPORT_HASH_VERIFIED",
+  "control_qc_rows_passing_library_qc": 168,
+  "gnps2_eligible_sample_rows": 104,
+  "unknown_run_rows": 0,
+  "repeated_scan_library_hit_rows": 0,
+  "sample_rows_with_multiple_passing_accessions": 0,
+  "mass_qc_counts": {
+    "FAIL_REPORTED_PPM_GT_5": 2773,
+    "PASS_PPM_LE_5": 1767,
+    "MASSDIFF_INCONSISTENT_WITH_QUERY_LIBRARY_MZ": 3,
+    "MISSING_INVALID_MASS_METADATA": 1
+  },
+  "mqscore_qc_counts": {
+    "PASS_MQSCORE": 4544
+  },
+  "sample_type_counts": {
+    "POLYMER": 4544
+  },
+  "run_role_counts": {
+    "REPLICATE_NAMED_RUN": 4297,
+    "CURRENT_MGF_FEATURE_ID": 247
+  },
+  "generic_precursor_mz_roles": {
+    "CONSISTENT_WITH_LIBRARY_ONLY": 2460,
+    "CONSISTENT_WITH_BOTH": 1836,
+    "MISSING_OR_INVALID": 248
+  },
+  "per_polymer": [
+    {
+      "polymer": "PA6",
+      "original_gnps_rows": 103,
+      "score_pass": 103,
+      "mass_pass": 41,
+      "library_qc_pass_all_rows": 41,
+      "eligible_sample_rows": 41,
+      "unique_sample_scans": 41,
+      "distinct_sample_accessions": 38,
+      "provisional_identity_keys": 34,
+      "legacy_eligible_sample_rows": 0,
+      "all_control_rows": 0
+    },
+    {
+      "polymer": "PCL",
+      "original_gnps_rows": 807,
+      "score_pass": 807,
+      "mass_pass": 347,
+      "library_qc_pass_all_rows": 343,
+      "eligible_sample_rows": 343,
+      "unique_sample_scans": 343,
+      "distinct_sample_accessions": 76,
+      "provisional_identity_keys": 49,
+      "legacy_eligible_sample_rows": 0,
+      "all_control_rows": 0
+    },
+    {
+      "polymer": "PE",
+      "original_gnps_rows": 1036,
+      "score_pass": 1036,
+      "mass_pass": 394,
+      "library_qc_pass_all_rows": 390,
+      "eligible_sample_rows": 390,
+      "unique_sample_scans": 390,
+      "distinct_sample_accessions": 119,
+      "provisional_identity_keys": 84,
+      "legacy_eligible_sample_rows": 0,
+      "all_control_rows": 0
+    },
+    {
+      "polymer": "PET",
+      "original_gnps_rows": 144,
+      "score_pass": 144,
+      "mass_pass": 63,
+      "library_qc_pass_all_rows": 63,
+      "eligible_sample_rows": 63,
+      "unique_sample_scans": 63,
+      "distinct_sample_accessions": 56,
+      "provisional_identity_keys": 47,
+      "legacy_eligible_sample_rows": 0,
+      "all_control_rows": 0
+    },
+    {
+      "polymer": "PP",
+      "original_gnps_rows": 795,
+      "score_pass": 795,
+      "mass_pass": 307,
+      "library_qc_pass_all_rows": 305,
+      "eligible_sample_rows": 305,
+      "unique_sample_scans": 305,
+      "distinct_sample_accessions": 104,
+      "provisional_identity_keys": 73,
+      "legacy_eligible_sample_rows": 0,
+      "all_control_rows": 0
+    },
+    {
+      "polymer": "PS",
+      "original_gnps_rows": 690,
+      "score_pass": 690,
+      "mass_pass": 297,
+      "library_qc_pass_all_rows": 289,
+      "eligible_sample_rows": 289,
+      "unique_sample_scans": 289,
+      "distinct_sample_accessions": 75,
+      "provisional_identity_keys": 44,
+      "legacy_eligible_sample_rows": 0,
+      "all_control_rows": 0
+    },
+    {
+      "polymer": "PVC",
+      "original_gnps_rows": 969,
+      "score_pass": 969,
+      "mass_pass": 318,
+      "library_qc_pass_all_rows": 316,
+      "eligible_sample_rows": 316,
+      "unique_sample_scans": 316,
+      "distinct_sample_accessions": 112,
+      "provisional_identity_keys": 86,
+      "legacy_eligible_sample_rows": 0,
+      "all_control_rows": 0
+    }
+  ],
+  "output_sha256": {
+    "CODE_03_01_GNPS_HIT_AUDIT.csv": "f19d31cc5f8072fcf4956f6a07c9c3a7c7d1c79350c0546f79fb60c5d9f02963",
+    "CODE_03_01_GNPS_CLEAN_SAMPLE_HITS.csv": "5378053e708d7bab26f08f1b3b91fad2cf05fecfccbdae635b9ac6dba03d6ebc",
+    "CODE_03_01_GNPS_CONTROL_QC_HITS.csv": "cae976c3f145f74bb88dba25e229b4156266dce467cbd557d56c6f133d14bd8c"
+  },
+  "scope": "Original GNPS and replacement GNPS2 records. Historical control rows are explicitly labeled; missing control searches do not prove absence. GNPS2 feature ID and exact mass checks deferred to Code 03.02. Reported MQScore not recomputed from library spectra. No reassignment to current MGF/mzML, no blank removal, no replicate filtering, no structure canonicalization, no best hit selection, no final identities. Rounded exported masses are checked for consistency, not interpreted as full precision."
+}

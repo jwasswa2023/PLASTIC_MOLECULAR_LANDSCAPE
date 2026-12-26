@@ -1,0 +1,91 @@
+{
+  "final_status": "FINAL_SIX_PANEL_PA6_FIGURE7_COMPLETE",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T23:46:51.861697+00:00",
+  "code_05_09_summary_sha256": "93729a3e34593affcbb0e7c3c8867455602f1446cdad525eb62f7d815144c9b2",
+  "input_sha256": {
+    "CODE_05_09_PAIR_VALIDATION.csv": "3c2a5ba8163005fa1e126f9c9047d3620bd32140f2da8ab32e759deedce27135",
+    "CODE_05_09_PRODUCT_ISOTOPE_REPLICATE_AUDIT.csv": "ab608fb628ffa278a006ac658e81843353422dda4b73cc00c4022b88a8d18efd",
+    "CODE_05_09_MS1_ISOTOPE_TRACES.csv": "faa8977638d448048855c80ea220b24de47988607b9d1de5b29b44d474c03cc5",
+    "CODE_05_09_PRECURSOR_MS1_REPLICATE_AUDIT.csv": "2d13b05a5d4b595b918e2202b9126f534a5e0f7960468a865d317ba471f0d34c",
+    "CODE_05_09_RAW_MS2_SCAN_AUDIT.csv": "26cfa141da3e6e8ce52af4ecfa11957c3b14b55d836f611ea4306f0934c9e69f",
+    "CODE_05_09_RAW_MS2_COMPARISONS.csv": "c635412dddc283b66674aadd9b01ebe41918c767c8411f53a28673dc76026d59",
+    "CODE_05_09_RAW_FRAGMENT_MATCHES.csv": "8916f3d1a12e459f7106eab409f633f340fb7a50fbec7a392f5fe4036e94daef",
+    "CODE_05_09_RAW_PA6_COMPATIBLE_FRAGMENTS.csv": "966041d911142e2fb6b4ce95c6b551cd0b21caf85ee38e073212f2b479cffb00",
+    "CODE_05_09_CONTROL_MS2_COMPARISONS.csv": "26779daa6a3e3eea1a5f00f9c1174604f8b6408c059a9f6e8d81279bae2f9670",
+    "CODE_05_09_PRODUCT_VALIDATION_SUMMARY.csv": "09c8b60c7214550c8357a11457a81755f81cd764b52c7792142d394a0bcd321f",
+    "CODE_05_09_SELECTED_RAW_SPECTRA.json.gz": "3ecdc0871b0971cbe78768daa89d846b937d2f0fe1cdbfe405c5134aa258f3c1"
+  },
+  "upstream_status_counts": {
+    "PARTIAL_RAW_EVIDENCE_REVIEW": 75,
+    "RAW_EVIDENCE_SUPPORTED_UNDER_DEFINED_SCREEN": 15,
+    "RAW_EVIDENCE_WITH_REVIEW": 10,
+    "NO_RAW_SUPPORT_UNDER_DEFINED_SCREEN": 7,
+    "RAW_MS2_UNAVAILABLE_OR_COORDINATES_FAILED": 5
+  },
+  "strict_pairs": 15,
+  "strict_products": 10,
+  "selected_pairs": 6,
+  "display_status_counts": {
+    "NOT_STRICT_05_09": 97,
+    "SELECTED_FINAL_A_F": 6,
+    "SUPPORTED_ALTERNATE_PRECURSOR_NOT_PLOTTED": 5,
+    "SUPPORTED_NOT_SELECTED_FINAL_FIGURE": 4
+  },
+  "output_sha256": {
+    "CODE_05_10C_ALL_PA6_PAIR_RANKING.csv": "da7a15607beee5068b839b16f0dedc0424913957797b2bad8e6641aee657ddcd",
+    "CODE_05_10C_REVIEW_RELATIONSHIPS.csv": "2ceaa35647a2d2138cd19befa1c1b362519ebe552ebc48139f39bfc7eacfcae6",
+    "CODE_05_10C_FIGURE7_SELECTED_PAIRS.csv": "dfda356971a3ea9971e33b7d814f0f6dadac5c1d0047b442840f28c731c4214e",
+    "CODE_05_10C_FIGURE7_CAPTION.txt": "271acacbf42efb62b6ad350de4d7ec6f35b7433eab95349ab2fe887593e61203",
+    "CODE_05_10C_FIGURE7_PLOTTED_FRAGMENT_AUDIT.csv": "a0d50003050afda5f3fb0bc83d760e73dec2608ffaf8c8fd2d6eaad9bec74a64",
+    "CODE_05_10C_FIGURE7_PLOTTED_ISOTOPE_AUDIT.csv": "d9f6a574d16c11088da6ee334c52a9553b86db928d5b3bf168c241542d3045d9",
+    "CODE_05_10C_FIGURE7_PLOTTED_PA6_ION_AUDIT.csv": "d5e5ad88b6c2d2dac0539a9add45bb5526fef55f8a3b18f70911bdd14e43d482",
+    "CODE_05_10C_FIGURE7_PA6_FINAL_A_F.png": "265a2baa12dc584c89adbf9b89cf21092a0d30c7e396462a18dd4156d516a17e",
+    "CODE_05_10C_FIGURE7_PA6_FINAL_A_F.pdf": "e5bed922845a8d43678ecd0055338907f004b8af89693915a22c805b637ea101",
+    "CODE_05_10C_FIGURE7_PA6_FINAL_A_F.svg": "b98e28795cbe10bccf072245f6f6aef57ddf95f4c42bcfeddb8f966e6f3b6109"
+  },
+  "display_rules": {
+    "source_status": "RAW_EVIDENCE_SUPPORTED_UNDER_DEFINED_SCREEN",
+    "approved_panel_ids": [
+      [
+        "A",
+        "2871",
+        "2468"
+      ],
+      [
+        "B",
+        "1584",
+        "1556"
+      ],
+      [
+        "C",
+        "2194",
+        "2182"
+      ],
+      [
+        "D",
+        "2362",
+        "905"
+      ],
+      [
+        "E",
+        "1968",
+        "544"
+      ],
+      [
+        "F",
+        "2364",
+        "490"
+      ]
+    ],
+    "one_pair_per_product": true,
+    "min_fixed_cosine": 0.6,
+    "min_fixed_matched_fragments": 4,
+    "min_cl_shifted_fragments": 1,
+    "min_isotope_replicates": 2,
+    "min_strong_product_runs": 1,
+    "formula_labels": "Existing audited assigned neutral formulas, exact net composition change checked.",
+    "ranking": "Fixed A\u2013F order; no substitute pairs or scan selection."
+  },
+  "evidence_interpretation": "Selection for display only. No 05.09 scientific classification changed; no confirmed identity, reaction mechanism, polymer backbone origin, certified blank absence, or independent isotope specificity."
+}

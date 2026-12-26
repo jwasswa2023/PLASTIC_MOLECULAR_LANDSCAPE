@@ -1,0 +1,33 @@
+{
+  "status": "FINAL_EVIDENCE_REVIEW_COMPLETE_NO_RECLASSIFICATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T20:51:05.936377+00:00",
+  "code_05_03_summary_sha256": "27abee8b0d6e1789aca5a04f7a32d814441f9a088253f1d492b54c6985fd6c70",
+  "code_05_05_summary_sha256": "97c3af131f8db5667f82b77f214fa2e0010c02b169b431fbd274e4cd8e16e861",
+  "total_relationships": 9,
+  "distinct_products": 9,
+  "evidence_counts": {
+    "RAW_SUPPORT_CONTROL_REVIEW": 4,
+    "SUPPORTED_UNDER_DEFINED_SCREEN": 3,
+    "RAW_SUPPORT_CONTROL_AND_PRECURSOR_REVIEW": 1,
+    "RAW_SUPPORT_ANNOTATION_OR_OTHER_REVIEW": 1
+  },
+  "reference_lineage_counts": {
+    "EXACT_SOURCE_LOCATOR_AND_COORDINATES": 3,
+    "EXACT_SOURCE_LOCATOR_COORDINATE_OR_QC_REVIEW": 1
+  },
+  "review_source_scans": 9,
+  "original_status_counts": {
+    "RAW_EVIDENCE_WITH_ANNOTATION_OR_CONTROL_REVIEW": 6,
+    "RAW_EVIDENCE_SUPPORTED": 3
+  },
+  "scope": "All raw-supported 05.03 pairs. Original status and control caveats unchanged. Same original mass and RT checks, exact MGF raw source provenance, diagnostic unshifted spectral comparison for review precursors. Only previously linked precursor features used for quantitative assignments. Local envelope ratios and raw comparison scores summarized; no sample/control cutoff, no blank absence or confirmed structures, no reclassification or figure editing. Review candidate block intensity values are shown only as provenance diagnostics.",
+  "output_sha256": {
+    "CODE_05_06_FINAL_EVIDENCE_TABLE.csv": "d676d2cb7b844aa2230703e1b87260eaecd02c0b3052292547a54b97415f79f1",
+    "CODE_05_06_PRECURSOR_LINEAGE_SUMMARY.csv": "1f962be949e7f1b5d3ce199d623b2910324346ac7f4e2cf9f12476221deddae2",
+    "CODE_05_06_PRECURSOR_CANDIDATE_COORDINATES.csv": "0b48ea9c7fb582e596f02d923f283e4ec6372bdac7cde339ab20cc2231e93ba2",
+    "CODE_05_06_REVIEW_PRECURSOR_RAW_SOURCE_SCANS.csv": "096ef9b10c94003d1d5b5d23944c00f72aa4343bd49b3459601c12632e59c9a9",
+    "CODE_05_06_PRODUCT_REPLICATE_EVIDENCE.csv": "5546038e7b3d38870a3c10762ca1ea8fbbdc413c557228744e0c5bd581165931",
+    "CODE_05_06_SUPPORTED_RAW_COMPARISONS.csv": "3322e42897fdded8a33ded2b030790eb5998624231c82c6a28bcc6f3d5393cbd"
+  }
+}

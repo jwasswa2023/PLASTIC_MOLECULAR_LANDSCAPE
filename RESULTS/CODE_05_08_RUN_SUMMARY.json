@@ -1,0 +1,188 @@
+{
+  "final_status": "PA6_PRECURSOR_PRODUCT_SCREEN_READY_FOR_RAW_VALIDATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T23:05:18.324075+00:00",
+  "previous_04_01_summary_sha256": "b1583e92049fb15b4d3e74df4ff3235b23c2756221a5ccdd54aec30296a2fbfb",
+  "previous_04_02_summary_sha256": "77bcad2281dc3c3d4ab3f83ab020702a1f88fc7dc2be2001b36170163dc82b52",
+  "previous_04_01_output_sha256": {
+    "CODE_04_01_FEATURE_EVIDENCE.csv": "4a1857391b7bd27efb37ce85bf06212b6ce5a691877c6a9389f242224b4d050b",
+    "CODE_04_01_TRANSFORMATION_PAIRS.csv": "e4732b682dc1958bd000054309cede22a94c0fb299ec39e84233c6949c0037cb",
+    "CODE_04_01_RAW_ISOTOPE_PER_RUN.csv": "fd421908d7d34f58a19c5580b96f1f1fcc1df58755dbf7da8a08d4e58fc3be5b",
+    "CODE_04_01_ISOTOPE_HYPOTHESES.csv": "511afdb8dab7ed176ad60ff8827ebb9cb60e4c685ae28bd556c6b24eea69f662",
+    "CODE_04_01_POLYMER_SUMMARY.csv": "a00e0736ce4b4e29445bfbc020f78bfdc6769e0c079dc5dadd48d06e66f62d06"
+  },
+  "previous_04_02_output_sha256": {
+    "CODE_04_02_ALL_FEATURES_WITH_TIERS.csv": "1d81333fb5666b57da8e287f77c193beb8f65161a224d6fbeb76ff3b6e2a3cb5",
+    "CODE_04_02_INTEGRATED_CANDIDATES.csv": "60f3cac07fc6840446f317bc999189fdec688bee1eb2c9fb50bd16217c4ddd8c",
+    "CODE_04_02_TIER_SUPPORTING_PAIRS.csv": "de5cd775b0de8fa6bba7e4aabef1c241170542fdc909293a09f4ec880183accf",
+    "CODE_04_02_PA6_INDUCED_CANDIDATES.csv": "d735eaebaf70e45613c67adeb6a4b8958b80ee01f380e3c9aa0a8ca2e94c565a",
+    "CODE_04_02_POLYMER_SUMMARY.csv": "be2a84b06159b9f88fc5a09816fde4675b42dc8641c9b9c03ab0d0e02961cd98",
+    "CODE_04_02_ROUTE_OVERLAP.csv": "0929b06219563b93343278235cbd155896a024fd8b4f1a475020a2d79e0620f8"
+  },
+  "verified_input_sha256": {
+    "FIGURE_1_FEATURE_TABLE.csv": "863f6cc4e3113c629c6aff5e05b6286277b83365c9ec76b8289ebd97479aca0b",
+    "CODE_00_03_09_FINAL_SUMMARY.json": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7",
+    "FIGURE_1_RUN_SUMMARY.json": "a37d1ec8416702b0969c79c5c816d898e83f317162f417cd071dc7c25c23f5a8",
+    "FIGURE_2_FEATURE_LEVEL_RESPONSE.csv": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482",
+    "FIGURE_2_RUN_SUMMARY.json": "2860c3520baeabdcaab4fa15e5bf63e1a468d2fdbbdf3116fe02d0bb74597949",
+    "CODE_00_03_01_RAW_MZML_AUDIT.csv": "eef13670e66d13368bad10ec7a88fee051b78e429d669e5604f99459a5289f0c",
+    "CODE_00_03_04_REPLICATE_AUDIT.csv": "f49579a0adb75843ec9ced6ca277b3d27f689cc0ce90a97c4deba991805c87ce"
+  },
+  "raw_inventory_sha256": "eef13670e66d13368bad10ec7a88fee051b78e429d669e5604f99459a5289f0c",
+  "output_sha256": {
+    "CODE_05_08_CANDIDATE_PRODUCT_INVENTORY.csv": "125e2976e37040a97eff4405e84ffa1848bbf9e85b0c17c55c7ff26624af3f2e",
+    "CODE_05_08_ALL_MASS_WINDOW_PAIRS.csv": "1c3e30fcdb7e8407a6b70c2ddc248f2f03d2543d2ce1b874fe88ae4917971537",
+    "CODE_05_08_COMPATIBLE_PRECURSOR_PRODUCT_PAIRS.csv": "481206c377a95d63de7e023c3737ee36125c7024ba5fe5f31fbd833b73606f49",
+    "CODE_05_08_MERGED_MGF_MATCHED_FRAGMENTS.csv": "bfde9b53169562bce2eb810c18917e158007e879d817d858d24f4ffaee935de1",
+    "CODE_05_08_PA6_REFERENCE_FORMULA_HYPOTHESES.csv": "55a32f0642b861b1618c4ef7cdd710d39b10dd9fb30b35a475f8b13dcba94770",
+    "CODE_05_08_OBSERVED_PA6_REFERENCE_PRECURSORS.csv": "0b1e5ad4a2008f685dfda7c08008ea5ff454ca4f855a978f4ec874f6830cd9cc",
+    "CODE_05_08_RAW_SCAN_LOCATORS.csv": "4dc73c5196e6d60fe4971a51747c9bbb90b4bbcf7cedff575accf1d5202e2058",
+    "CODE_05_08_MERGED_MGF_PA6_COMPATIBLE_FRAGMENTS.csv": "2428083694374d3a970d68770faf2422cae6c6f15208050f1d56e91b555d3228"
+  },
+  "output_rows": {
+    "CODE_05_08_CANDIDATE_PRODUCT_INVENTORY.csv": 107,
+    "CODE_05_08_ALL_MASS_WINDOW_PAIRS.csv": 141,
+    "CODE_05_08_COMPATIBLE_PRECURSOR_PRODUCT_PAIRS.csv": 112,
+    "CODE_05_08_MERGED_MGF_MATCHED_FRAGMENTS.csv": 569,
+    "CODE_05_08_PA6_REFERENCE_FORMULA_HYPOTHESES.csv": 22,
+    "CODE_05_08_OBSERVED_PA6_REFERENCE_PRECURSORS.csv": 35,
+    "CODE_05_08_RAW_SCAN_LOCATORS.csv": 664,
+    "CODE_05_08_MERGED_MGF_PA6_COMPATIBLE_FRAGMENTS.csv": 275
+  },
+  "retained_pa6": 1720,
+  "induced_priority_products": 107,
+  "screen_eligible_products": 106,
+  "source_pool": 818,
+  "mass_pairs": 141,
+  "compatible_pairs": 112,
+  "compatible_products": 46,
+  "exact_formula_pairs": 95,
+  "pa6_reference_pairs": 42,
+  "merged_mgf_priority_pairs": 6,
+  "raw_locator_count": 664,
+  "raw_locator_files": [
+    "PA6_Cholor_1.mzML",
+    "PA6_Cholor_2.mzML",
+    "PA6_Cholor_3.mzML",
+    "PA6_Hydro_1.mzML",
+    "PA6_Hydro_2.mzML",
+    "PA6_Hydro_3.mzML"
+  ],
+  "parameters": {
+    "historical_transforms": [
+      [
+        "H_to_Cl",
+        {
+          "H": -1,
+          "Cl": 1
+        }
+      ],
+      [
+        "2H_to_2Cl",
+        {
+          "H": -2,
+          "Cl": 2
+        }
+      ],
+      [
+        "H_to_Cl_plus_O",
+        {
+          "H": -1,
+          "Cl": 1,
+          "O": 1
+        }
+      ],
+      [
+        "H_to_Cl_plus_2O",
+        {
+          "H": -1,
+          "Cl": 1,
+          "O": 2
+        }
+      ],
+      [
+        "H_to_Cl_minus_2H",
+        {
+          "H": -3,
+          "Cl": 1
+        }
+      ],
+      [
+        "H_to_Cl_plus_H2O",
+        {
+          "H": 1,
+          "Cl": 1,
+          "O": 1
+        }
+      ]
+    ],
+    "higher_direct_substitution_scope": "Only if assigned total Cl count >2 and <=12",
+    "max_cl": 12,
+    "pair_ppm": 5.0,
+    "pair_da_cap": 0.01,
+    "fragment_ppm": 10.0,
+    "fragment_da_cap": 0.003,
+    "min_relative_intensity": 0.01,
+    "precursor_exclusion_da": 1.0,
+    "min_cosine": 0.6,
+    "min_matched_peaks": 4,
+    "min_product_fragments": 6,
+    "min_hydro_replicates": 2,
+    "min_chlorination_replicates": 2,
+    "max_oligomer_n": 12,
+    "formula_ion_mass_ppm": 5.0,
+    "diagnostic_ions": [
+      [
+        "C5H9+",
+        69.06987671016101,
+        "PA6-compatible fragment"
+      ],
+      [
+        "C6H10N+",
+        96.080775746821,
+        "PA6-compatible fragment"
+      ],
+      [
+        "C6H12NO+",
+        114.091340430851,
+        "PA6-compatible fragment / caprolactam ion candidate"
+      ],
+      [
+        "C6H10NO+",
+        112.075690366391,
+        "PA6-compatible fragment"
+      ],
+      [
+        "PA6 cyclic 2-mer [M+H]+",
+        227.175404423681,
+        "PA6 cyclic-oligomer-composition ion candidate"
+      ],
+      [
+        "PA6 cyclic 3-mer [M+H]+",
+        340.259468402211,
+        "PA6 cyclic-oligomer-composition ion candidate"
+      ],
+      [
+        "PA6 cyclic 4-mer [M+H]+",
+        453.343532380741,
+        "PA6 cyclic-oligomer-composition ion candidate"
+      ]
+    ]
+  },
+  "notes": [
+    "Unchlorinated precursor screen: non-induced PA6 source, detected in >=2 hydrolysis replicates, singly charged positive. Known Cl-containing sources rejected; unassigned sources explicitly review.",
+    "Six original elemental motifs plus exploratory pure >2 Cl substitutions only for the assigned total count.",
+    "Known product chlorine count from SIRIUS; otherwise use reproducible isotope hypotheses. All targets tracked, including unsupported count outside scope.",
+    "Unknown formula/adduct or unavailable absolute ion mass check remains review, not verified neutral formula matching.",
+    "Known adduct/formula conflicts or evaluable absolute formula-ion mass mismatches are audit-only; no relaxed tolerance.",
+    "All compatible pairs go to raw validation irrespective of MGF cosine, diagnostic peaks or prior isotope-control review.",
+    "MGF cosine is screening only, using unique theoretical shift matches. PA6 fragments and formula series are composition-compatible, not unique structural markers.",
+    "Raw scan locators copied from audited current MGF; actual native scans, replicates, coelution, controls and isotope envelopes must be checked in 05.09.",
+    "No ChloroFinder, no old feature IDs or historical pair count targets; no reaction or structure confirmed."
+  ],
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  }
+}

@@ -1,0 +1,36 @@
+polymer,feature_id,formula,reference_formula_class,mgf_mz,mgf_rt_seconds,response_class,hydro_count,eligible_precursor_for_screen
+PA6,100,C6H11NO,Caprolactam-compatible formula,114.09132,87.04,induced,2,False
+PA6,111,C6H13NO2,6-aminocaproic-acid-compatible formula,132.10178,88.8,depleted,3,True
+PA6,142,C12H22N2O2,PA6 cyclic 2-mer-compatible formula,227.17494,97.39,induced,2,False
+PA6,503,C12H24N2O3,PA6 linear 2-mer-compatible formula,245.18574,328.62,depleted,3,True
+PA6,511,C24H46N4O5,PA6 linear 4-mer-compatible formula,471.35345,329.85,depleted,3,True
+PA6,537,C12H22N2O2,PA6 cyclic 2-mer-compatible formula,265.13057,334.06,depleted,3,True
+PA6,544,C12H22N2O2,PA6 cyclic 2-mer-compatible formula,227.17514,334.4,depleted,3,True
+PA6,545,C24H44N4O4,PA6 cyclic 4-mer-compatible formula,453.34288,334.4,depleted,3,True
+PA6,546,C12H22N2O2,PA6 cyclic 2-mer-compatible formula,249.15712,334.41,depleted,3,True
+PA6,565,C24H44N4O4,PA6 cyclic 4-mer-compatible formula,491.29874,334.71,depleted,3,True
+PA6,706,C12H22N2O2,PA6 cyclic 2-mer-compatible formula,227.17522,355.08,depleted,3,True
+PA6,707,C12H22N2O2,PA6 cyclic 2-mer-compatible formula,249.15696,355.08,depleted,3,True
+PA6,747,C6H11NO,Caprolactam-compatible formula,114.09129,355.58,depleted,3,True
+PA6,888,C12H22N2O2,PA6 cyclic 2-mer-compatible formula,227.17514,381.13,depleted,3,True
+PA6,1016,C18H35N3O4,PA6 linear 3-mer-compatible formula,358.27,419.49,depleted,3,True
+PA6,1195,C6H11NO,Caprolactam-compatible formula,114.09135,439.16,induced,3,False
+PA6,1318,C18H33N3O3,PA6 cyclic 3-mer-compatible formula,340.25946,460.46,depleted,3,True
+PA6,1327,C36H66N6O6,PA6 cyclic 6-mer-compatible formula,679.51066,460.57,depleted,3,True
+PA6,1363,C6H11NO,Caprolactam-compatible formula,114.08815,460.77,depleted,3,True
+PA6,1343,C18H33N3O3,PA6 cyclic 3-mer-compatible formula,362.24144,460.8,depleted,3,True
+PA6,1459,C24H46N4O5,PA6 linear 4-mer-compatible formula,471.35392,475.28,depleted,3,True
+PA6,1668,C24H44N4O4,PA6 cyclic 4-mer-compatible formula,453.34305,510.16,depleted,3,True
+PA6,1688,C18H33N3O3,PA6 cyclic 3-mer-compatible formula,340.25914,512.03,depleted,3,True
+PA6,1701,C30H57N5O6,PA6 linear 5-mer-compatible formula,584.43783,515.57,depleted,3,True
+PA6,1799,C48H88N8O8,PA6 cyclic 8-mer-compatible formula,905.6789,530.66,depleted,3,True
+PA6,1802,C24H44N4O4,PA6 cyclic 4-mer-compatible formula,453.34345,530.79,depleted,3,True
+PA6,1804,C24H44N4O4,PA6 cyclic 4-mer-compatible formula,475.32569,530.79,depleted,3,True
+PA6,1768,C18H33N3O3,PA6 cyclic 3-mer-compatible formula,340.25897,531.07,depleted,3,True
+PA6,1903,C30H55N5O5,PA6 cyclic 5-mer-compatible formula,566.42738,544.0,depleted,3,True
+PA6,2116,C30H55N5O5,PA6 cyclic 5-mer-compatible formula,588.40994,578.88,depleted,3,True
+PA6,2120,C30H55N5O5,PA6 cyclic 5-mer-compatible formula,566.42808,579.05,depleted,3,True
+PA6,2155,C24H44N4O4,PA6 cyclic 4-mer-compatible formula,453.34276,579.7,depleted,3,True
+PA6,2442,C24H44N4O4,PA6 cyclic 4-mer-compatible formula,453.34291,619.35,induced,2,False
+PA6,2600,C42H77N7O7,PA6 cyclic 7-mer-compatible formula,792.5946,644.2,persistent,3,True
+PA6,5658,C18H33N3O3,PA6 cyclic 3-mer-compatible formula,362.24085,1071.63,depleted,3,True

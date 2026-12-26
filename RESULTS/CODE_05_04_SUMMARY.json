@@ -1,0 +1,27 @@
+{
+  "status": "FIGURE6_GENERATED_FROM_VALIDATED_RAW_PEAKS",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T18:23:17.242868+00:00",
+  "code_05_03_summary_sha256": "27abee8b0d6e1789aca5a04f7a32d814441f9a088253f1d492b54c6985fd6c70",
+  "input_pairs": 102,
+  "main_panels": 3,
+  "review_panels": 6,
+  "selection_status_counts": {
+    "NOT_PLOTTED_NO_RAW_SUPPORT_UNDER_DEFINED_SCREEN": 74,
+    "NOT_PLOTTED_RAW_MS2_UNAVAILABLE_OR_COORDINATES_FAILED": 10,
+    "NOT_PLOTTED_PARTIAL_RAW_EVIDENCE_REVIEW": 9,
+    "SUPPLEMENTARY_ANNOTATION_OR_CONTROL_REVIEW": 6,
+    "MAIN_FIGURE": 3
+  },
+  "plotted_shift_connectors": 23,
+  "validated_shift_pairs_in_plotted_spectra": 23,
+  "output_sha256": {
+    "FIGURE_6_VALIDATED_PRECURSOR_PRODUCT_PAIRS.png": "32f9a8c92e9ebec75a949870887c3627b44683cd46637def2382e12cadd60e8b",
+    "FIGURE_6_VALIDATED_PRECURSOR_PRODUCT_PAIRS.pdf": "f7702947258b2a699e69f6d77c1c535481702c1f5f68908fb07d18f50f167e05",
+    "FIGURE_6_SUPPLEMENTARY_REVIEW_SPECTRA.pdf": "a844f4f86e2cbdf4663299b2ce935b44ff621e01aec381ed782515c9c11563e7",
+    "CODE_05_04_FIGURE6_SELECTION_AUDIT.csv": "d655c408f7478f9c13b6336ce29e0242b70767257a797b7948b0cee96e9e4aa4",
+    "CODE_05_04_FIGURE6_PANEL_METRICS.csv": "493c948782903d7013a84a42f56496a899b509c7316a0726fd3b6efa5dba4c4c",
+    "CODE_05_04_FIGURE6_FRAGMENT_LABEL_AUDIT.csv": "0c1c37ae12bb8228875df2e56f533b42a929872d5f5471f476c146c125d42591"
+  },
+  "scope": "One unambiguous supported product per polymer-feature in main figure, by replicate support and formula consistency, not cosine maximization. All distinct annotation/control-review relationships and supported alternate references are supplementary, not confirmed structures. Plots use verified cached raw scan peaks; 1% intensity filter and precursor exclusion match scoring, but displayed intensities are untransformed percentages. MS1 annotations show actual single-scan isotope ratios; median local-trace ratios are in panel audit. One-to-one fragment matches recalculated and checked against registry, 10 ppm and <=0.003 Da. Display shifted connectors only when both exact labels fit; all numeric evidence preserved. No new raw evidence, no changed thresholds or manual compound selection."
+}

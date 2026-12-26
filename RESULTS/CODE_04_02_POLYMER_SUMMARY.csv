@@ -1,0 +1,12 @@
+polymer,retained,induced,tier1A,tier1B,tier1_total,sirius_cl_all,sirius_cl_induced,tier1A_and_sirius,tier1B_and_sirius,tier1_and_sirius,tier1_only,sirius_only,union_all,union_induced,union_induced_isotope_supported,union_induced_isotope_control_review,historical_aggregate_1A,historical_aggregate_1B,ready_for_PA6_pair_screen
+TPU_Ester,2814,935,6,8,14,74,30,1,4,5,9,69,83,39,21,2,6,8,0
+TPU_Ether,1761,972,2,1,3,59,51,1,1,2,1,57,60,52,26,12,2,1,0
+TPU_Hard,1722,168,0,2,2,54,4,0,1,1,1,53,55,5,2,0,0,2,0
+PET,1348,308,4,9,13,89,48,3,7,10,3,79,92,51,32,28,4,11,0
+PCL,1684,1033,3,29,32,132,107,2,24,26,6,106,138,113,51,23,3,31,0
+PA6,1720,712,6,31,37,153,101,6,25,31,6,122,159,107,75,3,6,32,106
+PS,1276,618,0,4,4,0,0,0,0,0,4,0,4,4,4,3,0,10,0
+PE,1483,162,3,7,10,44,13,3,6,9,1,35,45,14,5,0,3,7,0
+PP,1571,688,7,22,29,124,80,4,20,24,5,100,129,85,61,43,7,22,0
+PVC,2117,1274,0,2,2,82,64,0,2,2,0,80,82,64,42,28,0,2,0
+ALL,17496,6870,31,115,146,811,498,20,90,110,36,701,847,534,319,142,31,126,106

@@ -1,0 +1,57 @@
+{
+  "final_status": "GENERAL_PA6_SCREEN_AND_PLOT_COMPLETE",
+  "source_summary_sha256": "e2bfa7bbd4d978b30a7e45ff034bd74ceed838fda6be81c635263df086db8a1c",
+  "induced": 712,
+  "eligible_raw": 602,
+  "joint_candidates": 80,
+  "selected": 10,
+  "status_counts": {
+    "NO_JOINT_EVIDENCE": 381,
+    "CHLORINE_WITHOUT_SAME_SCAN_PA6_PAIR": 133,
+    "NOT_ELIGIBLE_FROM_CURRENT_COHORT": 110,
+    "GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW": 76,
+    "PARTIAL_RAW_EVIDENCE_REVIEW": 8,
+    "GENERAL_HIGHEST_PRIORITY_UNDER_DEFINED_SCREEN": 4
+  },
+  "selected_feature_ids": [
+    "1910",
+    "1640",
+    "2201",
+    "2871",
+    "2331",
+    "2332",
+    "1944",
+    "3086",
+    "3104",
+    "2524"
+  ],
+  "settings": {
+    "min_isotope_runs": 2,
+    "min_repeat_pair_runs": 2,
+    "required_same_spectrum_marker_pair": "two distinct N-bearing PA6-compatible ions",
+    "marker_ions": [
+      "C6H10N+",
+      "C6H10NO+",
+      "C6H12NO+",
+      "OLIGOMER_2",
+      "OLIGOMER_3",
+      "OLIGOMER_4"
+    ],
+    "oligomer_required": false,
+    "ms2_delta_required": false,
+    "prioritization": "Quality tier; controls; repeated strict and joint markers; isotope specificity; replicated MS2 delta; isotope and joint run coverage; repeated N markers; formula corroboration; optional oligomer tie-break; ID"
+  },
+  "output_sha256": {
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS.pdf": "d5b81d7d8de39466786c63ed0f8c63141480136a1edd5ab9107d89390a240966",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS.png": "26fa9168caf6417b05f53fe0a2287b10f2d0f62235d06715f8f15aa49a358a66",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS.svg": "2a2d3064fc838e6c857b3783e848c014a61f595583c95a46ae63b6a27fb2cefd",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_ALL_CANDIDATE_MS2_DELTAS.csv": "0faae51422a519999b1bf322fd4cea64f0c9cc9d3262dabbbd7fde16bc573f37",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_ALL_CL_HYPOTHESES.csv": "56b9d2b6f4aec88e1689d1c1982b4392556323748c83cd5e8338b0ed47e082dc",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_ALL_INDUCED_FEATURE_RANKING.csv": "b1b9c81a97bfae1802c0807e042f66a93189e20bbf097ff0742abbd8b9bd1326",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_MS2_CL_DELTA_AUDIT.csv": "0950d7439d52e1ab94d30155c0ce1944bd3d6a5d43c9ea4d33eae04336466e35",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_MS2_CL_DELTA_SUMMARY.csv": "93caf90ce215f7cac35cdaf5ffea153a5327cbe17fdb1b8a95e2982b320145d9",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_PANEL_AUDIT.csv": "42f3dc7b9c8dc0bcabefc597aceabe9ee37a8149f871a4e26bcb383d712c142e",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_RANKED_JOINT_CANDIDATES.csv": "68e5a4dba63786a4e63b3ec2581f949ee584de40d5c6a9ab581278a92f56a982",
+    "CODE_05_14_FIGURE7_TOP10_GENERAL_PA6_PRODUCTS_SELECTED_CANDIDATES.csv": "fc2ed45d63fb25fac6a2b3c548b634eba30d60f9f9031cf4d6453d19ed552323"
+  }
+}

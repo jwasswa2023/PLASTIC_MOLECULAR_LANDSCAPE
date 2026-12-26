@@ -1,0 +1,6 @@
+pair_id,control_run,native_id,status,selected_mz,rt_seconds,raw_charge
+PCL:660|PCL:2555|1Cl,control_chloro_3,,NO_MS2_ACQUIRED_IN_DEFINED_MASS_RT_WINDOW,,,
+PVC:695|PVC:2469|1Cl,control_chloro_3,,NO_MS2_ACQUIRED_IN_DEFINED_MASS_RT_WINDOW,,,
+PVC:695|PVC:2645|1Cl,control_chloro_3,,NO_MS2_ACQUIRED_IN_DEFINED_MASS_RT_WINDOW,,,
+PCL:660|PCL:2791|1Cl,control_chloro_3,,NO_MS2_ACQUIRED_IN_DEFINED_MASS_RT_WINDOW,,,
+PP:572|PP:2250|1Cl,control_chloro_3,,NO_MS2_ACQUIRED_IN_DEFINED_MASS_RT_WINDOW,,,

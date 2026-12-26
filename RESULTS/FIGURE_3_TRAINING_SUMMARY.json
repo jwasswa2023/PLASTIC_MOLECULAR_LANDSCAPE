@@ -1,0 +1,101 @@
+{
+  "status": "NESTED_EVALUATION_COMPLETE",
+  "config": {
+    "representation_manifest_sha256": "eefc80ec3f72f13116ee8786b63a56fc40c2e6d3ca2a4cf1b9534836e49d058b",
+    "seed": 42,
+    "n_configs": 8,
+    "trees": 100,
+    "shap_per_class": 100,
+    "candidates": [
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "max_samples": null,
+        "class_weight": null
+      },
+      {
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_samples": null,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 3,
+        "max_features": "sqrt",
+        "max_samples": 0.8,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "max_samples": 0.8,
+        "class_weight": null
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 0.1,
+        "max_samples": 0.8,
+        "class_weight": null
+      },
+      {
+        "max_depth": 24,
+        "min_samples_leaf": 4,
+        "max_features": 0.1,
+        "max_samples": null,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "max_features": "log2",
+        "max_samples": null,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "max_samples": null,
+        "class_weight": "balanced"
+      }
+    ],
+    "libraries": {
+      "python": "3.13.18",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "sklearn": "1.6.1",
+      "shap": "0.54.1"
+    },
+    "code_version": "2026-12-21-v2",
+    "split": "5-fold stratified group random; 10-fold LOPO purged by molecule group; 3-fold nested inner group CV"
+  },
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "n_features": 11241,
+  "n_tasks": 65,
+  "files": {
+    "FIGURE_3_FOLD_METRICS.csv": "ae7d0d3def6e8f6d908715b2b54700766480165cae64f70b72d0ca4b0fde0efe",
+    "FIGURE_3_HELDOUT_PREDICTIONS.csv": "2e31a6d466920833b6ac495f8e0e116d5199cdba29a7a1f74657a30aac1ba27e",
+    "FIGURE_3_HYPERPARAMETER_TRIALS.csv": "2e687e1c3aa73cae6f44d52af0c4b095c7ffd2a02a61bafdd696399de8f9be2d",
+    "FIGURE_3_SPLIT_MEMBERSHIP.csv": "7372e36c13c7a8c796d6d34db4e4a5802a72677c0698e01c3cc1468e8d4e8470",
+    "FIGURE_3_SHAP_BY_FOLD.csv": "4dd80bc88a19b58e7e85ca1ec30f481a1f5fd4b60a70ea02f5b8ab726141bb97",
+    "FIGURE_3_SHAP_SUMMARY.csv": "5756ddb701088fe75a670169cb6f0407d59c68bafd8ffcbe38991ee49a65e0e3",
+    "FIGURE_3_RELIABILITY.csv": "aebe5dda5180c088f9987cf0504a2edb5bd1bda21c3bede331f3033742e95f3e"
+  },
+  "fold_dispersion": "Mean \u00b1 sample SD across test folds; not confidence intervals.",
+  "reliability": "Pooled LOPO out-of-fold probabilities; 10 equal-width top-label ECE bins; AUROC of predictive error using 1-max probability. No calibration fitted.",
+  "shap": "Grouped interventional permutation Shapley estimates on class probabilities of full integrated LOPO forests. Each MS1 descriptor is a separate player; all spectral predictors collectively form one MS2 player. Up to 32 outer-training background observations, two antithetic permutations per background; class-stratified held-out sample up to configured cap per true class/polymer, equal polymer weight. The selected RF refit reproduces checkpoint probabilities; hybrid endpoints and local accuracy verified. Panel C displays individual MS1 players only. These approximate grouped attributions differ from exact individual-predictor TreeSHAP.",
+  "shap_version": "grouped_interventional_permutation_v1",
+  "shap_background_cap": 32,
+  "shap_batch_size": 32,
+  "shap_background_batch_size": 4,
+  "training_checkpoint_compatibility": "2026-12-21-v2; only post-fit SHAP changed.",
+  "caveat": "Retrospective response classification of observed, potentially treatment-merged spectra; not prospective prediction from hydrolysis-only features.",
+  "all_splits_group_disjoint": true,
+  "all_lopo_splits_polymer_disjoint": true
+}

@@ -1,0 +1,146 @@
+{
+  "final_status": "PA6_RAW_VALIDATION_COMPLETE",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T23:13:25.596554+00:00",
+  "code_05_08_summary_sha256": "a6e38bdbdaf1f19f5f3d91f1e859988173cf35dc697115d86e2db3a9277dab83",
+  "input_sha256": {
+    "CODE_05_08_CANDIDATE_PRODUCT_INVENTORY.csv": "125e2976e37040a97eff4405e84ffa1848bbf9e85b0c17c55c7ff26624af3f2e",
+    "CODE_05_08_ALL_MASS_WINDOW_PAIRS.csv": "1c3e30fcdb7e8407a6b70c2ddc248f2f03d2543d2ce1b874fe88ae4917971537",
+    "CODE_05_08_COMPATIBLE_PRECURSOR_PRODUCT_PAIRS.csv": "481206c377a95d63de7e023c3737ee36125c7024ba5fe5f31fbd833b73606f49",
+    "CODE_05_08_MERGED_MGF_MATCHED_FRAGMENTS.csv": "bfde9b53169562bce2eb810c18917e158007e879d817d858d24f4ffaee935de1",
+    "CODE_05_08_PA6_REFERENCE_FORMULA_HYPOTHESES.csv": "55a32f0642b861b1618c4ef7cdd710d39b10dd9fb30b35a475f8b13dcba94770",
+    "CODE_05_08_OBSERVED_PA6_REFERENCE_PRECURSORS.csv": "0b1e5ad4a2008f685dfda7c08008ea5ff454ca4f855a978f4ec874f6830cd9cc",
+    "CODE_05_08_RAW_SCAN_LOCATORS.csv": "4dc73c5196e6d60fe4971a51747c9bbb90b4bbcf7cedff575accf1d5202e2058",
+    "CODE_05_08_MERGED_MGF_PA6_COMPATIBLE_FRAGMENTS.csv": "2428083694374d3a970d68770faf2422cae6c6f15208050f1d56e91b555d3228"
+  },
+  "raw_sha256": {
+    "control_chloro_1": "5a1c05029785b9b109aa67644b93c87ffac57983414f2b251fc807c691a7d678",
+    "control_chloro_2": "14d3135233d78b83eea1a29ce8ccef648d88c621a8aa103a008bfe304ab1df54",
+    "control_chloro_3": "f47a946c16288b33b7f1c6a23cc453fee4f792897c8283d46ccce7a310fe8bef",
+    "control_hydrolysis_1": "ccccc778a9d32f515f3cfb078dd79891ba78b66d0cfc876dd5abe28f675ff942",
+    "control_hydrolysis_2": "a37d7bd45da1f403eb79c7af554262a067d9a43afc04b91e1e045dd2b0170554",
+    "control_hydrolysis_3": "66b61fb6db35f181923d517b34ad52004acc33741818bee69a34655587d29713",
+    "filter_blank_1": "6f28c32dad4a86a3571a4c1b4ebeb3311b8f57a4dc52fcc74b36da34249ef8ea",
+    "filter_blank_2": "e6e8adcf247fa1ede6a566ff103e4a1b17e45ae4c407bf3d1774af58e752af25",
+    "filter_blank_3": "4b410bd73158add0545f9f2c8e175034bbd14f2653c2439d921aab58223462d3",
+    "pa6_cholor_1": "04add9c47e0e461e02832a5a0e40da0b968fbca33b2f75c6db623f55dc23413b",
+    "pa6_cholor_2": "31b28c2fb59e3e9db1f7b7023cc73882cb4e9176f3c21172761be6707a2aa4d3",
+    "pa6_cholor_3": "8f90213e0edbd215bb803bff845e22c526a3c673d8668f40a78054c439a8af5f",
+    "pa6_hydro_1": "c10824400b276c423715120345c6154f07bd52f9f5bf15c94ce4eb91badf3f1b",
+    "pa6_hydro_2": "a2b392c1deab33655226ede3236dd060ce119088c5c1a74f7a2dd8385d4584ad",
+    "pa6_hydro_3": "1a5c04747c34561a747194f2efd5bb54e209006c6c2b5348c726f6b51430273c"
+  },
+  "output_sha256": {
+    "CODE_05_09_PAIR_VALIDATION.csv": "3c2a5ba8163005fa1e126f9c9047d3620bd32140f2da8ab32e759deedce27135",
+    "CODE_05_09_PRODUCT_ISOTOPE_REPLICATE_AUDIT.csv": "ab608fb628ffa278a006ac658e81843353422dda4b73cc00c4022b88a8d18efd",
+    "CODE_05_09_MS1_ISOTOPE_TRACES.csv": "faa8977638d448048855c80ea220b24de47988607b9d1de5b29b44d474c03cc5",
+    "CODE_05_09_PRECURSOR_MS1_REPLICATE_AUDIT.csv": "2d13b05a5d4b595b918e2202b9126f534a5e0f7960468a865d317ba471f0d34c",
+    "CODE_05_09_RAW_MS2_SCAN_AUDIT.csv": "26cfa141da3e6e8ce52af4ecfa11957c3b14b55d836f611ea4306f0934c9e69f",
+    "CODE_05_09_RAW_MS2_COMPARISONS.csv": "c635412dddc283b66674aadd9b01ebe41918c767c8411f53a28673dc76026d59",
+    "CODE_05_09_RAW_FRAGMENT_MATCHES.csv": "8916f3d1a12e459f7106eab409f633f340fb7a50fbec7a392f5fe4036e94daef",
+    "CODE_05_09_RAW_PA6_COMPATIBLE_FRAGMENTS.csv": "966041d911142e2fb6b4ce95c6b551cd0b21caf85ee38e073212f2b479cffb00",
+    "CODE_05_09_CONTROL_MS2_COMPARISONS.csv": "26779daa6a3e3eea1a5f00f9c1174604f8b6408c059a9f6e8d81279bae2f9670",
+    "CODE_05_09_PRODUCT_VALIDATION_SUMMARY.csv": "09c8b60c7214550c8357a11457a81755f81cd764b52c7792142d394a0bcd321f",
+    "CODE_05_09_SELECTED_RAW_SPECTRA.json.gz": "3ecdc0871b0971cbe78768daa89d846b937d2f0fe1cdbfe405c5134aa258f3c1"
+  },
+  "pairs": 112,
+  "products": 46,
+  "precursors": 57,
+  "raw_comparisons": 578,
+  "status_counts": {
+    "PARTIAL_RAW_EVIDENCE_REVIEW": 75,
+    "RAW_EVIDENCE_SUPPORTED_UNDER_DEFINED_SCREEN": 15,
+    "RAW_EVIDENCE_WITH_REVIEW": 10,
+    "NO_RAW_SUPPORT_UNDER_DEFINED_SCREEN": 7,
+    "RAW_MS2_UNAVAILABLE_OR_COORDINATES_FAILED": 5
+  },
+  "product_status_counts": {
+    "raw_supported_pairs": 10,
+    "raw_review_pairs": 6,
+    "raw_partial_pairs": 36,
+    "raw_unavailable_pairs": 5,
+    "raw_no_support_pairs": 4
+  },
+  "settings": {
+    "ms1_ppm": 5.0,
+    "ms1_cap_da": 0.003,
+    "shift_da": 1.997049920000002,
+    "alternative_Mplus2": [
+      [
+        "13C2",
+        2.00670967014,
+        {
+          "C": 2
+        }
+      ],
+      [
+        "18O",
+        2.00424499329,
+        {
+          "O": 1
+        }
+      ],
+      [
+        "34S",
+        1.9957958296,
+        {
+          "S": 1
+        }
+      ],
+      [
+        "15N2",
+        1.9940697889,
+        {
+          "N": 2
+        }
+      ],
+      [
+        "13C+15N",
+        2.00038972952,
+        {
+          "C": 1,
+          "N": 1
+        }
+      ]
+    ],
+    "mono_ratio_bounds": [
+      0.12,
+      0.55
+    ],
+    "multi_cl_ratio_relative_bounds": [
+      0.5,
+      1.5
+    ],
+    "min_adjacent_ms1": 3,
+    "min_trace_correlation": 0.8,
+    "max_apex_difference_sec": 3.0,
+    "ms1_half_window_sec": 15.0,
+    "raw_precursor_ppm": 5.0,
+    "strict_rt_seconds": 6.0,
+    "review_rt_seconds": 15.0,
+    "fragment_ppm": 10.0,
+    "fragment_cap_da": 0.003,
+    "min_raw_matches": 3,
+    "min_cl_shifted_fragments": 1,
+    "min_isotope_replicates": 2,
+    "strong_cosine": 0.6,
+    "strong_matched_fragments": 4
+  },
+  "reviewer_safeguards": [
+    "No MS2 1.997 Da isotope evidence: actual isolation metadata recorded; chlorine envelope assessed only in MS1.",
+    "5 ppm MS1 <=0.003 Da; formula-conditioned and unconditional alternative isotope-centroid compatibility explicitly flagged; unresolved isotope alternatives not definitive chlorine confirmation.",
+    "Raw precursor selected m/z checked against actual audited feature within 5 ppm, RT <=6s strict, 6\u201315s review; no nearest-scan substitutions for sample data.",
+    "One-to-one exact-mass fragment assignment between different precursor/product spectra; >0 Cl-H shift required, full other motif shifts not mislabeled Cl-H.",
+    "All comparable replicates retained; coordinate-only representative chosen without maximizing similarity; sample isotope support counted across distinct raw hashes.",
+    "Nine controls including filter blanks plus hydrolysis; sample/control signals and ratios reported, not blank absence; coherent mono-only control peaks are flagged for review (not compound identity); targeted control MS2 similarity review only.",
+    "Precursor sample/control mono peak screening is not identity-specific; no extrapolation to confirmed background compound.",
+    "No spectral library match or confirmed structure, no chlorination site assignment, no false-positive rate or independent experimental calibration.",
+    "PA6-compatible fragment or oligomer-composition masses are not unique markers. No manual relabeling; raw measured values retained.",
+    "Raw screening thresholds carried over from earlier workflow, not independently calibrated. Strong cosine threshold is reported, not used to discard candidate comparisons."
+  ],
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3"
+  }
+}

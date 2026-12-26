@@ -1,0 +1,29 @@
+{
+  "status": "FIGURE6_FINAL_PLOTTED_NO_RECLASSIFICATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-23T20:58:53.637242+00:00",
+  "code_05_06_summary_sha256": "22cfceef4f85c168b929626f6342b6aa85fadbaa0b916e94257f8e89e5f6bd53",
+  "code_05_03_summary_sha256": "27abee8b0d6e1789aca5a04f7a32d814441f9a088253f1d492b54c6985fd6c70",
+  "main_panels": 8,
+  "supplementary_panels": 1,
+  "main_evidence_counts": {
+    "RAW_SUPPORT_CONTROL_REVIEW": 4,
+    "SUPPORTED_UNDER_DEFINED_SCREEN": 3,
+    "RAW_SUPPORT_CONTROL_AND_PRECURSOR_REVIEW": 1
+  },
+  "plotted_shared_fragments": 21,
+  "plotted_one_cl_shifts": 23,
+  "plotted_two_cl_shifts": 0,
+  "dpi": 600,
+  "figure_width_inches": 13.2,
+  "figure_height_inches": 11.030000000000001,
+  "scope": "Code 05.06 frozen evidence; all mono/dichloro target relationships, supported and qualified review visibly distinguished. Other raw-supported relationships in supplement. No changed validation rules or scan selections. Verified actual MS1 peaks and raw MS/MS arrays. Untransformed 1%-filtered base-peak normalized MS2 intensities display the exact scoring peak set; modified cosine uses prior square-root weighting. All one-to-one matches connected; both shifted endpoints labeled with exact observed m/z rounded to 3 decimals. Mono- and di-substitutions in fragments use different colors and line styles. MS1 M+2/M+4 ratios from actual single scan, not theoretical values.",
+  "output_sha256": {
+    "FIGURE_6_FINAL_MONO_DICHLORINATED_PRODUCTS.png": "a982eaead37a38433281d195b33abafe37cbf8cf0628648a96516579c960944b",
+    "FIGURE_6_FINAL_MONO_DICHLORINATED_PRODUCTS.pdf": "8ddcb9cd1151875373b77247702c9d0acb8ad0d6f4cbd34d4297e36ab0b78435",
+    "FIGURE_6_ADDITIONAL_REVIEW_SPECTRA.pdf": "266f2f68e01cf3c9d0f7b092914bb86c230bbce4621494e1b6cba6e3f1302dd4",
+    "CODE_05_07_FIGURE6_PANEL_AUDIT.csv": "da2de3ae3bb44899a21e5df5dcc36b5bdb924d3962f4e9dafb855c181a8dd016",
+    "CODE_05_07_FIGURE6_FRAGMENT_AUDIT.csv": "19eaf6819f8aa525ba961881521b43c164d1493c760fc133b1db360c25f62da6",
+    "CODE_05_07_FIGURE6_ISOTOPE_AUDIT.csv": "5d1970f0267a227614900638e0339fffe3fe27fd8a2607319ae4f3537db37759"
+  }
+}

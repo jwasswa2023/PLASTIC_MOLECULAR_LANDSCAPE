@@ -1,0 +1,111 @@
+{
+  "status": "MODEL_DATASETS_AND_FIXED_PARTITIONS_READY",
+  "completed_utc": "2026-12-22T01:27:16.323913+00:00",
+  "source_manifest_sha256": "21ccaa3db16f99882b5d7dd36cdaade35b4a80d64b4e3dec8ae313a33c264b1a",
+  "code_06_04_summary_sha256": "f9a739a5cce69fa081822aa70b943f68a66076592fa824aff6f7ba2c6be17ac4",
+  "inputs": {
+    "CODE_06_04_VERIFIED_SPECTRUM_LINKAGE.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_04_VERIFIED_SPECTRUM_LINKAGE.csv",
+      "sha256": "8c843a3d8d2f0dcfd14ea5702a321f9fa37ab5c0d87869cc3a94bee5310cb97c"
+    },
+    "CODE_06_04_PAIRED_REGRESSION_TARGETS.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_04_PAIRED_REGRESSION_TARGETS.csv",
+      "sha256": "024a874af32892d6eba83f7894341b8b7ea31cc2212abae6959695b6d91e1227"
+    },
+    "CODE_06_04_PAIRED_CLASSIFICATION_TARGETS.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_04_PAIRED_CLASSIFICATION_TARGETS.csv",
+      "sha256": "6874f5e7963aeda7840e6c2fca60fccfdb0d1ec506994dd8da56570ea6105613"
+    },
+    "CODE_06_04_ENDPOINT_AVAILABILITY.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_04_ENDPOINT_AVAILABILITY.csv",
+      "sha256": "52848221fc1e642821f1dcf080f1ab71e4008f305566fc98fab0f51e15abb8fa"
+    },
+    "MASSBANK_OFFICIAL_ARCHIVE": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/02_MASSBANK_SPECTRA/SHARED_BULK_LIBRARY/OFFICIAL_RELEASES/MassBank-data-2026.11.zip",
+      "sha256": "4e755a67608d86a5be13ade32da4d388da8c1380ee5f53556777bb8d6639766b"
+    },
+    "OLD_SHARED_SPECTRAL_PEAK_ARRAYS": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/02_MASSBANK_SPECTRA/SHARED_BULK_LIBRARY/COMPLETE_PROCESSED_LIBRARY/20261203_000458/SHARED_EXPERIMENTAL_MS2_PEAKS.npz",
+      "sha256": "b6f86dc01cc4cec5e8a6c76c6ed2b02fb6537d9fa0c9c9d4fb2684f04acef933"
+    }
+  },
+  "split_type": "endpoint_specific_random_grouped_payload_components",
+  "split_seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "allocation_attempts_for_multi_components": 48,
+  "per_endpoint_independent_models_only": true,
+  "global_cross_endpoint_holdout": false,
+  "regression_targets_used_for_allocation": false,
+  "classification_label_stratification": true,
+  "model_performance_used_for_allocation": false,
+  "test_metrics_used_for_endpoint_selection": false,
+  "raw_structure_verification_policy": "Exact computed full InChIKey from raw InChI and/or SMILES; reject any parseable conflicting structure; require canonical SMILES roundtrip.",
+  "spectra_total": 33030,
+  "spectra_structure_verified": 32714,
+  "spectra_modeling": 31650,
+  "structure_qc_counts": {
+    "EXACT_FULL_KEY_VERIFIED": 32714,
+    "COMPUTED_STRUCTURE_KEY_CONFLICT": 316
+  },
+  "previously_unconfirmed_raw_keys": 221,
+  "previously_unconfirmed_raw_key_results": {
+    "EXACT_FULL_KEY_VERIFIED": 221
+  },
+  "leakage_components": 2477,
+  "multi_connectivity_components": 6,
+  "largest_leakage_component": 2,
+  "primary_candidate_regression": 2,
+  "primary_candidate_classification": 413,
+  "partition_ready_regression": 2,
+  "partition_ready_classification": 413,
+  "not_ready_primary_reasons": {},
+  "modeling_exact_structure_targets": 303494,
+  "partitioned_endpoint_chemical_groups": 302152,
+  "excluded_primary_targets": 1015,
+  "endpoints_with_partition_ratio_deviation_over_5pp": 0,
+  "zero_within_endpoint_connectivity_overlap": true,
+  "zero_within_endpoint_identical_payload_component_overlap": true,
+  "thresholds": {
+    "min_regression_groups": 100,
+    "min_classification_groups": 100,
+    "min_classification_groups_per_class": 20,
+    "regression_partition_minimum": [
+      30,
+      10,
+      10
+    ],
+    "classification_partition_minimum_per_class": [
+      10,
+      3,
+      3
+    ]
+  },
+  "notes": [
+    "Primary MC assays and regression only. Secondary SC assays are inventoried but not trained.",
+    "The split design follows the actual historical final predictor training (one 70/15/15 grouped holdout, seed 42), not the earlier five-seed cluster benchmark.",
+    "Separate endpoints have separate splits. Never train a shared supervised representation across them without a common global holdout.",
+    "Group constraints can make proportions approximate. Deviations over five percentage points are flagged in the manifest, not used to silently split a component.",
+    "Toxicity units remain independently unconfirmed; no transformation performed. Unit qualification required for interpretation.",
+    "Code 06.07 must consume the saved split assignments and must not resplit or use test metrics for tuning or retention.",
+    "Any representation-level duplicate/zero-vector diagnostics belong in Code 06.06."
+  ],
+  "training_performed": false,
+  "unit_independently_verified": false,
+  "outputs_sha256": {
+    "CODE_06_05_SPECTRUM_REGISTRY.csv": "fe8546744711b8f326d7cb399045790070b4a0ba0ff76707e61847c154f87750",
+    "CODE_06_05_MODELING_TARGETS.csv": "cbe1ab0f96c9ece962b6eb7c944b764f360640a4e891bf3094517cb942404046",
+    "CODE_06_05_FIXED_PARTITIONS.csv": "ec6a690e5aec4ca17a20da5dcd89f0bcc73838d979cd962e49d0314f68e2d3bb",
+    "CODE_06_05_DATASET_MANIFEST.csv": "c10ddb766906d81ad9fb3c17eb188cb35238de6ab60f5fffcde59de12c9a6873",
+    "CODE_06_05_TARGET_EXCLUSIONS.csv": "a12409ac3a68e3f6b853e808cf2b712e2ebd7f197d8329f2838d967ac5c0c14e"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "rdkit": "2025.9.6"
+  }
+}

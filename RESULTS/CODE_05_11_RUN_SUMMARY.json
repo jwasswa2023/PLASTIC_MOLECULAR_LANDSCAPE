@@ -1,0 +1,99 @@
+{
+  "final_status": "PA6_PRODUCT_CENTERED_SCREEN_COMPLETE",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-25T01:53:17.810475+00:00",
+  "retained": 1720,
+  "induced": 712,
+  "raw_eligible": 602,
+  "ranked": 99,
+  "status_counts": {
+    "NO_JOINT_EVIDENCE": 331,
+    "CHLORINE_WITHOUT_TARGET_OLIGOMER_ION": 172,
+    "NOT_ELIGIBLE_FROM_CURRENT_COHORT": 110,
+    "OLIGOMER_ION_ONLY_OR_ISOTOPE_UNSUPPORTED": 52,
+    "JOINT_CHLORINE_OLIGOMER_EVIDENCE_REVIEW": 38,
+    "PARTIAL_RAW_EVIDENCE_REVIEW": 6,
+    "MERGED_MGF_OLIGOMER_ONLY_REVIEW": 2,
+    "HIGHEST_PRIORITY_UNDER_DEFINED_SCREEN": 1
+  },
+  "settings": {
+    "oligomer_targets": {
+      "OLIGOMER_2": 227.175404423681,
+      "OLIGOMER_3": 340.259468402211,
+      "OLIGOMER_4": 453.343532380741
+    },
+    "fragment_ppm": 10.0,
+    "fragment_cap_da": 0.003,
+    "relative_fragment_basepeak_cutoff": 0.01,
+    "precursor_exclusion_da": 1.0,
+    "min_valid_fragments": 6,
+    "isotope_counts": [
+      1,
+      2,
+      3
+    ],
+    "assigned_cl_count_cap": 12,
+    "minimum_same_ion_replicates": 2,
+    "ms1_ppm": 5.0,
+    "ms1_cap_da": 0.003,
+    "ms1_window_seconds": 15.0,
+    "mono_ratio_bounds": [
+      0.12,
+      0.55
+    ],
+    "multi_cl_ratio_bounds_relative": [
+      0.5,
+      1.5
+    ],
+    "min_adjacent_scans": 3,
+    "min_trace_correlation": 0.8,
+    "max_apex_difference_seconds": 3.0,
+    "strict_rt_seconds": 6.0,
+    "review_rt_seconds": 15.0,
+    "min_response_confidence": 0.7
+  },
+  "limitations": [
+    "Exact-mass oligomer-compatible fragment ions are not unique structural identifications.",
+    "Isotope screening is chlorine-compatible evidence, not proof of structure.",
+    "Raw spectra evaluated for explicit native sample locators, not only previously paired candidates.",
+    "Isolation metadata and competing-centroid review are not certified precursor purity.",
+    "Control signals and incomplete coverage are retained, not declared absent.",
+    "High priority requires repeated same oligomer ion and same-run isotope evidence; this is a prioritization rule, not calibrated confidence.",
+    "All raw-supported and review-only candidates are retained separately."
+  ],
+  "raw_sha256": {
+    "control_chloro_1": "5a1c05029785b9b109aa67644b93c87ffac57983414f2b251fc807c691a7d678",
+    "control_chloro_2": "14d3135233d78b83eea1a29ce8ccef648d88c621a8aa103a008bfe304ab1df54",
+    "control_chloro_3": "f47a946c16288b33b7f1c6a23cc453fee4f792897c8283d46ccce7a310fe8bef",
+    "control_hydrolysis_1": "ccccc778a9d32f515f3cfb078dd79891ba78b66d0cfc876dd5abe28f675ff942",
+    "control_hydrolysis_2": "a37d7bd45da1f403eb79c7af554262a067d9a43afc04b91e1e045dd2b0170554",
+    "control_hydrolysis_3": "66b61fb6db35f181923d517b34ad52004acc33741818bee69a34655587d29713",
+    "filter_blank_1": "6f28c32dad4a86a3571a4c1b4ebeb3311b8f57a4dc52fcc74b36da34249ef8ea",
+    "filter_blank_2": "e6e8adcf247fa1ede6a566ff103e4a1b17e45ae4c407bf3d1774af58e752af25",
+    "filter_blank_3": "4b410bd73158add0545f9f2c8e175034bbd14f2653c2439d921aab58223462d3",
+    "pa6_cholor_1": "04add9c47e0e461e02832a5a0e40da0b968fbca33b2f75c6db623f55dc23413b",
+    "pa6_cholor_2": "31b28c2fb59e3e9db1f7b7023cc73882cb4e9176f3c21172761be6707a2aa4d3",
+    "pa6_cholor_3": "8f90213e0edbd215bb803bff845e22c526a3c673d8668f40a78054c439a8af5f",
+    "pa6_hydro_1": "c10824400b276c423715120345c6154f07bd52f9f5bf15c94ce4eb91badf3f1b",
+    "pa6_hydro_2": "a2b392c1deab33655226ede3236dd060ce119088c5c1a74f7a2dd8385d4584ad",
+    "pa6_hydro_3": "1a5c04747c34561a747194f2efd5bb54e209006c6c2b5348c726f6b51430273c"
+  },
+  "input_sha256": {
+    "CODE_00_03_09_FINAL_SUMMARY.json": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7",
+    "CODE_00_03_01_RAW_MZML_AUDIT.csv": "eef13670e66d13368bad10ec7a88fee051b78e429d669e5604f99459a5289f0c",
+    "CODE_00_03_04_REPLICATE_AUDIT.csv": "f49579a0adb75843ec9ced6ca277b3d27f689cc0ce90a97c4deba991805c87ce",
+    "FIGURE_1_FEATURE_TABLE.csv": "863f6cc4e3113c629c6aff5e05b6286277b83365c9ec76b8289ebd97479aca0b",
+    "FIGURE_1_RUN_SUMMARY.json": "a37d1ec8416702b0969c79c5c816d898e83f317162f417cd071dc7c25c23f5a8",
+    "FIGURE_2_FEATURE_LEVEL_RESPONSE.csv": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482",
+    "FIGURE_2_RUN_SUMMARY.json": "2860c3520baeabdcaab4fa15e5bf63e1a468d2fdbbdf3116fe02d0bb74597949"
+  },
+  "output_sha256": {
+    "CODE_05_11_ALL_INDUCED_FEATURES.csv": "b3e1993a868190e0c41add423e0ba5388024c41b6b016def0edb8a71aa8c521e",
+    "CODE_05_11_RANKED_OLIGOMER_CANDIDATES.csv": "ca7d6ec2b1740ad11ef69d604712a9a1aa79fda42aecddf102c0121ff85217af",
+    "CODE_05_11_RAW_MS2_SCAN_AUDIT.csv": "347bda0dc1458ebc91f999c754fc7719b2d7ffb1df63b3d0ca12c22eb1ecaec6",
+    "CODE_05_11_FRAGMENT_ION_MATCHES.csv": "f835b91e105c7b12dddc8624400650b9f5e226d92bd7ed218abea0e71d642aa8",
+    "CODE_05_11_MS1_ISOTOPE_PER_RUN.csv": "eb31b639e8760728ac2d4d94fb3c71fb1fb1d8bd6847e949928786e8c4a5b5ad",
+    "CODE_05_11_MS1_TRACE_OBSERVATIONS.csv.gz": "2f7fb4d3dec72cf78d0d73c0788635d88f981fdcaa8a460951d81df3aa045452",
+    "CODE_05_11_RAW_SPECTRA.json.gz": "88c5bc7034e665c20d682b95a950012696c29b8ff07a33d685e0c962e27d53c9"
+  }
+}

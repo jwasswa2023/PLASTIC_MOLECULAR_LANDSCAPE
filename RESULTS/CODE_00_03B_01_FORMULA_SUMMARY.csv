@@ -1,0 +1,11 @@
+polymer,file,sha256,annotation_rows,formula_rows,current_features,id_coordinate_matches,coordinate_only_candidates,ambiguous_candidates,missing_or_unmatched,former_merge_id_conflicts,competing_formula_rows,reexport_provenance_review
+TPU_Ester,FINAL_ESTER.csv,8ed6c40968c400e83d18aa4bbcd270f93b7bc0ddacaaaa48ddaa630faf6aad43,1220,1216,2814,1216,0,0,0,0,0,False
+TPU_Ether,FINAL_ETHER.csv,191c4af02a3f041d4d4fe7409223060c949cffcae8a526133cf12ea19dedf024,1164,1160,1793,1160,0,0,0,0,0,False
+TPU_Hard,FINAL_HARD.csv,cc083b982f157b22ad7cc6fdcae8012e4e9619200f612b4c81cc646db355cf66,1147,1143,1756,1143,0,0,0,0,0,False
+PET,FINAL_PET.csv,4959766a4046a28bbc5cb50ef44a726f5a5b36bee5bda3d77911864f7d328bf0,966,966,1374,106,836,23,1,0,0,True
+PCL,FINAL_PCL.csv,508072e347a04b87a3cd6942770009fe905c875b1feb96c3dc9c8e6dfa38a681,1118,1118,1702,1118,0,0,0,0,0,False
+PA6,FINAL_PA6.csv,64bad0987f094db57bf575fe5956e0e8e2d35b767c7c1b4999e63e7f7b66c6e0,1010,1010,1721,121,852,37,0,0,0,True
+PS,FINAL_PS.csv,bb3d9f7f9f9b0038aa6c803a5b925a39a42391f686b70fbc4a847a761187bbd9,833,833,1373,833,0,0,0,0,0,False
+PE,FINAL_PE.csv,af22bb23d1e5cbf74e46e2c76c31005a650336b16839395fcfe00b975cd59462,1133,1133,1791,1133,0,0,0,0,0,False
+PP,FINAL_PP.csv,cb281986379cbb2aee975615550aa4815a596b739a7650e8a06fb3377e9288c1,1102,1102,1601,1102,0,0,0,0,0,False
+PVC,FINAL_PVC.csv,13be38cb134a5b6daba22de73bd9d13f83bc44095d6ae7f5a1feeab8ab6b5638,1370,1370,2171,1370,0,0,0,0,0,False

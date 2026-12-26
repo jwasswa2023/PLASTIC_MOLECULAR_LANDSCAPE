@@ -1,0 +1,50 @@
+{
+  "final_status": "FINAL_FIGURE7_SPECTRAL_EVIDENCE_EXAMPLES_NO_RECLASSIFICATION",
+  "completed_utc": "2026-12-25T03:21:43.693449+00:00",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "source_05_16_sha256": "d423c0d4725872ef0eb6966c3b2191e740abbc1a0ae043fca76ad275e012ee24",
+  "source_05_15_sha256": "24bf52495c3e4d2119d6f494033d9cd15c1ddf982f33ca310ea0a247e8e7e7c0",
+  "source_05_11_sha256": "e2bfa7bbd4d978b30a7e45ff034bd74ceed838fda6be81c635263df086db8a1c",
+  "selected_pairs": [
+    [
+      "2468",
+      "2871"
+    ],
+    [
+      "1803",
+      "2562"
+    ],
+    [
+      "2138",
+      "2732"
+    ],
+    [
+      "2511",
+      "3250"
+    ],
+    [
+      "544",
+      "1968"
+    ],
+    [
+      "490",
+      "2364"
+    ]
+  ],
+  "n_panels": 6,
+  "original_status_counts": {
+    "HIGH_PRIORITY_REPLICATED_RAW_EVIDENCE": 1,
+    "RAW_PAIR_EVIDENCE_WITH_REVIEW": 5
+  },
+  "notes": "Uniform presentation of proposed relationships; original status counts printed separately. Visual presentation is uniform; flags not changed and must be disclosed in manuscript. No confirmation of structures or unique precursor\u2013product pathways.",
+  "max_shift_links_per_panel": 3,
+  "ms2_parent_exclusion_da": 1.0,
+  "output_sha256": {
+    "CODE_05_17_FIGURE7_PANEL_AUDIT.csv": "00fdcd866f71eb729ee9dd6a3ebbdab634c0033c3a6c3edf95166558c981a9c3",
+    "CODE_05_17_FIGURE7_FRAGMENT_LINK_AUDIT.csv": "3cf922b1e58c8d36fb0f41b832f93992167e055e2e668e7bba8e710f720f3e41",
+    "CODE_05_17_FIGURE7_FRAGMENT_LABEL_AUDIT.csv": "74ce5e517e9757f048f1ac75ace6a2a166891de3cf08dbc486b90db7e27d5bf0",
+    "CODE_05_17_FIGURE7_PA6_SPECTRAL_EVIDENCE.png": "6b90240ec65bcd7228ee6ba0fcd935232c0113f62a7a183fec35d936943e07f8",
+    "CODE_05_17_FIGURE7_PA6_SPECTRAL_EVIDENCE.pdf": "4ad1b58712827b4e4371b6c0cbd29eee79ee215248027dd87393bd0ffa420997",
+    "CODE_05_17_FIGURE7_PA6_SPECTRAL_EVIDENCE.svg": "02dfdf9320a01f2ca15bccd416ea40b910c754348763b1ead57388918ab0e22c"
+  }
+}

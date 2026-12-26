@@ -1,0 +1,129 @@
+{
+  "status": "AQUATIC_TARGETS_CLEANED_PENDING_UNIT_CONFIRMATION_AND_SPECTRAL_MATCHING",
+  "completed_utc": "2026-12-22T00:48:55.879743+00:00",
+  "source_manifest_sha256": "21ccaa3db16f99882b5d7dd36cdaade35b4a80d64b4e3dec8ae313a33c264b1a",
+  "source_manifest": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_01_SOURCE_MANIFEST.json",
+  "input_rows": 3874,
+  "retained_endpoint_structure_targets": 1294,
+  "unique_full_inchikeys": 969,
+  "unique_connectivity_groups": 968,
+  "row_status_counts": {
+    "WITHIN_SOURCE_TARGET_CONFLICT": 1671,
+    "RETAINED": 1294,
+    "NO_VERIFIED_FULL_INCHIKEY": 909
+  },
+  "endpoint_statistics": [
+    {
+      "endpoint": "fish_static_LC50",
+      "input_rows": 1500,
+      "retained_unique_structures": 337,
+      "connectivity_groups": 336,
+      "conflicting_structures": 481,
+      "row_status_counts": {
+        "WITHIN_SOURCE_TARGET_CONFLICT": 1163,
+        "RETAINED": 337
+      },
+      "historical_comparison": {
+        "old_targets": 337,
+        "common": 337,
+        "new_only": 0,
+        "historical_only": 0,
+        "common_target_values_changed": 0
+      }
+    },
+    {
+      "endpoint": "fish_flow_LC50",
+      "input_rows": 1115,
+      "retained_unique_structures": 614,
+      "connectivity_groups": 614,
+      "conflicting_structures": 210,
+      "row_status_counts": {
+        "RETAINED": 614,
+        "WITHIN_SOURCE_TARGET_CONFLICT": 501
+      },
+      "historical_comparison": {
+        "old_targets": 614,
+        "common": 614,
+        "new_only": 0,
+        "historical_only": 0,
+        "common_target_values_changed": 0
+      }
+    },
+    {
+      "endpoint": "waterflea_LC50",
+      "input_rows": 277,
+      "retained_unique_structures": 165,
+      "connectivity_groups": 165,
+      "conflicting_structures": 3,
+      "row_status_counts": {
+        "RETAINED": 165,
+        "NO_VERIFIED_FULL_INCHIKEY": 105,
+        "WITHIN_SOURCE_TARGET_CONFLICT": 7
+      },
+      "historical_comparison": {
+        "old_targets": 165,
+        "common": 165,
+        "new_only": 0,
+        "historical_only": 0,
+        "common_target_values_changed": 0
+      }
+    },
+    {
+      "endpoint": "waterflea_EC50",
+      "input_rows": 666,
+      "retained_unique_structures": 123,
+      "connectivity_groups": 123,
+      "conflicting_structures": 0,
+      "row_status_counts": {
+        "NO_VERIFIED_FULL_INCHIKEY": 543,
+        "RETAINED": 123
+      },
+      "historical_comparison": {
+        "old_targets": 123,
+        "common": 123,
+        "new_only": 0,
+        "historical_only": 0,
+        "common_target_values_changed": 0
+      }
+    },
+    {
+      "endpoint": "algae_EC50",
+      "input_rows": 316,
+      "retained_unique_structures": 55,
+      "connectivity_groups": 55,
+      "conflicting_structures": 0,
+      "row_status_counts": {
+        "NO_VERIFIED_FULL_INCHIKEY": 261,
+        "RETAINED": 55
+      },
+      "historical_comparison": {
+        "old_targets": 55,
+        "common": 55,
+        "new_only": 0,
+        "historical_only": 0,
+        "common_target_values_changed": 0
+      }
+    }
+  ],
+  "target_column": "aver_toxval_cm",
+  "duplicate_tolerance": 1e-06,
+  "best_unit_hypothesis": "LOG10_MM_TO_LOG10_MG_L",
+  "numerical_support_for_log10_mmol_L": true,
+  "unit_verified": false,
+  "source_target_values_transformed": false,
+  "identity_evidence": "Frozen original Code 02 validated full InChIKey crosswalk; exact source-row hash/index checks; no connectivity-only matching.",
+  "historical_delta_policy": "Common changed values require review; new/old-only identities are reported, not silently forced to match historical counts.",
+  "blockers": [],
+  "training_ready": false,
+  "spectral_matching_performed": false,
+  "output_sha256": {
+    "CODE_06_02_AQUATIC_TOXICITY_CLEAN.csv": "872ea6f2c6635269f8713a832aedbc47dd141da7934541f05763b7432931b4c6",
+    "CODE_06_02_EXPERIMENTAL_ROW_AUDIT.csv": "8a20b8e701038f5a11296f44905d5599fc352d3af7466cb9875b4a6b4196a189",
+    "CODE_06_02_UNIT_HYPOTHESES.csv": "565237c4958d2ee4b284d57c402b11638213497fec97ddc9c0a6980764736fcd"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  }
+}

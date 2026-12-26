@@ -1,0 +1,191 @@
+{
+  "status": "EXACT_SPECTRAL_PAIRING_COMPLETE_PENDING_MODELING_PARTITIONS",
+  "completed_utc": "2026-12-22T01:04:56.634335+00:00",
+  "source_manifest_sha256": "21ccaa3db16f99882b5d7dd36cdaade35b4a80d64b4e3dec8ae313a33c264b1a",
+  "inputs": {
+    "CODE_06_02_AQUATIC_TOXICITY_CLEAN.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_02_AQUATIC_TOXICITY_CLEAN.csv",
+      "sha256": "872ea6f2c6635269f8713a832aedbc47dd141da7934541f05763b7432931b4c6",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "CODE_06_03_BIOLOGICAL_ACTIVITY_CLEAN.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_03_BIOLOGICAL_ACTIVITY_CLEAN.csv",
+      "sha256": "7ed2ce1cd6caa3ad2cbe6393ea253630882d822f3d2869ec9a947c7d4586e586",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "CODE_06_03_ASSAY_AVAILABILITY.csv": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_03_ASSAY_AVAILABILITY.csv",
+      "sha256": "9795bbab6d6d772385ca02ee0c7d62cc2732d0c0be4e413abfc3797ba95360e6",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "OLD_SHARED_SPECTRAL_METADATA": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/02_MASSBANK_SPECTRA/SHARED_BULK_LIBRARY/COMPLETE_PROCESSED_LIBRARY/20261203_000458/SHARED_EXPERIMENTAL_MS2_METADATA.csv",
+      "sha256": "54487adfd53ed3abb12c204ef6385c506e634973b6fb5359619be9b04bc15965",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "OLD_SHARED_SPECTRAL_PEAK_ARRAYS": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/02_MASSBANK_SPECTRA/SHARED_BULK_LIBRARY/COMPLETE_PROCESSED_LIBRARY/20261203_000458/SHARED_EXPERIMENTAL_MS2_PEAKS.npz",
+      "sha256": "b6f86dc01cc4cec5e8a6c76c6ed2b02fb6537d9fa0c9c9d4fb2684f04acef933",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "MASSBANK_OFFICIAL_ARCHIVE": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/02_MASSBANK_SPECTRA/SHARED_BULK_LIBRARY/OFFICIAL_RELEASES/MassBank-data-2026.11.zip",
+      "sha256": "4e755a67608d86a5be13ade32da4d388da8c1380ee5f53556777bb8d6639766b",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "ML_ORIGINAL_ASSAY_MEMBERSHIP": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03/20261202_233624/ORIGINAL_ASSAY_CHEMICAL_MEMBERSHIP.csv",
+      "sha256": "a84945ba602094a7d0493297c1e5d247c15b5554422dd497b60834fa0e72146e",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "legacy_config_04B": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/00_DATA_INVENTORY/LATEST_CODE_04B_CONFIGURATION.json",
+      "sha256": "267ae0398fd984284f2afcb649df2b3fd98f5ccf1df979d65c73011569e901bf",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "legacy_config_03B2": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/00_DATA_INVENTORY/LATEST_CODE_03B2_CONFIGURATION.json",
+      "sha256": "6b4e41e26559b8ac72fbf9d6d0d3f865445bf9398689b581e33be8af1713d08d",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    },
+    "OLD_PAIRED_REGRESSION_TARGETS": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/06_SPECTRAL_VALIDATION/MS2Tox/CODE_04B/20261203_003350/PAIRED_PRIMARY_REGRESSION_TARGETS.csv",
+      "sha256": "dfde41267ec03f4dc69ac8938eba2936eea5deeed4302a993065a63581df0693",
+      "verification": "SHA256_RECORDED_NOW"
+    },
+    "OLD_PAIRED_CLASSIFICATION_TARGETS": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/06_SPECTRAL_VALIDATION/MLinvitroTox/CODE_03B2/20261203_001921/STRUCTURE_LEVEL_CLASSIFICATION_DATA.csv",
+      "sha256": "85d0475ea630b8116a2322a384e1d3b70608e31934f70cfd18b27758f417a6ba",
+      "verification": "SHA256_RECORDED_NOW"
+    },
+    "OLD_MS2TOX_CHEMICAL_POOL": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/00_DATA_INVENTORY/CODE_03A2_COMPLETE_SPECTRAL_RECOVERY/20261203_000458/06_MS2TOX_VERIFIED_CHEMICAL_POOL.csv",
+      "sha256": "deb81b8c1270e79600bbced3531e7d9b9086742ce99ce2bedcf8212d32f64d12",
+      "verification": "SHA256_RECORDED_NOW"
+    },
+    "06.03_FROZEN_RESOLVED_IDENTITIES": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03B/20261203_001031/RESOLVED_ORIGINAL_CHEMICAL_IDENTITIES.csv",
+      "sha256": "68b130e358a7d42fcc5785e5c2e3b0982de1e15bdc0fbf0ba04911c9db8e66bb",
+      "verification": "MATCHED_PREVIOUS_SHA256"
+    }
+  },
+  "expected_historical_counts": {
+    "shared_spectra": 33030,
+    "shared_peaks": 953319,
+    "regression_paired": 410,
+    "mc_hitc_paired": 327424,
+    "sc_hitc_paired": 12547,
+    "MS2Tox_library_spectra": 7565,
+    "MS2Tox_library_groups": 514,
+    "MLinvitroTox_library_spectra": 31395,
+    "MLinvitroTox_library_structures": 2348,
+    "MLinvitroTox_library_groups": 2330,
+    "MLinvitroTox_spectral_DTXSIDs": 2509,
+    "MLinvitroTox_spectral_membership_pairs": 337746
+  },
+  "observed_counts": {
+    "shared_spectra": 33030,
+    "shared_peaks": 953319,
+    "regression_paired": 410,
+    "mc_hitc_paired": 327424,
+    "sc_hitc_paired": 12547,
+    "MS2Tox_library_spectra": 7565,
+    "MS2Tox_library_groups": 514,
+    "MLinvitroTox_library_spectra": 31395,
+    "MLinvitroTox_library_structures": 2348,
+    "MLinvitroTox_library_groups": 2330,
+    "MLinvitroTox_spectral_DTXSIDs": 2509,
+    "MLinvitroTox_spectral_membership_pairs": 337746
+  },
+  "full_inchikey_only": true,
+  "ion_modes_retained": [
+    "POSITIVE",
+    "NEGATIVE"
+  ],
+  "minimum_fragments": 5,
+  "spectral_hash_mismatches": 0,
+  "raw_reference_status_counts": {
+    "RAW_PEAKS_AND_FULL_KEY_VERIFIED": 32809,
+    "RAW_PEAKS_VERIFIED_KEY_FROM_ARCHIVED_METADATA": 221
+  },
+  "shared_unique_structures": 2524,
+  "shared_connectivity_groups": 2494,
+  "cross_connectivity_identical_payload_spectra": 26,
+  "cross_connectivity_identical_payload_hashes": 13,
+  "regression_status_counts": {
+    "NO_EXACT_MS2_SPECTRUM": 884,
+    "PAIRED": 410
+  },
+  "classification_DTXSID_status_counts": {
+    "PAIRED": 348762,
+    "NO_EXACT_MS2_SPECTRUM": 286093,
+    "CONFLICTING_CONNECTIVITY_GROUP_LABELS": 1284,
+    "NO_VERIFIED_FULL_INCHIKEY": 321
+  },
+  "conflicting_classification_connectivity_group_assays": 523,
+  "classification_feasibility": {
+    "mc_hitc": {
+      "paired_structure_targets": 327424,
+      "assays_with_labels": 486,
+      "minimum_feasible": 413,
+      "preferred_feasible": 274
+    },
+    "sc_hitc": {
+      "paired_structure_targets": 12547,
+      "assays_with_labels": 71,
+      "minimum_feasible": 12,
+      "preferred_feasible": 2
+    }
+  },
+  "regression_minimum_feasible": 2,
+  "thresholds": {
+    "reg_min_groups": 100,
+    "reg_preferred_groups": 300,
+    "class_min_groups": 100,
+    "class_min_per_label": 20,
+    "class_preferred_groups": 300,
+    "class_preferred_per_label": 50
+  },
+  "historical_comparisons": {
+    "historical_regression": {
+      "new_rows": 410,
+      "old_rows": 410,
+      "common": 410,
+      "new_only": 0,
+      "historical_only": 0,
+      "common_values_changed": 0
+    },
+    "historical_classification": {
+      "new_rows": 339971,
+      "old_rows": 339971,
+      "common": 339971,
+      "new_only": 0,
+      "historical_only": 0,
+      "common_values_changed": 0
+    }
+  },
+  "notes": [
+    "Some raw records have no independently confirmed full key; their frozen historical key was retained.",
+    "Identical normalized fragment payloads across connectivity groups flagged; Code 06.05 must keep these in one split or exclude conflicts before training.",
+    "RDKit was unavailable; raw full keys checked when explicitly reported, no independent structure-to-key recomputation."
+  ],
+  "blockers": [],
+  "numerical_LC50_units_supported": true,
+  "toxicity_units_independently_verified": false,
+  "models_trained": false,
+  "partitions_generated": false,
+  "training_ready": false,
+  "outputs_sha256": {
+    "CODE_06_04_VERIFIED_SPECTRUM_LINKAGE.csv": "8c843a3d8d2f0dcfd14ea5702a321f9fa37ab5c0d87869cc3a94bee5310cb97c",
+    "CODE_06_04_PAIRED_REGRESSION_TARGETS.csv": "024a874af32892d6eba83f7894341b8b7ea31cc2212abae6959695b6d91e1227",
+    "CODE_06_04_PAIRED_CLASSIFICATION_TARGETS.csv": "6874f5e7963aeda7840e6c2fca60fccfdb0d1ec506994dd8da56570ea6105613",
+    "CODE_06_04_PAIRING_EXCLUSIONS.csv": "ba13b10de9f51c8915c59417e1ce4ee3fc6d91e9662388220c59ff260b395595",
+    "CODE_06_04_ENDPOINT_AVAILABILITY.csv": "52848221fc1e642821f1dcf080f1ab71e4008f305566fc98fab0f51e15abb8fa"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "rdkit": null
+  }
+}

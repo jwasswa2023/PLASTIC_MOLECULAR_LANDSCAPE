@@ -1,0 +1,157 @@
+{
+  "status": "TOXICITY_ANALYSIS_AND_FIGURE_COMPLETE_SOURCE_SCALE",
+  "completed_utc": "2026-12-23T02:04:45.349948+00:00",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "code_06_08_selection_lock_sha256": "02f541ff7b9cf78ee722c6e3ce30a83c46e0650f895d752c64c4ed95ffca4022",
+  "retained_features": 17496,
+  "predicted_features": 17495,
+  "excluded_features": 1,
+  "models_applied": {
+    "regression": 2,
+    "classification": 265
+  },
+  "primary_figure_endpoint": "REG_fish_flow_LC50",
+  "primary_endpoint_reason": "Historical manuscript endpoint, retained validation-only; no model re-selection for application.",
+  "exploratory_regression_endpoint": "REG_fish_static_LC50",
+  "regression_unit": "Original source scale; unit not confirmed, no conversion or concentration ratio.",
+  "equal_polymer_weighting": true,
+  "weighted_quantile_definition": "Historical interpolated weighted empirical CDF",
+  "treatment_membership_rule": "At least two positive replicate intensities; shared features contribute to both treatments",
+  "common_class_polymers": [
+    "TPU_Ester",
+    "TPU_Ether",
+    "TPU_Hard",
+    "PET",
+    "PCL",
+    "PA6",
+    "PS",
+    "PE",
+    "PP",
+    "PVC"
+  ],
+  "polymer_class_counts": {
+    "TPU_Ester": {
+      "Depleted": 348,
+      "Persistent": 1531,
+      "Induced": 935
+    },
+    "TPU_Ether": {
+      "Depleted": 122,
+      "Persistent": 667,
+      "Induced": 972
+    },
+    "TPU_Hard": {
+      "Depleted": 1036,
+      "Persistent": 518,
+      "Induced": 168
+    },
+    "PET": {
+      "Depleted": 362,
+      "Persistent": 678,
+      "Induced": 308
+    },
+    "PCL": {
+      "Depleted": 227,
+      "Persistent": 424,
+      "Induced": 1032
+    },
+    "PA6": {
+      "Depleted": 554,
+      "Persistent": 454,
+      "Induced": 712
+    },
+    "PS": {
+      "Depleted": 162,
+      "Persistent": 496,
+      "Induced": 618
+    },
+    "PE": {
+      "Depleted": 800,
+      "Persistent": 521,
+      "Induced": 162
+    },
+    "PP": {
+      "Depleted": 331,
+      "Persistent": 552,
+      "Induced": 688
+    },
+    "PVC": {
+      "Depleted": 194,
+      "Persistent": 649,
+      "Induced": 1274
+    }
+  },
+  "regression_treatment_medians": {
+    "Hydrolysis": -1.116933519199122,
+    "Chlorination": -1.171165591546029
+  },
+  "regression_delta_median": -0.05423207234690697,
+  "regression_class_medians": {
+    "Depleted": -0.9747147162805928,
+    "Persistent": -1.2033631381520957,
+    "Induced": -1.2039441236230601
+  },
+  "polymer_median_shifts": {
+    "TPU_Ester": -0.0037745321305651114,
+    "TPU_Ether": -0.0354008511936601,
+    "TPU_Hard": -0.039269100925666045,
+    "PET": 0.0030175570373689453,
+    "PCL": -0.04461575442889121,
+    "PA6": -0.12343861665236044,
+    "PS": -0.015598153534109427,
+    "PE": -0.02236760101188562,
+    "PP": -0.009600750415376336,
+    "PVC": -0.22389936121682008
+  },
+  "treatment_mean_active_pct": {
+    "Hydrolysis": 30.77767465757373,
+    "Chlorination": 31.661117817440136
+  },
+  "activity_mean_delta_pp": 0.8834431598664085,
+  "activity_median_delta_pp": 1.014386249475585,
+  "assays_increased": 220,
+  "assays_decreased": 45,
+  "assays_unchanged": 0,
+  "zero_tie_tolerance_pp": 1e-10,
+  "response_mean_active_assay_pct": {
+    "Depleted": 26.98643630224481,
+    "Persistent": 32.84537134321382,
+    "Induced": 30.37167713794139
+  },
+  "descriptor_formula_cohort_features": 11241,
+  "descriptor_correlation": "Spearman on formula-assigned features within each polymer, complete descriptor cases, minimum 5 observations, nonconstant vectors only; arithmetic mean of estimable polymer rhos. Acute hazard score = negative native LC50 prediction, assuming lower LC50 denotes greater hazard. Static endpoint tabulated only.",
+  "statistical_inference": false,
+  "model_uncertainty_intervals": false,
+  "calibrated_probabilities": false,
+  "no_mixture_toxicity_or_environmental_risk_inference": true,
+  "limitations": [
+    "LC50 units remain unverified; no physical units shown.",
+    "IQR is feature dispersion, not prediction uncertainty.",
+    "Treatment comparison is compositional: identical merged-feature scores used for features occurring under both treatments.",
+    "Classifier thresholds were selected at chemical level; polymer scores are per merged spectrum.",
+    "Correlations are descriptive, partly reflect model input dependencies, not toxicity mechanisms.",
+    "No applicability domain certification; not measured toxicity or concentration-weighted mixture hazard."
+  ],
+  "input_sha256": {
+    "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_08_SUMMARY.json": "5d14002ef7233e52944b421a09dada12b1fba915dba2c8410cbf4347cacd863a",
+    "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_08_POLYMER_FEATURE_REGISTRY.csv": "777f0c56a78bd769656e8b1a1a449ad50e2f2267a53b6f8b25e44127f363b3cf",
+    "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_08_POLYMER_REGRESSION_PREDICTIONS.csv": "27b9487bcaca0dc092be5034b6aefb89411e752d69ed41245b741b7e7684cbf5",
+    "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_08_POLYMER_CLASSIFICATION_PROBABILITIES.csv": "d03af1eea233d13bca85e39b79ba681d4e4aa5f1928c33ca9c05662c428b11b5",
+    "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_08_POLYMER_CLASSIFICATION_CALLS.csv": "9d1d349677519f6cf2352cf4b2868140cdbc03f188cf08cb8adec7c4e09b1f2a",
+    "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/TOXICITY/CODE_06_08_APPLIED_MODEL_MANIFEST.csv": "80637544fb03cc68520dbd6e5daedb9639b501f14d6dfde70e845b0fe8a3e66d",
+    "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/RESULTS/FIGURE_2_FEATURE_LEVEL_RESPONSE.csv": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0"
+  },
+  "outputs_sha256": {
+    "CODE_06_09_REGRESSION_SUMMARIES.csv": "5a65863854671623f17bd44feef6d8d103e21c2f5d4ff5daa98759f4db6448cd",
+    "CODE_06_09_ACTIVITY_SUMMARIES.csv": "2dba1299152680716fa1383ac82c8ec796acd8cf882cfbf9f30b4aeaa0bf19fe",
+    "CODE_06_09_DESCRIPTOR_ASSOCIATIONS.csv": "5c8f8c8a2faad68b958b0cab0103a72bc20957c936e2f6dad84a456703b99106",
+    "CODE_06_09_TOXICITY_FIGURE.pdf": "077050278b71405b4cce3d4f27984995353aef7bcfa76f18ff03cbbff60fb0b7",
+    "CODE_06_09_TOXICITY_FIGURE.png": "30d70a9cb4cb423c3e953c54ef115dfb909363ddf6c6f6ad2a709dac888087f6"
+  }
+}

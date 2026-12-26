@@ -1,0 +1,11 @@
+polymer,mgf_file,sha256,mgf_spectra,explicit_scan_references,verified_ms2_references,fully_linked_mgf_spectra,merged_raw_precursor_comparable,merged_raw_precursor_differences_over_10ppm,merged_raw_rt_comparable,merged_raw_rt_differences_over_6sec
+TPU_Ester,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/Ester.mgf,b6cd06464960e3298cb055ba1dc8ae78a7e17801e1e09109adb097fb5a75d68c,2814,11939,11939,2814,11939,690,11939,2180
+TPU_Ether,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/Ether.mgf,53036f778b114947dc4d6ff4ed10ab2e26b0c8d7045e1f8d72826272a9140d3f,1793,7026,7026,1793,7026,144,7026,1856
+TPU_Hard,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/Hard.mgf,856c61e089e366c102f808a166753932c6771a06197bbec1d9203d75a0a2c92c,1756,7334,7334,1756,7334,205,7334,2144
+PET,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PET.mgf,58f8244783bce75f1b7bd03cc2d15132af044297d7b70bd73892f715429fff53,1374,6128,6128,1374,6128,222,6128,1928
+PCL,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PCL.mgf,5e62b67784422250f078d0db1c0717d21ba5436252ee6445df4a52ecafddecc6,1702,7306,7306,1702,7306,257,7306,2071
+PA6,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PA6.mgf,d0096f85f057432db19d74ea8b794b8f1f24d089e0b467ee47d61b88fbdd1fe8,1721,6901,6901,1721,6901,324,6901,1900
+PS,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PS.mgf,4f19456eace384a2b5636eedf14ff40bbe4b906506d324ba65e05aedde57c0be,1373,5587,5587,1373,5587,114,5587,1850
+PE,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PE.mgf,18aa8ea4ad5575cb06943cf36d13552b6ea04170b6fa1cdebc5a781cb7bf092d,1791,6467,6467,1791,6467,174,6467,2219
+PP,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PP.mgf,d26e47a471b23c35b92156e0231e916a25d1dc9aa36e393c43937e87c6bb47d6,1601,6177,6177,1601,6177,142,6177,1899
+PVC,/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE/Mgf_Files/PVC.mgf,d03df936ea96cc8f0f796851b543b1f67979223503b6b53e33022062b4f73978,2171,7544,7544,2171,7544,154,7544,2406

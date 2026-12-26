@@ -1,0 +1,153 @@
+{
+  "status": "BIOLOGICAL_ACTIVITY_CLEANED_PENDING_SPECTRAL_MATCHING",
+  "completed_utc": "2026-12-22T00:56:13.516787+00:00",
+  "source_manifest_sha256": "21ccaa3db16f99882b5d7dd36cdaade35b4a80d64b4e3dec8ae313a33c264b1a",
+  "inputs": {
+    "ML_ORIGINAL_ASSAY_MEMBERSHIP": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03/20261202_233624/ORIGINAL_ASSAY_CHEMICAL_MEMBERSHIP.csv",
+      "sha256": "a84945ba602094a7d0493297c1e5d247c15b5554422dd497b60834fa0e72146e",
+      "verification": "MATCHED_06_01_SHA256"
+    },
+    "ML_ORIGINAL_ASSAY_METADATA": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03/20261202_233624/ORIGINAL_ASSAY_METADATA.csv",
+      "sha256": "27858c122ffdcd3380e88dbc091e90c254c910e44cfeababbe3f2e69ebc485fb",
+      "verification": "MATCHED_06_01_SHA256"
+    },
+    "ML_ORIGINAL_CHEMICAL_IDENTITIES": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03/20261202_233624/ORIGINAL_CHEMICAL_IDENTIFIERS.csv",
+      "sha256": "6e51e7f2fef70ffbca0621ac42f3498ede3871e06ad84da49acb5b04d33e40da",
+      "verification": "MATCHED_06_01_SHA256"
+    },
+    "EPA_ORIGINAL_ACTIVITY_WORKBOOK": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/EPA_INVITRODB_V4_1/OFFICIAL_DOWNLOADS/varmat_invitrodb_v4_1_08APR2024.xlsx",
+      "sha256": "2204b709b165bb1926a7bbd4ff92a71ce636e1330d75762ec14f93fc619e0a45",
+      "verification": "MATCHED_06_01_SHA256"
+    },
+    "legacy_config_03B2": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/00_DATA_INVENTORY/LATEST_CODE_03B2_CONFIGURATION.json",
+      "sha256": "6b4e41e26559b8ac72fbf9d6d0d3f865445bf9398689b581e33be8af1713d08d",
+      "verification": "MATCHED_06_01_SHA256"
+    },
+    "OLD_RESOLVED_CHEMICAL_IDENTITIES": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03B/20261203_001031/RESOLVED_ORIGINAL_CHEMICAL_IDENTITIES.csv",
+      "sha256": "68b130e358a7d42fcc5785e5c2e3b0982de1e15bdc0fbf0ba04911c9db8e66bb",
+      "verification": "SHA256_RECORDED_NOW",
+      "provenance": "Frozen 03B2 config field chemical_identity_file"
+    },
+    "OLD_CONSISTENT_ACTIVITY_LABELS": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03B2/20261203_001921/CONSISTENT_EPA_BINARY_ACTIVITY_LABELS.csv",
+      "sha256": "e826d26a496c25010cffd9490e79f2d3aea5fd44dc076cdb4f0e978efb1e0c21",
+      "verification": "SHA256_RECORDED_NOW",
+      "provenance": "Frozen 03B2 config field consistent_binary_labels"
+    },
+    "OLD_EPA_EXTRACTED_ACTIVITY_RECORDS": {
+      "path": "/content/drive/MyDrive/Colab Notebooks/NEW PLASTIC STUDY/TOXICITY_STUDY/SPECTRAL_TOXICITY_MODEL_DEVELOPMENT/01_EXPERIMENTAL_TOXICITY_DATA/MLinvitroTox/CODE_03B2/20261203_001921/ALL_EXTRACTED_EPA_ACTIVITY_RECORDS.csv",
+      "sha256": "af676008b2841942f97a9d0f6d713ecd59e420a32bafc6e654f1d19d513fa812",
+      "verification": "MATCHED_06_01_SHA256"
+    }
+  },
+  "original_membership": {
+    "pairs": 621027,
+    "chemicals": 5844,
+    "assays": 490
+  },
+  "identity_resolution": {
+    "mapped_DTXSIDs": 5843,
+    "full_inchikeys": 5584,
+    "original_direct_supported_DTXSIDs": 5843,
+    "additional_archived_crosswalk_DTXSIDs": 0,
+    "original_direct_disagreements": [],
+    "resolution": "Archived Code 03B resolved dictionary; checked against direct Code 03 evidence; full crosswalk reconstruction deferred."
+  },
+  "activity_source_summary": [
+    {
+      "activity_source": "mc_hitc",
+      "original_membership_pairs": 621027,
+      "matched_assays": 486,
+      "target_DTXSIDs_found": 5843,
+      "duplicate_target_DTXSIDs": 0,
+      "workbook_rows_scanned": 9556,
+      "original_membership_cells": 620515,
+      "inactive_cells": 553076,
+      "active_cells": 67234,
+      "missing_cells": 205,
+      "observed_nonmissing_pairs": 620310,
+      "consistent_DTXSID_assay_pairs": 620310,
+      "active_pairs": 67234,
+      "inactive_pairs": 553076,
+      "mapped_pairs": 619990,
+      "unmapped_pairs": 320,
+      "assays_with_any_clean_labels": 486,
+      "pair_status_counts": {
+        "CONSISTENT_BINARY_LABEL": 620310
+      },
+      "cell_status_counts": {
+        "RETAINED_LABEL_SOURCE_CELL": 620310
+      }
+    },
+    {
+      "activity_source": "sc_hitc",
+      "original_membership_pairs": 621027,
+      "matched_assays": 486,
+      "target_DTXSIDs_found": 5843,
+      "duplicate_target_DTXSIDs": 0,
+      "workbook_rows_scanned": 9556,
+      "original_membership_cells": 620515,
+      "missing_cells": 604365,
+      "inactive_cells": 13962,
+      "active_cells": 2188,
+      "observed_nonmissing_pairs": 16150,
+      "consistent_DTXSID_assay_pairs": 16150,
+      "active_pairs": 2188,
+      "inactive_pairs": 13962,
+      "mapped_pairs": 16149,
+      "unmapped_pairs": 1,
+      "assays_with_any_clean_labels": 71,
+      "pair_status_counts": {
+        "CONSISTENT_BINARY_LABEL": 16150
+      },
+      "cell_status_counts": {
+        "RETAINED_LABEL_SOURCE_CELL": 16150
+      }
+    }
+  ],
+  "comparisons": {
+    "historical_extraction": {
+      "new_rows": 636460,
+      "old_rows": 636460,
+      "common": 636460,
+      "new_only": 0,
+      "historical_only": 0,
+      "common_values_changed": 0
+    },
+    "historical_dtxsid_consensus": {
+      "new_rows": 636460,
+      "old_rows": 636460,
+      "common": 636460,
+      "new_only": 0,
+      "historical_only": 0,
+      "common_values_changed": 0
+    }
+  },
+  "retained_binary_DTXSID_assay_pairs": 636460,
+  "primary_source": "mc_hitc",
+  "secondary_source": "sc_hitc",
+  "new_activity_thresholds_applied": false,
+  "original_MLinvitroTox_hitcall_c_reproduced": false,
+  "missing_as_inactive": false,
+  "connectivity_conflict_policy": "Deferred to 06.04 after exact structure spectral pairing.",
+  "training_ready": false,
+  "spectral_matching_performed": false,
+  "blockers": [],
+  "outputs_sha256": {
+    "CODE_06_03_BIOLOGICAL_ACTIVITY_CLEAN.csv": "7ed2ce1cd6caa3ad2cbe6393ea253630882d822f3d2869ec9a947c7d4586e586",
+    "CODE_06_03_ACTIVITY_CELL_AUDIT.csv": "16f6891eafad5ec869658f9d97df6d409157a51e9d9d613e42815fefc0e8ac89",
+    "CODE_06_03_ASSAY_AVAILABILITY.csv": "9795bbab6d6d772385ca02ee0c7d62cc2732d0c0be4e413abfc3797ba95360e6"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "openpyxl": "3.1.5"
+  }
+}

@@ -1,0 +1,3 @@
+feature_id,general_rank,decision,observed_ratios_pct,expected_ratios_pct,passes_display_qc
+3086,8,USER_REQUESTED_EXCLUSION,[16.11345441897936],[31.96],False
+1666,11,REPLACEMENT,[29.574762963684652],[31.96],True

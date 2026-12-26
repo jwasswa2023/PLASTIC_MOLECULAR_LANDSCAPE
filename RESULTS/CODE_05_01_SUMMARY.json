@@ -1,0 +1,56 @@
+{
+  "status": "REVIEW_REQUIRED_NO_STRICTLY_VALIDATED_PRECURSORS",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "reference_commit": "7469a684f65fb3475a3b7b994faa39a589b96810",
+  "historical_scan_sha256": "4ba8f091746616cc92b55b47daa9432b888ee1ee2356685ee175ff7b21414d24",
+  "historical_group_sha256": "9c44dc20190dcf1fb252e86178275f04da776827fc2f34ad103ab4cd3d33177a",
+  "figure1_features_sha256": "863f6cc4e3113c629c6aff5e05b6286277b83365c9ec76b8289ebd97479aca0b",
+  "figure1_summary_sha256": "a37d1ec8416702b0969c79c5c816d898e83f317162f417cd071dc7c25c23f5a8",
+  "input_audit_sha256": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7",
+  "library_evidence_sha256": null,
+  "historical_identities": 33,
+  "historical_occurrences": 104,
+  "supplied_library_evidence": 0,
+  "linked_occurrences": 69,
+  "strict_validated_occurrences": 0,
+  "strict_validated_identities": 0,
+  "provisional_occurrences": 0,
+  "provisional_identities": 0,
+  "linkage_status_counts": {
+    "VERIFIED_RAW_SCAN_MGF_QUANT_LINK": 69,
+    "HISTORICAL_RAW_RUN_NOT_IN_CURRENT_INVENTORY": 17,
+    "NO_EXPLICIT_MGF_SOURCE_SCAN_LINK": 8,
+    "ARCHIVED_EXPERIMENTAL_COORDINATES_DISAGREE": 4,
+    "RAW_TO_ALIGNED_COORDINATES_REVIEW": 3,
+    "COMPETING_HISTORICAL_IDENTITIES_FOR_CURRENT_FEATURE": 2,
+    "FAILED_TWO_OF_THREE_OCCURRENCE": 1
+  },
+  "library_status_counts": {
+    "MISSING_REFERENCE_LIBRARY_PRECURSOR": 104
+  },
+  "control_status_counts": {
+    "CONTROL_SIGNAL_REVIEW": 69,
+    "NOT_SCREENED": 35
+  },
+  "settings": {
+    "ppm": 5.0,
+    "rt_seconds": 6.0,
+    "minimum_positive_replicates": 2,
+    "mqscore_strictly_greater_than": 0.7,
+    "control_positive_centroid_minimum": 0
+  },
+  "limitations": [
+    "Historical library score retained, not recomputed; reference spectrum absent.",
+    "Library precursor verification uses supplied original library metadata, not a theoretical formula mass.",
+    "Historical raw-run absence and coordinate-only matches are review-only; no identity transfer.",
+    "Matching archived scan ID and coordinates to current raw data establishes current linkage, not byte identity of the historical scan (no old hash supplied).",
+    "Control screening tests positive MS1 centroids within specified windows; absence is not proof of absolute chemical absence, and any signal requires review.",
+    "SIRIUS formulas are contextual; not independent library match evidence.",
+    "No acquisition of new identities, no chlorine product screen, no confirmation with standards."
+  ],
+  "output_sha256": {
+    "CODE_05_01_CANDIDATE_AUDIT.csv": "991756c624d330eb8b5b433b606fd6b5df93dc51ce0a96b22eb381c2fd0bb1f7",
+    "CODE_05_01_CONTROL_SCREEN.csv": "ba55b6d602d8838b880e1cfd684000bd95c44d9c4933307e9e373e8f1ec43c60",
+    "CODE_05_01_VALIDATED_PRECURSORS.csv": "62f80d9b44e3e9984ffdaca12bec811cf8037da55dbd199fe024914b7fef8503"
+  }
+}
