@@ -1,0 +1,44 @@
+{
+  "final_status": "TARGETED_PA6_PAIR_AUDIT_COMPLETE_NO_RECLASSIFICATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-28T21:40:31.382258+00:00",
+  "source_05_15_sha256": "bd217da98c19fcf7041839114ea55d5052b38da82e6ad734ba6aa17347cb1f7c",
+  "source_05_11_sha256": "8772b5d4762cf534991c04fa8c20ddc56a83478fefd2a48b3c30ff2bbd17965f",
+  "all_pairs": 310,
+  "ranked_pairs": 44,
+  "status_counts": {
+    "NO_STRONG_RAW_PAIR_UNDER_SCREEN": 80,
+    "RAW_SPECTRA_UNAVAILABLE_OR_COORDINATE_REVIEW": 134,
+    "RAW_PAIR_EVIDENCE_WITH_REVIEW": 43,
+    "PARTIAL_RAW_PAIR_EVIDENCE": 52,
+    "HIGH_PRIORITY_REPLICATED_RAW_EVIDENCE": 1
+  },
+  "figure_dispositions": {
+    "MAIN_CANDIDATE_UNDER_DEFINED_SCREEN": 1,
+    "COMPETING_RAW_SUPPORTED_PRECURSORS_REVIEW": 26,
+    "REPLICATED_QUALIFIED_EXAMPLE_REVIEW": 11,
+    "SINGLE_INDEPENDENT_RAW_PAIR_REVIEW": 6
+  },
+  "oligomer_mass_pairs": 187,
+  "oligomer_raw_supported_pairs": 23,
+  "common_mono_di_raw_families": 11,
+  "products_with_competing_supported_precursors": 12,
+  "raw_comparisons_reverified": 768,
+  "rule": "Original 05.15 thresholds, raw spectrum representatives and evidence statuses preserved; no unique-precursor claim. Representative apex \u00b125% and Cl-shift intensities descriptive only.",
+  "note": "Controls checked using previous local MS1/targeted product control evidence. No inference of chromatographic blank absence, raw recovery, structure or pathway confirmation.",
+  "output_sha256": {
+    "CODE_05_16_ALT_ALL_PAIR_EVIDENCE_AUDIT.csv": "9e90e8ecad8f3a9e431195f03cc040690e9fc5064fc6664a51e9437b092e9b59",
+    "CODE_05_16_ALT_RANKED_RELATIONSHIP_REVIEW.csv": "ac8c9b7d857ef66719ac0e4172f6d8062775702662b6958e3ecda66a87edc273",
+    "CODE_05_16_ALT_REPRESENTATIVE_PLOT_EVIDENCE.csv": "455c40f8451da5dd3e01de55aba3ee73c4fc78c45252ecabd1bd8f29568f82d0",
+    "CODE_05_16_ALT_RAW_COMPARISON_CRITERIA_AUDIT.csv": "78c4b9810f38b300f572d0789c16831976227e196a21e68e3e5bc925eeee47c0",
+    "CODE_05_16_ALT_CL_SHIFT_FRAGMENT_AUDIT.csv": "a8c561adc3669c4def12159b7a88851e1925de54401bb3bfc11472fc1c5addae",
+    "CODE_05_16_ALT_RAW_SCAN_AVAILABILITY_AUDIT.csv": "4713891fbd6000b6342d27bd386615df0b04f32fdb6329e827b9cedacaf88bff",
+    "CODE_05_16_ALT_PER_CONTROL_OBSERVATION_AUDIT.csv": "9fd436cfbefc11982a93a45428e0c62cffc06e0148886ad5fc908fdfd718b512",
+    "CODE_05_16_ALT_OLIGOMER_PAIR_AUDIT.csv": "1c5773a33855f3483d084478016289caf962212397948aa81cb2361363ec50ec",
+    "CODE_05_16_ALT_OLIGOMER_COMPOSITION_SUMMARY.csv": "f66771f868e90be91e6ad9c04ff02c920aa6cb0ac2fb98e9d40f4bccb12b2cd8",
+    "CODE_05_16_ALT_THEORETICAL_OLIGOMER_HYPOTHESES_AUDIT.csv": "b91eb10c5adfd2b3ceeba8f94055763786ce168dc878eb248437b3a8b0a7eb53",
+    "CODE_05_16_ALT_COMPETING_PRECURSOR_PAIR_AUDIT.csv": "92906c8b3362261fdea2d181f10150b0b8a4a9d3e9067dc699066d4cf6da6420",
+    "CODE_05_16_ALT_PRODUCT_PRECURSOR_AMBIGUITY_SUMMARY.csv": "df9514ef2da7b6a79d0e2f599794c97c3e069090663d7d981e552d22f48127a5",
+    "CODE_05_16_ALT_COMMON_MONO_DI_FAMILY_AUDIT.csv": "b3511c3eed82d70810665b8e81b64c694007287cee8d32e22349fb6c82221e65"
+  }
+}

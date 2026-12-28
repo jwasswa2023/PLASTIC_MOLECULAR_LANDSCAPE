@@ -1,0 +1,111 @@
+{
+  "status": "FIGURE6_SPLIT_MAIN_AND_SI_NO_RECLASSIFICATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-28T14:53:55.889732+00:00",
+  "code_05_06_summary_sha256": "22cfceef4f85c168b929626f6342b6aa85fadbaa0b916e94257f8e89e5f6bd53",
+  "code_05_03_summary_sha256": "27abee8b0d6e1789aca5a04f7a32d814441f9a088253f1d492b54c6985fd6c70",
+  "frozen_panels": 8,
+  "main_panels": 4,
+  "si_panels": 4,
+  "additional_panels": 1,
+  "main_panel_identities": [
+    [
+      "PCL",
+      "2791"
+    ],
+    [
+      "PVC",
+      "2645"
+    ],
+    [
+      "PCL",
+      "3170"
+    ],
+    [
+      "PVC",
+      "3019"
+    ]
+  ],
+  "si_panel_identities": [
+    [
+      "PVC",
+      "3600"
+    ],
+    [
+      "PCL",
+      "2555"
+    ],
+    [
+      "PP",
+      "2250"
+    ],
+    [
+      "PVC",
+      "2469"
+    ]
+  ],
+  "response_value_provenance": {
+    "response_sha256": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482",
+    "figure2_summary_sha256": "2860c3520baeabdcaab4fa15e5bf63e1a468d2fdbbdf3116fe02d0bb74597949",
+    "input_audit_sha256": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7",
+    "quantitative_sha256": {
+      "PCL": "398ae8966d477384f3d9ae862d0c84b047bbd803cf7529804e6ed6d30f661ec0",
+      "PP": "3254981301f65136781883ce90301a68d84ee0a06917f122512278d8abda25e1",
+      "PVC": "f30137324ba6915e0c1db6a0721b6743c2879f8f19d67b34d942a582ae7b7c11"
+    },
+    "epsilon": {
+      "PCL": 849.34935,
+      "PP": 860.5919,
+      "PVC": 854.8878
+    },
+    "R_definition": "mean(log2(C+epsilon))-mean(log2(H+epsilon))",
+    "precursor_note": "Dagger denotes R of unique PP source-linked candidate feature 1513, not a verified precursor assignment."
+  },
+  "presentation_revision": "V6: same eight feature/scan identities and display split; reference/candidate terminology; fixed 91.907 window excluded from both scoring arrays, fresh modified cosine and match assignment; original raw sticks and scores retained; observed raw RT only; no reclassification or site assignment.",
+  "sensitivity": {
+    "center_mz": 91.907,
+    "half_width_da": 0.002,
+    "scope": "Only eight frozen 4-HDPA target pairs; extra compound scoring unchanged",
+    "score_definition": "Same original preprocessing, L2 normalization and one-to-one optimization",
+    "original_status_preserved": true,
+    "raw_visualization": "Original display filter; excluded raw peaks remain unannotated",
+    "original_matches_excluded": 7
+  },
+  "main_evidence_counts": {
+    "RAW_SUPPORT_CONTROL_REVIEW": 2,
+    "SUPPORTED_UNDER_DEFINED_SCREEN": 2
+  },
+  "si_evidence_counts": {
+    "RAW_SUPPORT_CONTROL_REVIEW": 2,
+    "SUPPORTED_UNDER_DEFINED_SCREEN": 1,
+    "RAW_SUPPORT_CONTROL_AND_PRECURSOR_REVIEW": 1
+  },
+  "plotted_shared_fragments": 14,
+  "plotted_one_cl_shifts": 23,
+  "plotted_two_cl_shifts": 0,
+  "fragments_without_plausible_formula": 2,
+  "formula_plausibility_ppm": 10.0,
+  "observed_raw_rt_difference_min": 0.7619740000000004,
+  "observed_raw_rt_difference_max": 3.065340000000001,
+  "panels_with_both_features_induced": 9,
+  "dpi": 600,
+  "figure_width_inches": 13.8,
+  "main_figure_height_inches": 7.119999999999999,
+  "si_figure_height_inches": 7.119999999999999,
+  "scope": "Code 05.06 original evidence and panel identities unchanged. Actual MS1 and raw MS/MS verified. Original 1%-filtered base-peak normalized sticks retained; the targeted sensitivity comparison removes 91.907 from both scoring spectra before original weighting/one-to-one matching. Only sensitivity matches are linked and both shifted endpoints labelled. MS1 ratios remain actual measured apex scan ratios.",
+  "output_sha256": {
+    "FIGURE_6_MAIN_2x2_CHLORINATED_4HDPA_V6.png": "5ebc24412a0c56d78dbda98831884b3a38803ad6cfb2d58d1df986f4ce8e2bb9",
+    "FIGURE_6_MAIN_2x2_CHLORINATED_4HDPA_V6.pdf": "c9d4110b8a3e3b5f01b5276c7e8d4499e09f022eb02ab2dfad4609b3828b775e",
+    "FIGURE_6_MAIN_2x2_CHLORINATED_4HDPA_V6.svg": "051267d44c191bd4df056e34fb41b18aa4f4213848f91e3fa614d44869c7a383",
+    "FIGURE_S_SUPPORTING_CHLORINATED_4HDPA_V6.png": "f02d32a97e4e83bf30138332683fba79b8ed744ab2806f6c5b4bbd335eaa8e00",
+    "FIGURE_S_SUPPORTING_CHLORINATED_4HDPA_V6.pdf": "64ca7a42de0cc24b20207ee689bfe2b773a8b9008ed1bebc785d650ec7662e55",
+    "FIGURE_S_SUPPORTING_CHLORINATED_4HDPA_V6.svg": "93000a2962dcddbb08dcf3853dd4b74fa03958718ea8216be53b745b9e4fc963",
+    "FIGURE_S_ADDITIONAL_REVIEW_SPECTRA_V6.pdf": "9954219d2d0c2a536370df9be8ffe808e8826bfc21c3261e2c6a58856c9aa166",
+    "CODE_05_07_V6_FIGURE6_PANEL_AUDIT.csv": "06963f791de69c0982ff13817dee8c1890315d0ec5fdcbb73895477dd338fe05",
+    "CODE_05_07_V6_FIGURE6_FRAGMENT_AUDIT.csv": "511774bdaac9ca8df40a2b962e9a9d26e13efb5e037491d6d629d80c49d9c503",
+    "CODE_05_07_V6_FIGURE6_ISOTOPE_AUDIT.csv": "3f62805f5e4b3e7d3592650a5c3960774ac82280d720b9d41b95b4b079b6370c",
+    "CODE_05_07_V6_ORIGINAL_FRAGMENT_AUDIT.csv": "97c10a5498e3549cd4ab392784ea36bdbc2b8c5803787c2232c9b8ecfe06507e",
+    "FIGURE_6_CAPTION_V6.txt": "65d2ef79903729ccf866186758867987b19c85e9a055c3707215d0beb8ffb8ad",
+    "FIGURE_S_CAPTION_V6.txt": "a65484c896763a590c3f2f6f989185f6bde0af764380e8a18189862c8c0cd7ca"
+  }
+}

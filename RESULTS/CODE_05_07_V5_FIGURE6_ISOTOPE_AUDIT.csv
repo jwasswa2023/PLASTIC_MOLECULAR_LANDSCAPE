@@ -1,0 +1,22 @@
+section,panel,pair_id,isotope_ms1_key,isotope_index,isotopologue,observed_mz,relative_intensity_percent,displayed
+main,A,PCL:660|PCL:2791|1Cl,pcl_chloro_1|controllerType=0 controllerNumber=1 scan=4042|PCL:2791,0,M,220.0521697998047,100.0,True
+main,A,PCL:660|PCL:2791|1Cl,pcl_chloro_1|controllerType=0 controllerNumber=1 scan=4042|PCL:2791,1,M+2,222.04920959472656,32.974219856535846,True
+main,B,PVC:695|PVC:2645|1Cl,pvc_chloro_1|controllerType=0 controllerNumber=1 scan=3996|PVC:2645,0,M,220.05194091796875,100.0,True
+main,B,PVC:695|PVC:2645|1Cl,pvc_chloro_1|controllerType=0 controllerNumber=1 scan=3996|PVC:2645,1,M+2,222.04901123046875,32.501230561865654,True
+main,C,PCL:660|PCL:3170|2Cl,pcl_chloro_1|controllerType=0 controllerNumber=1 scan=4204|PCL:3170,0,M,254.01283264160156,100.0,True
+main,C,PCL:660|PCL:3170|2Cl,pcl_chloro_1|controllerType=0 controllerNumber=1 scan=4204|PCL:3170,1,M+2,256.0099182128906,60.84443203752113,True
+main,C,PCL:660|PCL:3170|2Cl,pcl_chloro_1|controllerType=0 controllerNumber=1 scan=4204|PCL:3170,2,M+4,258.00701904296875,10.219649811438176,True
+main,D,PVC:695|PVC:3019|2Cl,pvc_chloro_2|controllerType=0 controllerNumber=1 scan=4181|PVC:3019,0,M,254.01280212402344,100.0,True
+main,D,PVC:695|PVC:3019|2Cl,pvc_chloro_2|controllerType=0 controllerNumber=1 scan=4181|PVC:3019,1,M+2,256.0098571777344,63.31789086647708,True
+main,D,PVC:695|PVC:3019|2Cl,pvc_chloro_2|controllerType=0 controllerNumber=1 scan=4181|PVC:3019,2,M+4,258.00689697265625,9.603102327398638,True
+si,S1,PVC:695|PVC:3600|2Cl,pvc_chloro_2|controllerType=0 controllerNumber=1 scan=4403|PVC:3600,0,M,254.01283264160156,100.0,True
+si,S1,PVC:695|PVC:3600|2Cl,pvc_chloro_2|controllerType=0 controllerNumber=1 scan=4403|PVC:3600,1,M+2,256.0098571777344,56.6519557039052,True
+si,S1,PVC:695|PVC:3600|2Cl,pvc_chloro_2|controllerType=0 controllerNumber=1 scan=4403|PVC:3600,2,M+4,258.007080078125,11.47793754162107,True
+si,S2,PCL:660|PCL:2555|1Cl,pcl_chloro_1|controllerType=0 controllerNumber=1 scan=3880|PCL:2555,0,M,220.05210876464844,100.0,True
+si,S2,PCL:660|PCL:2555|1Cl,pcl_chloro_1|controllerType=0 controllerNumber=1 scan=3880|PCL:2555,1,M+2,222.04916381835938,29.747232482275482,True
+si,S3,PP:572|PP:2250|1Cl,pp_chloro_3|controllerType=0 controllerNumber=1 scan=3851|PP:2250,0,M,220.05210876464844,100.0,True
+si,S3,PP:572|PP:2250|1Cl,pp_chloro_3|controllerType=0 controllerNumber=1 scan=3851|PP:2250,1,M+2,222.04917907714844,27.745618917744984,True
+si,S4,PVC:695|PVC:2469|1Cl,pvc_chloro_1|controllerType=0 controllerNumber=1 scan=3840|PVC:2469,0,M,220.05201721191406,100.0,True
+si,S4,PVC:695|PVC:2469|1Cl,pvc_chloro_1|controllerType=0 controllerNumber=1 scan=3840|PVC:2469,1,M+2,222.049072265625,34.803563566512125,True
+extra,SA,PP:265|PP:4153|1Cl,pp_chloro_2|controllerType=0 controllerNumber=1 scan=4908|PP:4153,0,M,278.18780517578125,100.0,True
+extra,SA,PP:265|PP:4153|1Cl,pp_chloro_2|controllerType=0 controllerNumber=1 scan=4908|PP:4153,1,M+2,280.1844482421875,33.92838326726524,True

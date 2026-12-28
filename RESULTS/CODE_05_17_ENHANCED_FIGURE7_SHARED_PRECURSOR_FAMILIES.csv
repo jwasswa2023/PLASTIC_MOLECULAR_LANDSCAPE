@@ -1,0 +1,2 @@
+precursor_feature_id,panels,candidate_feature_ids,chlorine_substitution_counts,mono_and_di,qualification
+1344,C;D,2331;3104,1;2,True,Common proposed precursor feature; distinct product features. Not sequential chlorination or a dose-response experiment.

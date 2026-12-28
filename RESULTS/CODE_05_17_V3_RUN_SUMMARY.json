@@ -1,0 +1,104 @@
+{
+  "final_status": "FINAL_FIGURE7_SPECTRAL_EVIDENCE_EXAMPLES_NO_RECLASSIFICATION",
+  "completed_utc": "2026-12-27T00:15:45.012491+00:00",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "source_05_16_sha256": "d423c0d4725872ef0eb6966c3b2191e740abbc1a0ae043fca76ad275e012ee24",
+  "source_05_15_sha256": "24bf52495c3e4d2119d6f494033d9cd15c1ddf982f33ca310ea0a247e8e7e7c0",
+  "source_05_11_sha256": "e2bfa7bbd4d978b30a7e45ff034bd74ceed838fda6be81c635263df086db8a1c",
+  "selected_pairs": [
+    [
+      "2468",
+      "2871"
+    ],
+    [
+      "1803",
+      "2562"
+    ],
+    [
+      "2138",
+      "2732"
+    ],
+    [
+      "2511",
+      "3250"
+    ],
+    [
+      "544",
+      "1968"
+    ],
+    [
+      "490",
+      "2364"
+    ]
+  ],
+  "n_panels": 6,
+  "presentation_revision": "05.17 V3: two-line headers with verified response values and modified cosine; no footer or fragment/replicate counts on plot; no pair or evidence changes",
+  "response_value_provenance": {
+    "response_file": "FIGURE_2_FEATURE_LEVEL_RESPONSE.csv",
+    "response_sha256": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482",
+    "response_summary_sha256": "2860c3520baeabdcaab4fa15e5bf63e1a468d2fdbbdf3116fe02d0bb74597949",
+    "PA6_quantitative_sha256": "a3f60be54b84d5c9d4fe4f8fcab9dbd6f45f2a0bb0a5c9cc1b472c5e91b0cfab",
+    "epsilon": 849.61675,
+    "R_definition": "mean(log2(C+epsilon)) - mean(log2(H+epsilon))",
+    "verification": "Figure 2 = frozen 05.15 pair values = original PA6 peak areas"
+  },
+  "panel_response_values": [
+    {
+      "panel": "A",
+      "precursor_feature_id": "2468",
+      "product_feature_id": "2871",
+      "precursor_R": -3.7090954518710753,
+      "product_R": 5.090987020166304
+    },
+    {
+      "panel": "B",
+      "precursor_feature_id": "1803",
+      "product_feature_id": "2562",
+      "precursor_R": -1.7622143420309975,
+      "product_R": 9.245712037402654
+    },
+    {
+      "panel": "C",
+      "precursor_feature_id": "2138",
+      "product_feature_id": "2732",
+      "precursor_R": -2.0330204264023592,
+      "product_R": 6.751981511895114
+    },
+    {
+      "panel": "D",
+      "precursor_feature_id": "2511",
+      "product_feature_id": "3250",
+      "precursor_R": -2.107905866129702,
+      "product_R": 4.2807154076720195
+    },
+    {
+      "panel": "E",
+      "precursor_feature_id": "544",
+      "product_feature_id": "1968",
+      "precursor_R": -1.8082222759375313,
+      "product_R": 12.17794750696055
+    },
+    {
+      "panel": "F",
+      "precursor_feature_id": "490",
+      "product_feature_id": "2364",
+      "precursor_R": -2.7603475797777133,
+      "product_R": 5.378647010853632
+    }
+  ],
+  "original_status_counts": {
+    "HIGH_PRIORITY_REPLICATED_RAW_EVIDENCE": 1,
+    "RAW_PAIR_EVIDENCE_WITH_REVIEW": 5
+  },
+  "notes": "Uniform presentation of proposed relationships; original status counts printed separately. Visual presentation is uniform; flags not changed and must be disclosed in manuscript. No confirmation of structures or unique precursor\u2013product pathways.",
+  "max_shift_links_per_panel": 3,
+  "ms2_parent_exclusion_da": 1.0,
+  "output_sha256": {
+    "CODE_05_17_V3_FIGURE7_PANEL_AUDIT.csv": "95788754c678623cadeacf763795c9adc35015c43176b7f640d07299b7a532cb",
+    "CODE_05_17_V3_FIGURE7_FRAGMENT_LINK_AUDIT.csv": "3cf922b1e58c8d36fb0f41b832f93992167e055e2e668e7bba8e710f720f3e41",
+    "CODE_05_17_V3_FIGURE7_FRAGMENT_LABEL_AUDIT.csv": "74ce5e517e9757f048f1ac75ace6a2a166891de3cf08dbc486b90db7e27d5bf0",
+    "CODE_05_17_V3_FIGURE7_PA6_FINAL_COMPACT_WITH_R.png": "3d5fbdfca129d745ae86f98d7135279106cab598e3ef23bdbd61b84398a583bf",
+    "CODE_05_17_V3_FIGURE7_PA6_FINAL_COMPACT_WITH_R.pdf": "db4b1ff5790a925969929bf232960dc80f1a6db3501c372ee6ca0a80b80e6858",
+    "CODE_05_17_V3_FIGURE7_PA6_FINAL_COMPACT_WITH_R.svg": "9f56b40d5be671bbf8a326e7010b508eac03b7e93cb7d17d60ed4c4eb740b152"
+  }
+}
