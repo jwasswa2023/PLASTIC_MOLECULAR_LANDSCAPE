@@ -2,7 +2,7 @@
 
 **Molecular Responses of Polymer-Associated Organic Matter to Aqueous Chlorination: From Chemical Composition to Chlorinated Transformation Products**
 
-This repository contains the experimental LC–HRMS/MS data, processed feature tables, analysis notebooks and results supporting a study of the molecular composition and chlorination responses of plastic-associated dissolved organic compounds. The ten materials are ester-based, ether-based and hardened thermoplastic polyurethanes (TPU_Ester, TPU_Ether and TPU_Hard), PET, PCL, PA6, PS, PE (LDPE), PP and PVC.
+This public repository contains the experimental LC–HRMS/MS data, processed feature tables, analysis notebooks and results supporting a study of the molecular composition and chlorination responses of plastic-associated dissolved organic compounds. The ten materials are ester-based, ether-based and hardened thermoplastic polyurethanes (TPU_Ester, TPU_Ether and TPU_Hard), PET, PCL, PA6, PS, PE (LDPE), PP and PVC.
 
 The workflow compares hydrolysis and aqueous chlorination treatments, evaluates molecular response classification using machine learning, predicts potential toxicological hazard from experimental MS/MS spectra, annotates polymer-associated chemical constituents through spectral library searches, and investigates putative chlorinated transformation products using raw isotope and fragmentation evidence. The final workflow does not use ChloroFinder, CANOPUS chemical classes or homologous-series screening.
 
@@ -24,7 +24,7 @@ The workflow compares hydrolysis and aqueous chlorination treatments, evaluates 
 
 ## Getting started
 
-The repository uses Git LFS for large experimental and derived files. Install Git and Git LFS, authenticate with an account that has repository access, then run:
+The repository is publicly accessible at https://github.com/jwasswa2023/PLASTIC_MOLECULAR_LANDSCAPE. Install Git and Git LFS to retrieve the notebooks, experimental datasets and large analytical artifacts, then run:
 
 ```bash
 git lfs install
@@ -124,4 +124,4 @@ The following links identify the intended manuscript outputs. Earlier versions h
 
 ## Reproducibility and data access
 
-See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for data provenance, preserved historical prerequisites, and limitations. The original transfer was verified by complete remote re-download and per-file SHA-256 comparison. The subsequent selective G01 synchronization recorded five revised notebooks and 264 new analytical outputs, preserved the experimental input and frozen model-development files, and verified the staged Git blobs and LFS pointer identities; see [G01 manifest](REPO_SYNC_G01_MANIFEST.json). No full LFS re-download or fresh end-to-end scientific execution was performed during this revision. The deposited run manifests and explicit prerequisite checks are distinct from independent verification of the scientific conclusions.
+The deposited data, notebooks and analytical artifacts are publicly accessible. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for data provenance, external sources, preserved historical prerequisites, reuse qualifications and reproducibility limitations. Some archived upstream sources and intermediate caches are not included in the public repository and are needed for exact reconstruction of certain earlier stages. For a version-specific citation, record the exact repository commit SHA. The original transfer was verified by complete remote re-download and per-file SHA-256 comparison. The subsequent selective G01 synchronization recorded five revised notebooks and 264 new analytical outputs, preserved the experimental input and frozen model-development files, and verified the staged Git blobs and LFS pointer identities; see [G01 manifest](REPO_SYNC_G01_MANIFEST.json). No full LFS re-download or fresh end-to-end scientific execution was performed during this revision. The deposited run manifests and explicit prerequisite checks are distinct from independent verification of the scientific conclusions.
