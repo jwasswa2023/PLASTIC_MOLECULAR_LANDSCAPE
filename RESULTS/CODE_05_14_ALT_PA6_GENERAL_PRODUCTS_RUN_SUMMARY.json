@@ -1,0 +1,38 @@
+{
+  "final_status": "GENERAL_PA6_RANKING_COMPLETE",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "source_summary_sha256": "8772b5d4762cf534991c04fa8c20ddc56a83478fefd2a48b3c30ff2bbd17965f",
+  "induced": 759,
+  "eligible_raw": 631,
+  "joint_candidates": 80,
+  "status_counts": {
+    "NO_JOINT_EVIDENCE": 409,
+    "CHLORINE_WITHOUT_SAME_SCAN_PA6_PAIR": 134,
+    "NOT_ELIGIBLE_FROM_CURRENT_COHORT": 128,
+    "GENERAL_JOINT_CHLORINE_PA6_EVIDENCE_REVIEW": 76,
+    "PARTIAL_RAW_EVIDENCE_REVIEW": 8,
+    "GENERAL_HIGHEST_PRIORITY_UNDER_DEFINED_SCREEN": 4
+  },
+  "settings": {
+    "min_isotope_runs": 2,
+    "min_repeat_pair_runs": 2,
+    "required_same_spectrum_marker_pair": "two distinct N-bearing PA6-compatible ions",
+    "marker_ions": [
+      "C6H10N+",
+      "C6H10NO+",
+      "C6H12NO+",
+      "OLIGOMER_2",
+      "OLIGOMER_3",
+      "OLIGOMER_4",
+      "OLIGOMER_5"
+    ],
+    "oligomer_required": false,
+    "ms2_delta_required": false
+  },
+  "output_sha256": {
+    "CODE_05_14_ALT_PA6_GENERAL_PRODUCTS_ALL_INDUCED_FEATURE_RANKING.csv": "f32a0e3a752441cb1f1be5911d0c1cacd9880740c78a08c5a3ea53e488046647",
+    "CODE_05_14_ALT_PA6_GENERAL_PRODUCTS_RANKED_JOINT_CANDIDATES.csv": "21af197402ddcca35449bf758ff97a32a8c1e5501e8a0d1e6566bcc1d931d966",
+    "CODE_05_14_ALT_PA6_GENERAL_PRODUCTS_ALL_CL_HYPOTHESES.csv": "ee80f79fe68de24d7dd904c65efcd05bea4682d30749838afeb42be6c78a2a58",
+    "CODE_05_14_ALT_PA6_GENERAL_PRODUCTS_ALL_CANDIDATE_MS2_DELTAS.csv": "3bb1197c6e02330e1395d32042097f50db9fcaf9f148286fafd0b9c82095b020"
+  }
+}

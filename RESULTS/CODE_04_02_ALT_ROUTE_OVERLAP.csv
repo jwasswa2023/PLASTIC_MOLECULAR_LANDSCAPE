@@ -1,0 +1,265 @@
+polymer,response_scope,integration_group,feature_count
+TPU_Ester,all_retained,Tier 1A only,5
+TPU_Ester,all_retained,Tier 1A + SIRIUS-Cl,1
+TPU_Ester,all_retained,Tier 1B only,4
+TPU_Ester,all_retained,Tier 1B + SIRIUS-Cl,4
+TPU_Ester,all_retained,SIRIUS-Cl only,69
+TPU_Ester,all_retained,Not prioritized,2731
+TPU_Ester,induced,Tier 1A only,5
+TPU_Ester,induced,Tier 1A + SIRIUS-Cl,1
+TPU_Ester,induced,Tier 1B only,4
+TPU_Ester,induced,Tier 1B + SIRIUS-Cl,4
+TPU_Ester,induced,SIRIUS-Cl only,25
+TPU_Ester,induced,Not prioritized,882
+TPU_Ester,persistent,Tier 1A only,0
+TPU_Ester,persistent,Tier 1A + SIRIUS-Cl,0
+TPU_Ester,persistent,Tier 1B only,0
+TPU_Ester,persistent,Tier 1B + SIRIUS-Cl,0
+TPU_Ester,persistent,SIRIUS-Cl only,38
+TPU_Ester,persistent,Not prioritized,1506
+TPU_Ester,depleted,Tier 1A only,0
+TPU_Ester,depleted,Tier 1A + SIRIUS-Cl,0
+TPU_Ester,depleted,Tier 1B only,0
+TPU_Ester,depleted,Tier 1B + SIRIUS-Cl,0
+TPU_Ester,depleted,SIRIUS-Cl only,6
+TPU_Ester,depleted,Not prioritized,343
+TPU_Ether,all_retained,Tier 1A only,1
+TPU_Ether,all_retained,Tier 1A + SIRIUS-Cl,1
+TPU_Ether,all_retained,Tier 1B only,0
+TPU_Ether,all_retained,Tier 1B + SIRIUS-Cl,1
+TPU_Ether,all_retained,SIRIUS-Cl only,57
+TPU_Ether,all_retained,Not prioritized,1701
+TPU_Ether,induced,Tier 1A only,1
+TPU_Ether,induced,Tier 1A + SIRIUS-Cl,1
+TPU_Ether,induced,Tier 1B only,0
+TPU_Ether,induced,Tier 1B + SIRIUS-Cl,1
+TPU_Ether,induced,SIRIUS-Cl only,49
+TPU_Ether,induced,Not prioritized,883
+TPU_Ether,persistent,Tier 1A only,0
+TPU_Ether,persistent,Tier 1A + SIRIUS-Cl,0
+TPU_Ether,persistent,Tier 1B only,0
+TPU_Ether,persistent,Tier 1B + SIRIUS-Cl,0
+TPU_Ether,persistent,SIRIUS-Cl only,6
+TPU_Ether,persistent,Not prioritized,709
+TPU_Ether,depleted,Tier 1A only,0
+TPU_Ether,depleted,Tier 1A + SIRIUS-Cl,0
+TPU_Ether,depleted,Tier 1B only,0
+TPU_Ether,depleted,Tier 1B + SIRIUS-Cl,0
+TPU_Ether,depleted,SIRIUS-Cl only,2
+TPU_Ether,depleted,Not prioritized,109
+TPU_Hard,all_retained,Tier 1A only,0
+TPU_Hard,all_retained,Tier 1A + SIRIUS-Cl,0
+TPU_Hard,all_retained,Tier 1B only,1
+TPU_Hard,all_retained,Tier 1B + SIRIUS-Cl,1
+TPU_Hard,all_retained,SIRIUS-Cl only,53
+TPU_Hard,all_retained,Not prioritized,1667
+TPU_Hard,induced,Tier 1A only,0
+TPU_Hard,induced,Tier 1A + SIRIUS-Cl,0
+TPU_Hard,induced,Tier 1B only,1
+TPU_Hard,induced,Tier 1B + SIRIUS-Cl,1
+TPU_Hard,induced,SIRIUS-Cl only,3
+TPU_Hard,induced,Not prioritized,230
+TPU_Hard,persistent,Tier 1A only,0
+TPU_Hard,persistent,Tier 1A + SIRIUS-Cl,0
+TPU_Hard,persistent,Tier 1B only,0
+TPU_Hard,persistent,Tier 1B + SIRIUS-Cl,0
+TPU_Hard,persistent,SIRIUS-Cl only,16
+TPU_Hard,persistent,Not prioritized,781
+TPU_Hard,depleted,Tier 1A only,0
+TPU_Hard,depleted,Tier 1A + SIRIUS-Cl,0
+TPU_Hard,depleted,Tier 1B only,0
+TPU_Hard,depleted,Tier 1B + SIRIUS-Cl,0
+TPU_Hard,depleted,SIRIUS-Cl only,34
+TPU_Hard,depleted,Not prioritized,656
+PET,all_retained,Tier 1A only,1
+PET,all_retained,Tier 1A + SIRIUS-Cl,2
+PET,all_retained,Tier 1B only,2
+PET,all_retained,Tier 1B + SIRIUS-Cl,9
+PET,all_retained,SIRIUS-Cl only,78
+PET,all_retained,Not prioritized,1256
+PET,induced,Tier 1A only,1
+PET,induced,Tier 1A + SIRIUS-Cl,2
+PET,induced,Tier 1B only,2
+PET,induced,Tier 1B + SIRIUS-Cl,9
+PET,induced,SIRIUS-Cl only,42
+PET,induced,Not prioritized,316
+PET,persistent,Tier 1A only,0
+PET,persistent,Tier 1A + SIRIUS-Cl,0
+PET,persistent,Tier 1B only,0
+PET,persistent,Tier 1B + SIRIUS-Cl,0
+PET,persistent,SIRIUS-Cl only,14
+PET,persistent,Not prioritized,734
+PET,depleted,Tier 1A only,0
+PET,depleted,Tier 1A + SIRIUS-Cl,0
+PET,depleted,Tier 1B only,0
+PET,depleted,Tier 1B + SIRIUS-Cl,0
+PET,depleted,SIRIUS-Cl only,22
+PET,depleted,Not prioritized,206
+PCL,all_retained,Tier 1A only,1
+PCL,all_retained,Tier 1A + SIRIUS-Cl,5
+PCL,all_retained,Tier 1B only,5
+PCL,all_retained,Tier 1B + SIRIUS-Cl,23
+PCL,all_retained,SIRIUS-Cl only,104
+PCL,all_retained,Not prioritized,1546
+PCL,induced,Tier 1A only,1
+PCL,induced,Tier 1A + SIRIUS-Cl,5
+PCL,induced,Tier 1B only,5
+PCL,induced,Tier 1B + SIRIUS-Cl,23
+PCL,induced,SIRIUS-Cl only,42
+PCL,induced,Not prioritized,605
+PCL,persistent,Tier 1A only,0
+PCL,persistent,Tier 1A + SIRIUS-Cl,0
+PCL,persistent,Tier 1B only,0
+PCL,persistent,Tier 1B + SIRIUS-Cl,0
+PCL,persistent,SIRIUS-Cl only,39
+PCL,persistent,Not prioritized,674
+PCL,depleted,Tier 1A only,0
+PCL,depleted,Tier 1A + SIRIUS-Cl,0
+PCL,depleted,Tier 1B only,0
+PCL,depleted,Tier 1B + SIRIUS-Cl,0
+PCL,depleted,SIRIUS-Cl only,23
+PCL,depleted,Not prioritized,267
+PA6,all_retained,Tier 1A only,0
+PA6,all_retained,Tier 1A + SIRIUS-Cl,6
+PA6,all_retained,Tier 1B only,5
+PA6,all_retained,Tier 1B + SIRIUS-Cl,23
+PA6,all_retained,SIRIUS-Cl only,124
+PA6,all_retained,Not prioritized,1562
+PA6,induced,Tier 1A only,0
+PA6,induced,Tier 1A + SIRIUS-Cl,6
+PA6,induced,Tier 1B only,5
+PA6,induced,Tier 1B + SIRIUS-Cl,23
+PA6,induced,SIRIUS-Cl only,73
+PA6,induced,Not prioritized,652
+PA6,persistent,Tier 1A only,0
+PA6,persistent,Tier 1A + SIRIUS-Cl,0
+PA6,persistent,Tier 1B only,0
+PA6,persistent,Tier 1B + SIRIUS-Cl,0
+PA6,persistent,SIRIUS-Cl only,36
+PA6,persistent,Not prioritized,667
+PA6,depleted,Tier 1A only,0
+PA6,depleted,Tier 1A + SIRIUS-Cl,0
+PA6,depleted,Tier 1B only,0
+PA6,depleted,Tier 1B + SIRIUS-Cl,0
+PA6,depleted,SIRIUS-Cl only,15
+PA6,depleted,Not prioritized,243
+PS,all_retained,Tier 1A only,1
+PS,all_retained,Tier 1A + SIRIUS-Cl,0
+PS,all_retained,Tier 1B only,6
+PS,all_retained,Tier 1B + SIRIUS-Cl,0
+PS,all_retained,SIRIUS-Cl only,0
+PS,all_retained,Not prioritized,1269
+PS,induced,Tier 1A only,1
+PS,induced,Tier 1A + SIRIUS-Cl,0
+PS,induced,Tier 1B only,6
+PS,induced,Tier 1B + SIRIUS-Cl,0
+PS,induced,SIRIUS-Cl only,0
+PS,induced,Not prioritized,541
+PS,persistent,Tier 1A only,0
+PS,persistent,Tier 1A + SIRIUS-Cl,0
+PS,persistent,Tier 1B only,0
+PS,persistent,Tier 1B + SIRIUS-Cl,0
+PS,persistent,SIRIUS-Cl only,0
+PS,persistent,Not prioritized,540
+PS,depleted,Tier 1A only,0
+PS,depleted,Tier 1A + SIRIUS-Cl,0
+PS,depleted,Tier 1B only,0
+PS,depleted,Tier 1B + SIRIUS-Cl,0
+PS,depleted,SIRIUS-Cl only,0
+PS,depleted,Not prioritized,188
+PE,all_retained,Tier 1A only,0
+PE,all_retained,Tier 1A + SIRIUS-Cl,3
+PE,all_retained,Tier 1B only,1
+PE,all_retained,Tier 1B + SIRIUS-Cl,6
+PE,all_retained,SIRIUS-Cl only,35
+PE,all_retained,Not prioritized,1438
+PE,induced,Tier 1A only,0
+PE,induced,Tier 1A + SIRIUS-Cl,3
+PE,induced,Tier 1B only,1
+PE,induced,Tier 1B + SIRIUS-Cl,6
+PE,induced,SIRIUS-Cl only,4
+PE,induced,Not prioritized,168
+PE,persistent,Tier 1A only,0
+PE,persistent,Tier 1A + SIRIUS-Cl,0
+PE,persistent,Tier 1B only,0
+PE,persistent,Tier 1B + SIRIUS-Cl,0
+PE,persistent,SIRIUS-Cl only,2
+PE,persistent,Not prioritized,526
+PE,depleted,Tier 1A only,0
+PE,depleted,Tier 1A + SIRIUS-Cl,0
+PE,depleted,Tier 1B only,0
+PE,depleted,Tier 1B + SIRIUS-Cl,0
+PE,depleted,SIRIUS-Cl only,29
+PE,depleted,Not prioritized,744
+PP,all_retained,Tier 1A only,3
+PP,all_retained,Tier 1A + SIRIUS-Cl,4
+PP,all_retained,Tier 1B only,2
+PP,all_retained,Tier 1B + SIRIUS-Cl,20
+PP,all_retained,SIRIUS-Cl only,100
+PP,all_retained,Not prioritized,1442
+PP,induced,Tier 1A only,3
+PP,induced,Tier 1A + SIRIUS-Cl,4
+PP,induced,Tier 1B only,2
+PP,induced,Tier 1B + SIRIUS-Cl,20
+PP,induced,SIRIUS-Cl only,56
+PP,induced,Not prioritized,591
+PP,persistent,Tier 1A only,0
+PP,persistent,Tier 1A + SIRIUS-Cl,0
+PP,persistent,Tier 1B only,0
+PP,persistent,Tier 1B + SIRIUS-Cl,0
+PP,persistent,SIRIUS-Cl only,23
+PP,persistent,Not prioritized,546
+PP,depleted,Tier 1A only,0
+PP,depleted,Tier 1A + SIRIUS-Cl,0
+PP,depleted,Tier 1B only,0
+PP,depleted,Tier 1B + SIRIUS-Cl,0
+PP,depleted,SIRIUS-Cl only,21
+PP,depleted,Not prioritized,305
+PVC,all_retained,Tier 1A only,0
+PVC,all_retained,Tier 1A + SIRIUS-Cl,1
+PVC,all_retained,Tier 1B only,0
+PVC,all_retained,Tier 1B + SIRIUS-Cl,6
+PVC,all_retained,SIRIUS-Cl only,75
+PVC,all_retained,Not prioritized,2035
+PVC,induced,Tier 1A only,0
+PVC,induced,Tier 1A + SIRIUS-Cl,1
+PVC,induced,Tier 1B only,0
+PVC,induced,Tier 1B + SIRIUS-Cl,6
+PVC,induced,SIRIUS-Cl only,51
+PVC,induced,Not prioritized,1174
+PVC,persistent,Tier 1A only,0
+PVC,persistent,Tier 1A + SIRIUS-Cl,0
+PVC,persistent,Tier 1B only,0
+PVC,persistent,Tier 1B + SIRIUS-Cl,0
+PVC,persistent,SIRIUS-Cl only,9
+PVC,persistent,Not prioritized,693
+PVC,depleted,Tier 1A only,0
+PVC,depleted,Tier 1A + SIRIUS-Cl,0
+PVC,depleted,Tier 1B only,0
+PVC,depleted,Tier 1B + SIRIUS-Cl,0
+PVC,depleted,SIRIUS-Cl only,15
+PVC,depleted,Not prioritized,168
+ALL,all_retained,Tier 1A only,12
+ALL,all_retained,Tier 1A + SIRIUS-Cl,23
+ALL,all_retained,Tier 1B only,26
+ALL,all_retained,Tier 1B + SIRIUS-Cl,93
+ALL,all_retained,SIRIUS-Cl only,695
+ALL,all_retained,Not prioritized,16647
+ALL,induced,Tier 1A only,12
+ALL,induced,Tier 1A + SIRIUS-Cl,23
+ALL,induced,Tier 1B only,26
+ALL,induced,Tier 1B + SIRIUS-Cl,93
+ALL,induced,SIRIUS-Cl only,345
+ALL,induced,Not prioritized,6042
+ALL,persistent,Tier 1A only,0
+ALL,persistent,Tier 1A + SIRIUS-Cl,0
+ALL,persistent,Tier 1B only,0
+ALL,persistent,Tier 1B + SIRIUS-Cl,0
+ALL,persistent,SIRIUS-Cl only,183
+ALL,persistent,Not prioritized,7376
+ALL,depleted,Tier 1A only,0
+ALL,depleted,Tier 1A + SIRIUS-Cl,0
+ALL,depleted,Tier 1B only,0
+ALL,depleted,Tier 1B + SIRIUS-Cl,0
+ALL,depleted,SIRIUS-Cl only,167
+ALL,depleted,Not prioritized,3229

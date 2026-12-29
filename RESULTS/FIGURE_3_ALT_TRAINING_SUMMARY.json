@@ -1,0 +1,111 @@
+{
+  "status": "NESTED_EVALUATION_COMPLETE",
+  "response_method": "conditional_positive_replicates_detection_gain_loss_v1",
+  "figure2_sha256": "d059f4856cf42a1e89a98f1cee661514fa2972eb38084a6e02209e72df823f22",
+  "figure2_summary_sha256": "48e18d0d5a60df396c50d30c2e4835cfcd76c92726615a43096fa1fb5eaa62ef",
+  "response_class_counts": {
+    "Persistent": 4899,
+    "Induced": 4195,
+    "Depleted": 2147
+  },
+  "config": {
+    "representation_manifest_sha256": "345f5b6426ea05397de6f7d87967933188d4c8e3587b7974ae47aad81584edff",
+    "seed": 42,
+    "n_configs": 8,
+    "trees": 100,
+    "shap_per_class": 100,
+    "candidates": [
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "max_samples": null,
+        "class_weight": null
+      },
+      {
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "max_samples": null,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 3,
+        "max_features": "sqrt",
+        "max_samples": 0.8,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": 12,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "max_samples": 0.8,
+        "class_weight": null
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 0.1,
+        "max_samples": 0.8,
+        "class_weight": null
+      },
+      {
+        "max_depth": 24,
+        "min_samples_leaf": 4,
+        "max_features": 0.1,
+        "max_samples": null,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "max_features": "log2",
+        "max_samples": null,
+        "class_weight": "balanced_subsample"
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "max_samples": null,
+        "class_weight": "balanced"
+      }
+    ],
+    "libraries": {
+      "python": "3.13.18",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "sklearn": "1.6.1"
+    },
+    "code_version": "2026-12-28-revised-response-v1",
+    "response_method": "conditional_positive_replicates_detection_gain_loss_v1",
+    "shap_method": "grouped_interventional_permutation_v1",
+    "shap_background": 32,
+    "split": "5-fold stratified group random; 10-fold LOPO purged by molecule group; 3-fold nested inner group CV"
+  },
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "n_features": 11241,
+  "n_tasks": 65,
+  "files": {
+    "FIGURE_3_ALT_FOLD_METRICS.csv": "a0b1659d4c68dc4a4b8a324be5a5e617c6efe022fda09ef1c2521158ae0da831",
+    "FIGURE_3_ALT_HELDOUT_PREDICTIONS.csv": "c188e5b6bdc3c144a3891112c74c6849ac1a8baa3989ddee2dc795e072d356d7",
+    "FIGURE_3_ALT_HYPERPARAMETER_TRIALS.csv": "e83c46f1d08cad8deb989faaba6e71cb23bdf1d7e51471649c66805ca0c6b040",
+    "FIGURE_3_ALT_SPLIT_MEMBERSHIP.csv": "def6c2674d166fcebaef55012780d1a9ee2ee280e32687404a2b99117824d015",
+    "FIGURE_3_ALT_SHAP_BY_FOLD.csv": "6fb6aa44d9baa8844e2be14c01787d039ea20689cd65a30d218aa13b4c9ef112",
+    "FIGURE_3_ALT_SHAP_SUMMARY.csv": "5dc11af39a6d25d001b3718ae334c845b03fd1d64d4417cdbaf46631bacfabf3",
+    "FIGURE_3_ALT_RELIABILITY.csv": "0eacb5287762d8b804006ab876eef9de9fe4234105308446c9aceee6057b78ad"
+  },
+  "fold_dispersion": "Mean \u00b1 sample SD across test folds; not confidence intervals.",
+  "reliability": "Pooled LOPO out-of-fold probabilities; 10 equal-width top-label ECE bins; AUROC of predictive error using 1-max probability. No calibration fitted.",
+  "shap": "Grouped interventional permutation Shapley estimates on class probabilities of full integrated LOPO forests. Each MS1 descriptor is a separate player; all spectral predictors collectively form one MS2 player. Up to 32 outer-training background observations, two antithetic permutations per background; class-stratified held-out sample up to configured cap per true class/polymer, equal polymer weight. The selected RF refit reproduces checkpoint probabilities; hybrid endpoints and local accuracy verified. Panel C displays individual MS1 players only. These approximate grouped attributions differ from exact individual-predictor TreeSHAP.",
+  "shap_version": "grouped_interventional_permutation_v1",
+  "shap_background_cap": 32,
+  "shap_batch_size": 32,
+  "shap_background_batch_size": 4,
+  "training_checkpoint_compatibility": "Revised 01.02 labels only; legacy checkpoints and trained models cannot be reused.",
+  "caveat": "Retrospective response classification of observed, potentially treatment-merged spectra; not prospective prediction from hydrolysis-only features.",
+  "all_splits_group_disjoint": true,
+  "all_lopo_splits_polymer_disjoint": true
+}

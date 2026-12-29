@@ -1,0 +1,11 @@
+polymer,retained,induced,induced_ms2_eligible,sirius_cl_features,induced_sirius_cl,mass_candidate_pairs,response_supported_pairs,response_supported_targets,exact_formula_targets,strong_ms2_targets,induced_isotope_targets_tested,induced_isotope_supported,isotope_control_review
+TPU_Ester,2814,921,906,74,30,2392,2163,409,191,147,167,26,2
+TPU_Ether,1761,935,884,59,51,1519,1382,393,215,34,168,27,13
+TPU_Hard,1722,235,232,54,4,2601,2449,171,92,26,72,2,0
+PET,1348,372,361,89,53,659,491,128,93,13,73,37,33
+PCL,1684,681,661,132,70,1570,1357,332,170,85,186,49,19
+PA6,1720,759,748,153,102,910,617,248,169,43,138,77,4
+PS,1276,548,535,0,0,343,275,119,41,7,54,19,16
+PE,1483,182,181,44,13,2633,2495,142,87,73,61,5,0
+PP,1571,676,666,124,80,2002,1844,365,198,21,192,64,45
+PVC,2117,1232,1219,82,58,1401,1271,281,128,13,160,41,27

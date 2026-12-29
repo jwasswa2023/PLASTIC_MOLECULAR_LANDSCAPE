@@ -1,0 +1,49 @@
+{
+  "status": "FIGURE6_FINAL_PLOTTED_NO_RECLASSIFICATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-27T01:02:43.324654+00:00",
+  "code_05_06_summary_sha256": "22cfceef4f85c168b929626f6342b6aa85fadbaa0b916e94257f8e89e5f6bd53",
+  "code_05_03_summary_sha256": "27abee8b0d6e1789aca5a04f7a32d814441f9a088253f1d492b54c6985fd6c70",
+  "main_panels": 8,
+  "supplementary_panels": 1,
+  "response_value_provenance": {
+    "response_sha256": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482",
+    "figure2_summary_sha256": "2860c3520baeabdcaab4fa15e5bf63e1a468d2fdbbdf3116fe02d0bb74597949",
+    "input_audit_sha256": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7",
+    "quantitative_sha256": {
+      "PCL": "398ae8966d477384f3d9ae862d0c84b047bbd803cf7529804e6ed6d30f661ec0",
+      "PP": "3254981301f65136781883ce90301a68d84ee0a06917f122512278d8abda25e1",
+      "PVC": "f30137324ba6915e0c1db6a0721b6743c2879f8f19d67b34d942a582ae7b7c11"
+    },
+    "epsilon": {
+      "PCL": 849.34935,
+      "PP": 860.5919,
+      "PVC": 854.8878
+    },
+    "R_definition": "mean(log2(C+epsilon))-mean(log2(H+epsilon))",
+    "precursor_note": "Dagger denotes R of unique PP source-linked candidate feature 1513, not a verified precursor assignment."
+  },
+  "presentation_revision": "V3: original R values, two-line headers, no footer or evidence counts; no spectral changes",
+  "main_evidence_counts": {
+    "RAW_SUPPORT_CONTROL_REVIEW": 4,
+    "SUPPORTED_UNDER_DEFINED_SCREEN": 3,
+    "RAW_SUPPORT_CONTROL_AND_PRECURSOR_REVIEW": 1
+  },
+  "plotted_shared_fragments": 21,
+  "plotted_one_cl_shifts": 23,
+  "plotted_two_cl_shifts": 0,
+  "dpi": 600,
+  "figure_width_inches": 15.0,
+  "figure_height_inches": 10.419999999999998,
+  "scope": "Code 05.06 frozen evidence; all mono/dichloro target relationships, all panels visually uniform; explicit evidence categories, control caveats, and linkage discrepancies remain in the caption and audit. Other raw-supported relationships in supplement. No changed validation rules or scan selections. Verified actual MS1 peaks and raw MS/MS arrays. Untransformed 1%-filtered base-peak normalized MS2 intensities display the exact scoring peak set; modified cosine uses prior square-root weighting. All one-to-one matches connected; both shifted endpoints labeled with exact observed m/z rounded to 3 decimals. Mono- and di-substitutions in fragments use different colors and line styles. MS1 M+2/M+4 ratios from actual single scan, not theoretical values.",
+  "output_sha256": {
+    "FIGURE_6_FINAL_MONO_DICHLORINATED_PRODUCTS_V3.png": "35d91e449b2eb50506d399d5eacbf6d140b30955d6d655784e422061c22a2a49",
+    "FIGURE_6_FINAL_MONO_DICHLORINATED_PRODUCTS_V3.pdf": "3d3eb0f37a04abea42052a0ad16702d8415370db8e403ce47cea3f186ecc18b4",
+    "FIGURE_6_FINAL_MONO_DICHLORINATED_PRODUCTS_V3.svg": "b2a015bedda99f772738e4e69ede8fc3813cc6c34e335f3738a5addf1e09c578",
+    "FIGURE_6_ADDITIONAL_REVIEW_SPECTRA_V3.pdf": "86c825ff7ea1dc7d3febdc26f7d86ba6a77ca3a38c18e8bdbbda3be1e167d413",
+    "CODE_05_07_V3_FIGURE6_PANEL_AUDIT.csv": "e9ee31ef97365b4447806b1103b067852b481d5200b6cd93c40e1c719f03843c",
+    "CODE_05_07_V3_FIGURE6_FRAGMENT_AUDIT.csv": "19eaf6819f8aa525ba961881521b43c164d1493c760fc133b1db360c25f62da6",
+    "CODE_05_07_V3_FIGURE6_ISOTOPE_AUDIT.csv": "5d1970f0267a227614900638e0339fffe3fe27fd8a2607319ae4f3537db37759",
+    "FIGURE_6_CAPTION_V3.txt": "92bdac27d1f485faed80bcabfd32ecadfc14145f83d68b0d5a01c215d2fb709f"
+  }
+}

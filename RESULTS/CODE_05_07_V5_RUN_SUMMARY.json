@@ -1,0 +1,104 @@
+{
+  "status": "FIGURE6_SPLIT_MAIN_AND_SI_NO_RECLASSIFICATION",
+  "study_root": "/content/drive/MyDrive/Colab Notebooks/PLASTIC_MOLECULAR_LANDSCAPE",
+  "completed_utc": "2026-12-28T14:41:44.094277+00:00",
+  "code_05_06_summary_sha256": "22cfceef4f85c168b929626f6342b6aa85fadbaa0b916e94257f8e89e5f6bd53",
+  "code_05_03_summary_sha256": "27abee8b0d6e1789aca5a04f7a32d814441f9a088253f1d492b54c6985fd6c70",
+  "frozen_panels": 8,
+  "main_panels": 4,
+  "si_panels": 4,
+  "additional_panels": 1,
+  "main_panel_identities": [
+    [
+      "PCL",
+      "2791"
+    ],
+    [
+      "PVC",
+      "2645"
+    ],
+    [
+      "PCL",
+      "3170"
+    ],
+    [
+      "PVC",
+      "3019"
+    ]
+  ],
+  "si_panel_identities": [
+    [
+      "PVC",
+      "3600"
+    ],
+    [
+      "PCL",
+      "2555"
+    ],
+    [
+      "PP",
+      "2250"
+    ],
+    [
+      "PVC",
+      "2469"
+    ]
+  ],
+  "response_value_provenance": {
+    "response_sha256": "53f445a2d6c6737f3c062f7ef5021080d840d64a3ba332530a688bd2cb15a482",
+    "figure2_summary_sha256": "2860c3520baeabdcaab4fa15e5bf63e1a468d2fdbbdf3116fe02d0bb74597949",
+    "input_audit_sha256": "bff19e11279dbd045ff6b02240f460311f296189ffd3e8d6cbc3bcca8c51cde7",
+    "quantitative_sha256": {
+      "PCL": "398ae8966d477384f3d9ae862d0c84b047bbd803cf7529804e6ed6d30f661ec0",
+      "PP": "3254981301f65136781883ce90301a68d84ee0a06917f122512278d8abda25e1",
+      "PVC": "f30137324ba6915e0c1db6a0721b6743c2879f8f19d67b34d942a582ae7b7c11"
+    },
+    "epsilon": {
+      "PCL": 849.34935,
+      "PP": 860.5919,
+      "PVC": 854.8878
+    },
+    "R_definition": "mean(log2(C+epsilon))-mean(log2(H+epsilon))",
+    "precursor_note": "Dagger denotes R of unique PP source-linked candidate feature 1513, not a verified precursor assignment."
+  },
+  "presentation_revision": "V5: splits the frozen eight-panel set into a 2x2 main-text figure and a 2x2 SI figure, enlarges typography, auto-fits row height, builds the legend from the link types actually drawn, and replaces the flat retention-time marker with a per-chlorine expected window. Display and audit only: no spectral, scoring, status or selection changes, and the frozen panel manifest is still verified in full.",
+  "main_evidence_counts": {
+    "RAW_SUPPORT_CONTROL_REVIEW": 2,
+    "SUPPORTED_UNDER_DEFINED_SCREEN": 2
+  },
+  "si_evidence_counts": {
+    "RAW_SUPPORT_CONTROL_REVIEW": 2,
+    "SUPPORTED_UNDER_DEFINED_SCREEN": 1,
+    "RAW_SUPPORT_CONTROL_AND_PRECURSOR_REVIEW": 1
+  },
+  "plotted_shared_fragments": 21,
+  "plotted_one_cl_shifts": 23,
+  "plotted_two_cl_shifts": 0,
+  "fragments_without_plausible_formula": 9,
+  "formula_plausibility_ppm": 10.0,
+  "rt_window_min_per_chlorine": 0.8,
+  "rt_window_max_per_chlorine": 2.2,
+  "delta_rt_per_chlorine_min": 0.7619740000000004,
+  "delta_rt_per_chlorine_max": 1.9391189999999998,
+  "panels_outside_rt_window": 1,
+  "panels_with_both_features_induced": 9,
+  "dpi": 600,
+  "figure_width_inches": 13.8,
+  "main_figure_height_inches": 7.119999999999999,
+  "si_figure_height_inches": 7.119999999999999,
+  "scope": "Code 05.06 frozen evidence; the frozen panel manifest is verified unchanged and then divided for display only. Verified actual MS1 peaks and raw MS/MS arrays. Untransformed 1%-filtered base-peak normalized MS2 intensities display the exact scoring peak set; modified cosine uses prior square-root weighting. All one-to-one matches connected; both shifted endpoints labeled with exact observed m/z rounded to 3 decimals. MS1 M+2/M+4 ratios from actual single scan, not theoretical values.",
+  "output_sha256": {
+    "FIGURE_6_MAIN_2x2_CHLORINATED_4HDPA_V5.png": "871a4965225ffa6380d1db3faf761519d6985b775d884b24d33018c407c19043",
+    "FIGURE_6_MAIN_2x2_CHLORINATED_4HDPA_V5.pdf": "336c36b3dac4699cfdb51ad5baf1e6c41c1c1378411c8db387ffdf4069ffb50a",
+    "FIGURE_6_MAIN_2x2_CHLORINATED_4HDPA_V5.svg": "5b10ecbd318526889743e70a01e7fcbd7827e6d30dd660f1a7e79eb7fd8756df",
+    "FIGURE_S_SUPPORTING_CHLORINATED_4HDPA_V5.png": "2c97d49fc35de04c513d4ba23544e5d2921a9d1ca943a60d495944f961acb982",
+    "FIGURE_S_SUPPORTING_CHLORINATED_4HDPA_V5.pdf": "4609727d7286ceaf1f2ab99bf90015f6a44b64bcc749cb44332b00bda5111525",
+    "FIGURE_S_SUPPORTING_CHLORINATED_4HDPA_V5.svg": "55ece3ff3f70ce9be4de07e9d91a86f001a184994fc6c52a2f7763d1c62fc8ec",
+    "FIGURE_S_ADDITIONAL_REVIEW_SPECTRA_V5.pdf": "31bafbf27bbf26a39e8262ef0892e58db4ca5068aa427c39bb9fc37d9264413d",
+    "CODE_05_07_V5_FIGURE6_PANEL_AUDIT.csv": "212d2aef28994ee734b0e6815e5751c2f0d0d51f77ad1c711f91961035f35f5c",
+    "CODE_05_07_V5_FIGURE6_FRAGMENT_AUDIT.csv": "711cdcdc0da23ef8e41074f2f204ef654ed331dd6c573fdb4ca4dcca166762e4",
+    "CODE_05_07_V5_FIGURE6_ISOTOPE_AUDIT.csv": "3f62805f5e4b3e7d3592650a5c3960774ac82280d720b9d41b95b4b079b6370c",
+    "FIGURE_6_CAPTION_V5.txt": "e46ab7c0396a7b14b7bcb664002250160d0f8de7095d0799183d1a0bd86e9ffc",
+    "FIGURE_S_CAPTION_V5.txt": "7a2eced40aa417a85bd819b2ecb635183e27f256f09fdcdc216b3cfccf7c9a3f"
+  }
+}

@@ -1,0 +1,3 @@
+polymer,source_file,csv_row,source_feature_id,id_header,mz_header,rt_header,retention_time_unit,molecularFormula,annotation_mz,annotation_rt_seconds,candidate_feature_id,coordinate_candidates,match_status,mz_error_ppm,rt_error_seconds,exclusion_reason
+PA6,FINAL_PA6.csv,40,172,mappingFeatureId,ionMass,retentionTimeInSeconds,seconds,C6H4,77.038,101.0,,0,NO_COORDINATE_MATCH,,,Approved unresolved PA6 annotation; no automatic transfer
+PA6,FINAL_PA6.csv,698,2352,mappingFeatureId,ionMass,retentionTimeInSeconds,seconds,C6H10,83.085,603.0,2282,1,COORDINATE_ONLY_CANDIDATE,4.940499816138719,5.304359999999974,Approved unresolved PA6 annotation; no automatic transfer
